@@ -4,6 +4,8 @@ One place that plans, writes, makes, checks and improves YouTube videos, and lea
 
 **New computer? Open [INSTALL.md](INSTALL.md).** It explains everything in plain English.
 
+**How it works, its skills and quality checks:** [docs/HOW-IT-WORKS.md](docs/HOW-IT-WORKS.md).
+
 ## How to use it
 Open the folder in Claude Code and just say what you want:
 - "Give me three ideas for a Roblox Short."
