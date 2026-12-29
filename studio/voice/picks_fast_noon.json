@@ -1,0 +1,473 @@
+{
+ "L01": {
+  "src": "takes_noon/L01_x1.wav",
+  "whisper": false,
+  "gap_max": 0.35,
+  "pause_after_max": 0.45,
+  "tempo": 1.233
+ },
+ "L02": {
+  "src": "takes_noon/L02_x1.wav",
+  "whisper": false,
+  "gap_max": 0.35,
+  "pause_after_max": 0.45,
+  "tempo": 1.233
+ },
+ "L03": {
+  "src": "takes_noon/L03_x1.wav",
+  "whisper": false,
+  "gap_max": 0.35,
+  "pause_after_max": 0.45,
+  "tempo": 1.233
+ },
+ "L04": {
+  "src": "takes_noon/L04_x1.wav",
+  "whisper": false,
+  "gap_max": 0.35,
+  "pause_after_max": 0.45,
+  "tempo": 1.233
+ },
+ "L05": {
+  "src": "takes_noon/L05_x1.wav",
+  "whisper": false,
+  "gap_max": 0.35,
+  "pause_after_max": 0.45,
+  "tempo": 1.233
+ },
+ "L06": {
+  "src": "takes_noon/L06_x1.wav",
+  "whisper": false,
+  "gap_max": 0.35,
+  "pause_after_max": 0.45,
+  "tempo": 1.233
+ },
+ "L07": {
+  "src": "takes_noon/L07_x1.wav",
+  "whisper": false,
+  "gap_max": 0.35,
+  "pause_after_max": 0.45,
+  "tempo": 1.233
+ },
+ "L08": {
+  "src": "takes_noon/L08_x1.wav",
+  "whisper": false,
+  "gap_max": 0.35,
+  "pause_after_max": 0.45,
+  "tempo": 1.233
+ },
+ "L09": {
+  "src": "takes_noon/L09_x1.wav",
+  "whisper": false,
+  "gap_max": 0.35,
+  "pause_after_max": 0.45,
+  "tempo": 1.233
+ },
+ "L10": {
+  "src": "takes_noon/L10_x1.wav",
+  "whisper": false,
+  "gap_max": 0.35,
+  "pause_after_max": 0.45,
+  "tempo": 1.117
+ },
+ "L11": {
+  "src": "takes_noon/L11_x1.wav",
+  "whisper": false,
+  "gap_max": 0.35,
+  "pause_after_max": 0.45,
+  "tempo": 1.233
+ },
+ "L12": {
+  "src": "takes_noon/L12_x1.wav",
+  "whisper": false,
+  "gap_max": 0.35,
+  "pause_after_max": 0.45,
+  "tempo": 1.233
+ },
+ "L13": {
+  "src": "takes_noon/L13_x1.wav",
+  "whisper": false,
+  "gap_max": 0.35,
+  "pause_after_max": 0.45,
+  "tempo": 1.233
+ },
+ "L14": {
+  "src": "takes_noon/L14_x1.wav",
+  "whisper": false,
+  "gap_max": 0.35,
+  "pause_after_max": 0.45,
+  "tempo": 1.233
+ },
+ "L15": {
+  "src": "takes_noon/L15_x1.wav",
+  "whisper": false,
+  "gap_max": 0.35,
+  "pause_after_max": 0.45,
+  "tempo": 1.233
+ },
+ "L16": {
+  "src": "takes_noon/L16_x1.wav",
+  "whisper": false,
+  "gap_max": 0.35,
+  "pause_after_max": 0.45,
+  "tempo": 1.233
+ },
+ "L17": {
+  "src": "takes_noon/L17_x1.wav",
+  "whisper": false,
+  "gap_max": 0.35,
+  "pause_after_max": 0.45,
+  "tempo": 1.117
+ },
+ "L18": {
+  "src": "takes_noon/L18_x1.wav",
+  "whisper": false,
+  "gap_max": 0.35,
+  "pause_after_max": 0.45,
+  "tempo": 1.233
+ },
+ "L19": {
+  "src": "takes_noon/L19_x1.wav",
+  "whisper": false,
+  "gap_max": 0.35,
+  "pause_after_max": 0.45,
+  "tempo": 1.233
+ },
+ "L20": {
+  "src": "takes_noon/L20_x1.wav",
+  "whisper": false,
+  "gap_max": 0.35,
+  "pause_after_max": 0.45,
+  "tempo": 1.233
+ },
+ "L21": {
+  "src": "takes_noon/L21_x1.wav",
+  "whisper": false,
+  "gap_max": 0.35,
+  "pause_after_max": 0.45,
+  "tempo": 1.233
+ },
+ "L22": {
+  "src": "takes_noon/L22_x1.wav",
+  "whisper": false,
+  "gap_max": 0.35,
+  "pause_after_max": 0.45,
+  "tempo": 1.117
+ },
+ "L23": {
+  "src": "takes_noon/L23_x1.wav",
+  "whisper": false,
+  "gap_max": 0.35,
+  "pause_after_max": 0.45,
+  "tempo": 1.233
+ },
+ "L24": {
+  "src": "takes_noon/L24_x1.wav",
+  "whisper": false,
+  "gap_max": 0.35,
+  "pause_after_max": 0.45,
+  "tempo": 1.233
+ },
+ "L25": {
+  "src": "takes_noon/L25_x1.wav",
+  "whisper": false,
+  "gap_max": 0.35,
+  "pause_after_max": 0.45,
+  "tempo": 1.233
+ },
+ "L26": {
+  "src": "takes_noon/L26_x1.wav",
+  "whisper": false,
+  "gap_max": 0.35,
+  "pause_after_max": 0.45,
+  "tempo": 1.117
+ },
+ "L27": {
+  "src": "takes_noon/L27_x1.wav",
+  "whisper": false,
+  "gap_max": 0.35,
+  "pause_after_max": 0.45,
+  "tempo": 1.117
+ },
+ "L28": {
+  "src": "takes_noon/L28_x1.wav",
+  "whisper": false,
+  "gap_max": 0.35,
+  "pause_after_max": 0.45,
+  "tempo": 1.117
+ },
+ "L29": {
+  "src": "takes_noon/L29_x1.wav",
+  "whisper": false,
+  "gap_max": 0.35,
+  "pause_after_max": 0.45,
+  "tempo": 1.117
+ },
+ "L30": {
+  "src": "takes_noon/L30_x1.wav",
+  "whisper": false,
+  "gap_max": 0.35,
+  "pause_after_max": 0.45,
+  "tempo": 1.233
+ },
+ "L31": {
+  "src": "takes_noon/L31_x1.wav",
+  "whisper": false,
+  "gap_max": 0.35,
+  "pause_after_max": 0.45,
+  "tempo": 1.117
+ },
+ "L32": {
+  "src": "takes_noon/L32_x1.wav",
+  "whisper": false,
+  "gap_max": 0.35,
+  "pause_after_max": 0.45,
+  "tempo": 1.117
+ },
+ "L33": {
+  "src": "takes_noon/L33_x1.wav",
+  "whisper": false,
+  "gap_max": 0.35,
+  "pause_after_max": 0.45,
+  "tempo": 1.117
+ },
+ "L34": {
+  "src": "takes_noon/L34_x1.wav",
+  "whisper": false,
+  "gap_max": 0.35,
+  "pause_after_max": 0.45,
+  "tempo": 1.117
+ },
+ "L35": {
+  "src": "takes_noon/L35_x1.wav",
+  "whisper": false,
+  "gap_max": 0.35,
+  "pause_after_max": 0.45,
+  "tempo": 1.233
+ },
+ "L36": {
+  "src": "takes_noon/L36_x1.wav",
+  "whisper": false,
+  "gap_max": 0.35,
+  "pause_after_max": 0.45,
+  "tempo": 1.233
+ },
+ "L37": {
+  "src": "takes_noon/L37_x1.wav",
+  "whisper": false,
+  "gap_max": 0.35,
+  "pause_after_max": 0.45,
+  "tempo": 1.233
+ },
+ "L38": {
+  "src": "takes_noon/L38_x1.wav",
+  "whisper": false,
+  "gap_max": 0.35,
+  "pause_after_max": 0.45,
+  "tempo": 1.117
+ },
+ "L39": {
+  "src": "takes_noon/L39_x1.wav",
+  "whisper": false,
+  "gap_max": 0.35,
+  "pause_after_max": 0.45,
+  "tempo": 1.233
+ },
+ "L40": {
+  "src": "takes_noon/L40_x1.wav",
+  "whisper": false,
+  "gap_max": 0.35,
+  "pause_after_max": 0.45,
+  "tempo": 1.233
+ },
+ "L41": {
+  "src": "takes_noon/L41_x1.wav",
+  "whisper": false,
+  "gap_max": 0.35,
+  "pause_after_max": 0.45,
+  "tempo": 1.233
+ },
+ "L42": {
+  "src": "takes_noon/L42_x1.wav",
+  "whisper": false,
+  "gap_max": 0.35,
+  "pause_after_max": 0.45,
+  "tempo": 1.117
+ },
+ "L43": {
+  "src": "takes_noon/L43_x1.wav",
+  "whisper": false,
+  "gap_max": 0.35,
+  "pause_after_max": 0.45,
+  "tempo": 1.117
+ },
+ "L44": {
+  "src": "takes_noon/L44_x1.wav",
+  "whisper": false,
+  "gap_max": 0.35,
+  "pause_after_max": 0.45,
+  "tempo": 1.233
+ },
+ "L45": {
+  "src": "takes_noon/L45_x1.wav",
+  "whisper": false,
+  "gap_max": 0.35,
+  "pause_after_max": 0.45,
+  "tempo": 1.233
+ },
+ "L46": {
+  "src": "takes_noon/L46_x1.wav",
+  "whisper": false,
+  "gap_max": 0.35,
+  "pause_after_max": 0.45,
+  "tempo": 1.233
+ },
+ "L47": {
+  "src": "takes_noon/L47_x1.wav",
+  "whisper": false,
+  "gap_max": 0.35,
+  "pause_after_max": 0.45,
+  "tempo": 1.117
+ },
+ "L48": {
+  "src": "takes_noon/L48_x1.wav",
+  "whisper": false,
+  "gap_max": 0.35,
+  "pause_after_max": 0.45,
+  "tempo": 1.233
+ },
+ "L49": {
+  "src": "takes_noon/L49_x1.wav",
+  "whisper": false,
+  "gap_max": 0.35,
+  "pause_after_max": 0.45,
+  "tempo": 1.117
+ },
+ "L50": {
+  "src": "takes_noon/L50_x1.wav",
+  "whisper": false,
+  "tempo": 1.117
+ },
+ "L51": {
+  "src": "takes_noon/L51_x1.wav",
+  "whisper": false,
+  "tempo": 1.117
+ },
+ "L52": {
+  "src": "takes_noon/L52_x1.wav",
+  "whisper": false,
+  "gap_max": 0.35,
+  "pause_after_max": 0.45,
+  "tempo": 1.233
+ },
+ "L53": {
+  "src": "takes_noon/L53_x1.wav",
+  "whisper": false,
+  "gap_max": 0.35,
+  "pause_after_max": 0.45,
+  "tempo": 1.233
+ },
+ "L54": {
+  "src": "takes_noon/L54_x1.wav",
+  "whisper": false,
+  "gap_max": 0.35,
+  "pause_after_max": 0.45,
+  "tempo": 1.233
+ },
+ "L55": {
+  "src": "takes_noon/L55_x1.wav",
+  "whisper": false,
+  "tempo": 1.117
+ },
+ "L56": {
+  "src": "takes_noon/L56_x1.wav",
+  "whisper": false,
+  "tempo": 1.117
+ },
+ "L57": {
+  "src": "takes_noon/L57_x1.wav",
+  "whisper": false,
+  "tempo": 1.117
+ },
+ "L58": {
+  "src": "takes_noon/L58_x1.wav",
+  "whisper": false,
+  "gap_max": 0.35,
+  "pause_after_max": 0.45,
+  "tempo": 1.233
+ },
+ "L59": {
+  "src": "takes_noon/L59_x1.wav",
+  "whisper": false,
+  "gap_max": 0.35,
+  "pause_after_max": 0.45,
+  "tempo": 1.117
+ },
+ "L60": {
+  "src": "takes_noon/L60_x1.wav",
+  "whisper": false,
+  "gap_max": 0.35,
+  "pause_after_max": 0.45,
+  "tempo": 1.117
+ },
+ "L61": {
+  "src": "takes_noon/L61_x1.wav",
+  "whisper": false,
+  "gap_max": 0.35,
+  "pause_after_max": 0.45,
+  "tempo": 1.117
+ },
+ "L62": {
+  "src": "takes_noon/L62_x1.wav",
+  "whisper": false,
+  "tempo": 1.117
+ },
+ "L63": {
+  "src": "takes_noon/L63_x1.wav",
+  "whisper": false,
+  "gap_max": 0.35,
+  "pause_after_max": 0.45,
+  "tempo": 1.233
+ },
+ "L64": {
+  "src": "takes_noon/L64_x1.wav",
+  "whisper": false,
+  "gap_max": 0.35,
+  "pause_after_max": 0.45,
+  "tempo": 1.233
+ },
+ "L65": {
+  "src": "takes_noon/L65_x1.wav",
+  "whisper": false,
+  "gap_max": 0.35,
+  "pause_after_max": 0.45,
+  "tempo": 1.117
+ },
+ "L66": {
+  "src": "takes_noon/L66_x1.wav",
+  "whisper": false,
+  "gap_max": 0.35,
+  "pause_after_max": 0.45,
+  "tempo": 1.117
+ },
+ "L67": {
+  "src": "takes_noon/L67_x1.wav",
+  "whisper": false,
+  "gap_max": 0.35,
+  "pause_after_max": 0.45,
+  "tempo": 1.233
+ },
+ "L68": {
+  "src": "takes_noon/L68_x1.wav",
+  "whisper": false,
+  "gap_max": 0.35,
+  "pause_after_max": 0.45,
+  "tempo": 1.233
+ },
+ "L69": {
+  "src": "takes_noon/L69_x1.wav",
+  "whisper": false,
+  "gap_max": 0.35,
+  "pause_after_max": 0.45,
+  "tempo": 1.233
+ }
+}

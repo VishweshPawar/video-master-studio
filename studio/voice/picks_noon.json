@@ -1,0 +1,278 @@
+{
+ "L01": {
+  "src": "takes_noon/L01_x1.wav",
+  "whisper": false
+ },
+ "L02": {
+  "src": "takes_noon/L02_x1.wav",
+  "whisper": false
+ },
+ "L03": {
+  "src": "takes_noon/L03_x1.wav",
+  "whisper": false
+ },
+ "L04": {
+  "src": "takes_noon/L04_x1.wav",
+  "whisper": false
+ },
+ "L05": {
+  "src": "takes_noon/L05_x1.wav",
+  "whisper": false
+ },
+ "L06": {
+  "src": "takes_noon/L06_x1.wav",
+  "whisper": false
+ },
+ "L07": {
+  "src": "takes_noon/L07_x1.wav",
+  "whisper": false
+ },
+ "L08": {
+  "src": "takes_noon/L08_x1.wav",
+  "whisper": false
+ },
+ "L09": {
+  "src": "takes_noon/L09_x1.wav",
+  "whisper": false
+ },
+ "L10": {
+  "src": "takes_noon/L10_x1.wav",
+  "whisper": false
+ },
+ "L11": {
+  "src": "takes_noon/L11_x1.wav",
+  "whisper": false
+ },
+ "L12": {
+  "src": "takes_noon/L12_x1.wav",
+  "whisper": false
+ },
+ "L13": {
+  "src": "takes_noon/L13_x1.wav",
+  "whisper": false
+ },
+ "L14": {
+  "src": "takes_noon/L14_x1.wav",
+  "whisper": false
+ },
+ "L15": {
+  "src": "takes_noon/L15_x1.wav",
+  "whisper": false
+ },
+ "L16": {
+  "src": "takes_noon/L16_x1.wav",
+  "whisper": false
+ },
+ "L17": {
+  "src": "takes_noon/L17_x1.wav",
+  "whisper": false
+ },
+ "L18": {
+  "src": "takes_noon/L18_x1.wav",
+  "whisper": false
+ },
+ "L19": {
+  "src": "takes_noon/L19_x1.wav",
+  "whisper": false
+ },
+ "L20": {
+  "src": "takes_noon/L20_x1.wav",
+  "whisper": false
+ },
+ "L21": {
+  "src": "takes_noon/L21_x1.wav",
+  "whisper": false
+ },
+ "L22": {
+  "src": "takes_noon/L22_x1.wav",
+  "whisper": false
+ },
+ "L23": {
+  "src": "takes_noon/L23_x1.wav",
+  "whisper": false
+ },
+ "L24": {
+  "src": "takes_noon/L24_x1.wav",
+  "whisper": false
+ },
+ "L25": {
+  "src": "takes_noon/L25_x1.wav",
+  "whisper": false
+ },
+ "L26": {
+  "src": "takes_noon/L26_x1.wav",
+  "whisper": false
+ },
+ "L27": {
+  "src": "takes_noon/L27_x1.wav",
+  "whisper": false
+ },
+ "L28": {
+  "src": "takes_noon/L28_x1.wav",
+  "whisper": false
+ },
+ "L29": {
+  "src": "takes_noon/L29_x1.wav",
+  "whisper": false
+ },
+ "L30": {
+  "src": "takes_noon/L30_x1.wav",
+  "whisper": false
+ },
+ "L31": {
+  "src": "takes_noon/L31_x1.wav",
+  "whisper": false
+ },
+ "L32": {
+  "src": "takes_noon/L32_x1.wav",
+  "whisper": false
+ },
+ "L33": {
+  "src": "takes_noon/L33_x1.wav",
+  "whisper": false
+ },
+ "L34": {
+  "src": "takes_noon/L34_x1.wav",
+  "whisper": false
+ },
+ "L35": {
+  "src": "takes_noon/L35_x1.wav",
+  "whisper": false
+ },
+ "L36": {
+  "src": "takes_noon/L36_x1.wav",
+  "whisper": false
+ },
+ "L37": {
+  "src": "takes_noon/L37_x1.wav",
+  "whisper": false
+ },
+ "L38": {
+  "src": "takes_noon/L38_x1.wav",
+  "whisper": false
+ },
+ "L39": {
+  "src": "takes_noon/L39_x1.wav",
+  "whisper": false
+ },
+ "L40": {
+  "src": "takes_noon/L40_x1.wav",
+  "whisper": false
+ },
+ "L41": {
+  "src": "takes_noon/L41_x1.wav",
+  "whisper": false
+ },
+ "L42": {
+  "src": "takes_noon/L42_x1.wav",
+  "whisper": false
+ },
+ "L43": {
+  "src": "takes_noon/L43_x1.wav",
+  "whisper": false
+ },
+ "L44": {
+  "src": "takes_noon/L44_x1.wav",
+  "whisper": false
+ },
+ "L45": {
+  "src": "takes_noon/L45_x1.wav",
+  "whisper": false
+ },
+ "L46": {
+  "src": "takes_noon/L46_x1.wav",
+  "whisper": false
+ },
+ "L47": {
+  "src": "takes_noon/L47_x1.wav",
+  "whisper": false
+ },
+ "L48": {
+  "src": "takes_noon/L48_x1.wav",
+  "whisper": false
+ },
+ "L49": {
+  "src": "takes_noon/L49_x1.wav",
+  "whisper": false
+ },
+ "L50": {
+  "src": "takes_noon/L50_x1.wav",
+  "whisper": false
+ },
+ "L51": {
+  "src": "takes_noon/L51_x1.wav",
+  "whisper": false
+ },
+ "L52": {
+  "src": "takes_noon/L52_x1.wav",
+  "whisper": false
+ },
+ "L53": {
+  "src": "takes_noon/L53_x1.wav",
+  "whisper": false
+ },
+ "L54": {
+  "src": "takes_noon/L54_x1.wav",
+  "whisper": false
+ },
+ "L55": {
+  "src": "takes_noon/L55_x1.wav",
+  "whisper": false
+ },
+ "L56": {
+  "src": "takes_noon/L56_x1.wav",
+  "whisper": false
+ },
+ "L57": {
+  "src": "takes_noon/L57_x1.wav",
+  "whisper": false
+ },
+ "L58": {
+  "src": "takes_noon/L58_x1.wav",
+  "whisper": false
+ },
+ "L59": {
+  "src": "takes_noon/L59_x1.wav",
+  "whisper": false
+ },
+ "L60": {
+  "src": "takes_noon/L60_x1.wav",
+  "whisper": false
+ },
+ "L61": {
+  "src": "takes_noon/L61_x1.wav",
+  "whisper": false
+ },
+ "L62": {
+  "src": "takes_noon/L62_x1.wav",
+  "whisper": false
+ },
+ "L63": {
+  "src": "takes_noon/L63_x1.wav",
+  "whisper": false
+ },
+ "L64": {
+  "src": "takes_noon/L64_x1.wav",
+  "whisper": false
+ },
+ "L65": {
+  "src": "takes_noon/L65_x1.wav",
+  "whisper": false
+ },
+ "L66": {
+  "src": "takes_noon/L66_x1.wav",
+  "whisper": false
+ },
+ "L67": {
+  "src": "takes_noon/L67_x1.wav",
+  "whisper": false
+ },
+ "L68": {
+  "src": "takes_noon/L68_x1.wav",
+  "whisper": false
+ },
+ "L69": {
+  "src": "takes_noon/L69_x1.wav",
+  "whisper": false
+ }
+}

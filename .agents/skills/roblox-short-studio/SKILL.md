@@ -64,7 +64,7 @@ Steps 3 to 7 have a tested command each: `references/production.md`. Do not impr
 | Question | Answer |
 |---|---|
 | How long? | 45 to 90 s. Longer only if new things keep happening. Under 60 s: one twist |
-| How fast? | 1.25 x normal over the whole video, about 3.1 words a second. From words and acting first, tempo last |
+| How fast? | Lively: about 3.55 words a second over the whole video, pauses included (fine: 3.25 to 4.1). `pace.py` shortens the pauses, then speeds the voice up by as much as 1.25x, pitch unchanged. His own recordings too |
 | Straight or jumping in time? | Straight, unless told straight it gets worse |
 | "In this town..."? | At most one video in four |
 | How many people? | Two or three who matter |

@@ -33,7 +33,7 @@ body     arms round the book, wet feet
 1. Whole scenes of 2 to 4 sentences sound more natural than single words. Cut afterwards.
 2. ElevenLabs: two takes of the hook, the joke and the last line, one elsewhere (credits). Free local voices: 3 to 6 versions of each important line, with different directions, not only another random seed. One of them "too much" on purpose.
 3. Choose: words correct, stress on the right word, feeling clear **without the text**, fits the line before.
-4. Speed: ask for "fast, chatting to a friend" and re-record. Stretching is the last step, 1.12x at most (`tempo_max` in `config/approved.json`).
+4. Speed: ask for "fast, chatting to a friend" and re-record. Speeding up is the last step, 1.25x at most, pitch unchanged (`tempo_max` in `config/approved.json`).
 5. Trim every start and end to 20 to 40 ms. The gaps come from the timeline, not from the file.
 6. Light cleaning: low cut at 80 Hz, soft compression, a little less "s", the same small room for a place. Leave breaths in, quieter.
 7. Real reactions are cast too: a gasp, "mm", a laugh, a sigh. Two to six per film do more for life than any effect.
@@ -49,7 +49,7 @@ Text to speech that reads tags acts them out. Give the user the script with them
 - Seen in the ElevenLabs app (27 Dec 2026): it shows the tags highlighted in the text.
 - One voice per character. Speaker names typed into the text may be read aloud: put each part under its own speaker. If names were read anyway, `voice/cut_lines.py` drops words that are not in the script.
 - **From the recording to the timeline, rights, casting sheet, quicker pace:** `elevenlabs.md`.
-- **Keep the acting in processing.** Do not even out the differences between whisper and shout, keep breaths and laughs, speed up 1.12x at most.
+- **Keep the acting in processing.** Do not even out the differences between whisper and shout, keep breaths and laughs, speed up 1.25x at most.
 
 ## 4. Tools
 ElevenLabs first (`elevenlabs.md`). A person with a signed release is better still. Local models (Qwen3-TTS, Apache 2.0; Chatterbox Turbo, MIT) are free but were rejected twice as final voices: timing tests only.

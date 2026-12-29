@@ -173,17 +173,17 @@ Straight order is the default. Break it only if this test is passed: *tell it st
 | Unreliable narrator | picture and words disagree | the picture never lies |
 
 ## 8. Script
-**Word budget.** Speech speed over the *whole* video, silences included: **aim at 3.0 to 3.4 words a second** (1.25 x normal, `craft.md` in `video-master`), 3.5 at most (`story_check.py` and `pace.py` use the same limits from `config/approved.json`). A fast comedy may go higher when he says yes to it. Both finished videos had 2.5 and felt slow. Hits lie between 3.0 and 4.6.
+**Word budget.** Speech speed over the *whole* video, silences included: **aim at about 3.55 words a second** (`craft.md` in `video-master`), 3.25 to 4.1 is fine (`story_check.py` and `pace.py` use the same limits from `config/approved.json`). A fast comedy may go higher when he says yes to it. Both finished videos had 2.5 and felt slow. Hits lie between 3.0 and 4.6.
 
 | Length | Words | Shots |
 |---|---|---|
-| 45 s | 135-155 | 24-32 |
-| 65 s | 195-220 | 35-45 |
-| 90 s | 270-305 | 48-62 |
-| 120 s | 360-410 | 62-80 |
+| 45 s | 150-175 | 24-32 |
+| 65 s | 215-250 | 35-45 |
+| 90 s | 300-345 | 48-62 |
+| 120 s | 400-460 | 62-80 |
 
 - First two thirds 3.4 to 4.6 words a second in the lines. Crisis 1.5 to 2.8, filled with action, not with emptiness.
-- Slow result? In this order: **take out empty words, record a faster and livelier take, shorten gaps, add an event. Stretching the finished file comes last** (at most 1.12x). Count the pauses inside lines too: Nine was silent for 25 of its 102 s.
+- Slow result? In this order: **take out empty words, record a faster and livelier take, shorten gaps, add an event. Stretching the finished file comes last** (at most 1.25x). Count the pauses inside lines too: Nine was silent for 25 of its 102 s.
 - Average sentence 4 to 9 words. None over 18.
 - **Every line does two jobs** out of four: moves the plot, shows character, is funny, plants something.
 - **Say what the picture cannot show.** Picture: she is crying. Line: "It was warm." Not: "She was sad."

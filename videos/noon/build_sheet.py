@@ -36,10 +36,10 @@ sec('L06-0.1', 'L07-0.1', 6, clock(6, 62) + [low(0, 36, .5, 74), low(2, 39, .5, 
 sec('L07-0.1', 'L08-0.12', 10, tune(['horns'], 84, 0, 1.5, 0, KING) + tune(['horns', 'strings'], 92, 6, .9, 5, KING, 1.4) + [low(i, [36, 36, 39, 38, 36, 34, 32, 32, 31, 31][i], .8, 86 + i) for i in range(10)] + pad('Cm', 0, 6, 54) + pad('Ab', 6, 2, 64) + pad('G', 8, 2, 70) + [(i, 'timp', 36 + 12 * (i % 2), .6, 78 + 2 * i) for i in range(6, 10)], (80, 200))
 # 5 he got thirsty: a fat giant on tiptoe, then the river comes up like a carpet
 sec('L08-0.12', 'L08.w5-0.05', 4, [(0, 'bassoon', 48, .5, 80), (1, 'bassoon', 51, .5, 78), (2, 'bassoon', 50, .5, 78), (3, 'bassoon', 43, .8, 82), low(0, 36), low(2, 43)], (80, 260))
-sec('L08.w5-0.05', 'L09-0.05', 8, oom(['Cm', 'Fm', 'G', 'Cm'], 78) + harp(1.5, (48, 51, 55, 60, 63, 67, 72, 75, 79, 84), 68) + [(4 + i / 2, 'flute', m, .4, 66) for i, m in enumerate((84, 82, 80, 79, 77, 75, 74, 72))], (90, 230))
+sec('L08.w5-0.05', 'L09-0.05', 6, oom(['Cm', 'Fm', 'G'], 78) + harp(1, (48, 51, 55, 60, 63, 67, 72, 75, 79, 84), 68) + [(3.5 + i / 4, 'flute', m, .24, 66) for i, m in enumerate((84, 82, 80, 79, 77, 75, 74, 72))], (90, 230))
 sec('L09-0.05', 'L11.e+0.02', 4, pad('Cm', 0, 4, 42, 'trem') + [low(0, 36, 4, 62), (2.6, 'horns', 55, 1.2, 62)], (50, 150))
 # 6 my brother: four seconds, a drum roll and a very long flight
-sec('L12-0.08', 'L12.w3-0.03', 2, uke(0, 'F', 78) + uke(1, 'G', 78) + [low(0, 41), low(1, 43)], (80, 260))
+sec('L12-0.08', 'L12.w3-0.03', 4, uke(0, 'F', 70) + uke(2, 'F', 78) + uke(3, 'G', 78) + [low(0, 41), low(2, 41), low(3, 43)], (80, 260))
 sec('L12.w3-0.03', 'L13-0.06', 4, [(i / 4, 'timp', 43, .2, 60 + 5 * i) for i in range(8)] + harp(2, (60, 64, 67, 72, 76, 79, 84, 88), 74) + [(2, 'taiko', 48, .5, 98), (2, 'horns', 55, .6, 92), low(2, 36, .8, 98)], (80, 260))
 sec('L13-0.06', 'L14-0.12', 6, sum([uke(i, c, 76) for i, c in enumerate(('C', 'C', 'F', 'F', 'G', 'C'))], []) + [(3, 'flute', 79, .5, 62), (3.5, 'flute', 81, .5, 62), (4, 'flute', 83, .5, 62), (4.5, 'glock', 96, 1, 54), low(0, 36), low(2, 41), low(4, 43)], (80, 200))
 # 7 my turn: one clarinet between giants
@@ -49,7 +49,7 @@ hit('L15.w8+0.05', [('pizz', 60, .3, 82), ('bassoon', 43, .4, 74)]);
 sec('L16-0.08', 'L18-0.12', 4, oom(['Am', 'F'], 74), (60, 190))
 # 8 the idea: sunset music, stop, and noon is one tiny bell
 sec('L18-0.12', 'L18.w5-0.06', 4, run8(0, 4, [57, 64, 60, 64], 84, [33, 40, 41, 43]) + drums(4, 84), (80, 260))
-sec('L18.w5-0.06', 'L19-0.1', 6, pad('F', 0, 2, 50) + pad('G', 2, 4, 54) + tune(['celesta', 'pizz'], 70, 0, 1) + tune(['glock'], 48, 0, 1, 12) + [low(0, 41, 2, 64), low(2, 43, 3, 66)], (80, 260))
+sec('L18.w5-0.06', 'L19-0.1', 4, pad('F', 0, 1.4, 50) + pad('G', 1.4, 2.6, 54) + tune(['celesta', 'pizz'], 70, 0, .7) + tune(['glock'], 48, 0, .7, 12) + [low(0, 41, 1.4, 64), low(1.4, 43, 2, 66)], (80, 260))
 # 9 day one: the clock, and nothing moves
 sec('L19-0.1', 'L20-0.06', 6, clock(6, 54) + [low(0, 36, .4, 66), (2, 'pizz', 67, .3, 66), (3, 'pizz', 67, .3, 68), (4, 'trem', 67, 1.6, 48)], (80, 230))
 sec('L20-0.06', 'L21-0.1', 6, oom(['C', 'F', 'G7'], 72) + [(t, 'bassoon', m, .4, 72) for t, m in ((0, 60), (.5, 59), (1, 57), (2, 53), (2.5, 55), (3, 57), (4, 55), (5, 48))], (80, 230))
@@ -112,7 +112,7 @@ sec('L67-0.08', 'L68-0.05', 4, uke(0, 'F', 76) + uke(1, 'G', 76) + uke(2, 'G', 7
 sec('L68-0.05', 'L69-0.08', 4, [(t, 'bassoon', m, .4, 76) for t, m in ((0, 60), (.5, 59), (1, 57), (2, 53), (3, 48))] + [low(0, 41), low(2, 43), low(3, 36)], (90, 260))
 # 19 everybody, then only her
 sec('L69-0.08', 'L69.w4-0.05', 4, run8(0, 4, [60, 67, 64, 67], 88, [36, 43, 41, 43]) + drums(4, 88) + pad('F', 0, 2, 64) + pad('G', 2, 2, 66) + [(0, 'horns', 60, 1.8, 78), (2, 'horns', 62, 1.8, 80)], (80, 260))
-sec('L69.w4-0.05', 'L69.w8-0.03', 4, tune(['strings', 'piano'], 84, 0, 1) + tune(['glock'], 54, 0, 1, 12) + tune(['horns'], 74, 0, 1, -12) + pad('F', 0, 2, 60) + pad('G', 2, 2, 68) + [low(0, 41, 2, 82), low(2, 43, 2, 88)], (80, 330))
+sec('L69.w4-0.05', 'L69.w8-0.03', 2, tune(['strings', 'piano'], 84, 0, .5, last=1) + tune(['glock'], 54, 0, .5, 12, last=1) + tune(['horns'], 74, 0, .5, -12, last=1) + pad('F', 0, 1, 60) + pad('G', 1, 1, 68) + [low(0, 41, 1, 82), low(1, 43, 1, 88)], (80, 330))
 hit('L69.w8-0.02', HOME)
 S = dict(music=dict(sections=SEC, stops=[], stabs=STAB), foley=[], replay=[], oncam=[], loop=True,
          silences=[dict([('from', 'L55.e+0.08'), ('to', 'L57-0.12'), ('amb', -14), ('why', 'the castle stops in the air')])])
