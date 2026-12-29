@@ -1,5 +1,9 @@
 # Changelog
 
+## 4.1.0 (29 Dec 2026): two questions before every video
+- Claude asks each time: his audio or generated audio, and fast or normal mode.
+- `setup.sh` always installs fast mode. Fast and normal pieces are never mixed in one video.
+
 ## 4.0.0 (29 Dec 2026): Video Master Studio
 A new repository made from `roblox-video-master-production-skill` (with its rules of 28 Dec) and the storytelling skill 1.6.0 of `yt-skills-library`. Both old repositories are unchanged.
 - **One master skill for every kind of video:** `video-master` = youtube-quality + unified-storytelling-skill, contradictions removed: who picks the idea, pace, scores, number of rounds, moderate faults.

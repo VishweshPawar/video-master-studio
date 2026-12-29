@@ -2,12 +2,12 @@
 
 | # | Method | State (29 Dec 2026) |
 |---|---|---|
-| **1** | **The owner supplies the audio** (ElevenLabs), one file for the whole video or one per character: `elevenlabs.md` | **standard**, used for two finished videos |
-| 2 | Qwen3-TTS on Hugging Face, stored voices Dad and Grandma: below | on request; free, waits in a queue, some runs were refused |
+| **1** | **The owner supplies the audio** (ElevenLabs), one file for the whole video or one per character: `elevenlabs.md` | used for two finished videos |
+| 2 | Qwen3-TTS on Hugging Face, stored voices Dad and Grandma: below | when you make the audio; free, waits in a queue, some runs were refused |
 | 3 | Qwen3-TTS on this computer: `studio/voice/setup_local_voices.sh`, 8 GB | rejected twice as a final voice: timing tests only |
 | 4 | Others (Chatterbox, VoxCPM2, Kokoro) | not tested, `PENDING.md` |
 
-Start with 1 and say so. No audio, or he asks for something else: list the methods and let him choose. The chosen one fails: say so and ask, never switch silently.
+**Ask before every video:** "Will you give me the audio, or should I make it?" He gives it: method 1. You make it: list the methods and let him choose. The chosen one fails: say so and ask, never switch silently.
 
 With his audio also ask for the script and who says which line. Check that the plan it was made on allows videos that earn money.
 

@@ -33,7 +33,8 @@ GENRE · ENGINE     : a story (someone wants something) or a question that wants
 VOICE + TONE       : who is telling it · the owner's audio, or another method
 MATERIAL + LIMITS  : research, footage, maker, budget, things to avoid
 ```
-5. Open **one container and one genre**. Mixed video: the genre of the promise.
+5. **Before generating any video, ask him both, every time:** does he give the audio or do you make it, and fast or normal mode? The words: `AGENTS.md` of the repository, "Ask before every video" (decision D21).
+6. Open **one container and one genre**. Mixed video: the genre of the promise.
 
 | Container | File | | Genre | File |
 |---|---|---|---|---|

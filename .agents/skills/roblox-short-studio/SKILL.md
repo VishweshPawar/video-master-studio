@@ -13,7 +13,7 @@ description: Makes complete, original Roblox-style story Shorts with our own ren
 3. `python3 .agents/skills/video-master/tools/learn.py start`, and look at `db/productions.json`: the next video differs from the last ones in place, hero, hook and ending.
 4. New machine, new model or changed engine: `bash tests/run_all.sh` must end with ALL TESTS PASS before real work.
 
-5. **Voice:** the owner supplies the audio. None there, or he wants another method: `references/voices.md`.
+5. **Ask before every video:** does he give the audio or do you make it (`references/voices.md`), and fast or normal mode (`STUDIO_FAST=1` or nothing)? `AGENTS.md` has the words.
 
 ## 1. What makes this format work
 1. **A strange rule is the door, not the story.** The story is what one person does because of it, and whom it could cost them.

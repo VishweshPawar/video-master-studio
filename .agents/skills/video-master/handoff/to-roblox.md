@@ -10,7 +10,7 @@ Order for a Roblox Short: `learn.py start` and the last productions -> this skil
 - 45 to 90 seconds · 3.0 to 3.4 words a second (3.5 at most) as **overall** pace, silences included; inside that band their guide also wants fast and slow parts · first line 14 words or fewer · average sentence 4 to 9 words, none over 18 · "In this town" in at most one video of four · two or three people who matter · own voice for each character · hook family, shape, tone and ending different from the last videos.
 - Word budgets: 45 s 135-155 · 65 s 195-220 · 90 s 270-305.
 - **Decide this before the idea:** a quiet, slow story does not fit their pace band. In our test a tender script with 108 words in 60 s failed their check on exactly that point, while a script planned with these limits passed with 0 FAIL. So choose an idea that carries the words, or ask the owner for an exception first.
-- The owner's audio is the standard voice; anything else is agreed before recording.
+- Before every video he is asked: his audio or yours, fast or normal mode (`AGENTS.md`).
 
 ## From our script to `story.json`
 Start from `../roblox-short-studio/examples/story.json`. Their `../roblox-short-studio/references/story.md` section 8 explains the fields.

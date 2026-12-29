@@ -2,8 +2,11 @@
 
 Claude: when he asks "what is pending?", or after a finished video, remind him in one line. Tick a point only when it is tested, and write the lesson with `learn.py`.
 
-## 0. One quick decision: faster videos on your own computer
-- [ ] The fast way makes a video about four times faster on an ordinary computer. The pictures look the same to me, but they are a little under the likeness limit he approved (0.976 to 0.982, limit 0.985), so only he may say yes. Claude: show him `tests/out/compare.jpg` made with `STUDIO_FAST=1` (above = approved, below = fast). Until then render with it only for tests. After his yes: make it the default in `studio/engine/render.mjs` and accept the pictures with his words (`tests/regress.py --accept`).
+## 0. Compare fast and normal mode
+- [ ] He tries both once, when he has time, with the same piece of 30 seconds or less. Claude: remind him before each video until this is done.
+- [ ] Write down which one he likes with `learn.py`. Claude still asks before every video, unless he says otherwise.
+
+What is known: fast is about four times quicker on an ordinary computer. Its pictures are a little under the approved likeness (0.975 to 0.982, limit 0.985); no difference was seen in 6 test pictures. That is why normal stays the approved one.
 
 ## 1. A better AI voice, close to ElevenLabs
 - [ ] Write lines the way people talk

@@ -38,10 +38,10 @@ A folder with skills (instructions Claude follows) and tools (programs that make
 | | 1-minute Short | 10-minute video |
 |---|---|---|
 | Claude on the web (cloud) | 15 to 20 minutes | about 3 hours |
-| Your computer, normal way | about 1.5 hours | about 15 hours |
-| Your computer, fast way (needs your yes once, see `PENDING.md`) | about 25 minutes | about 4 hours |
+| Your computer, normal mode | about 1.5 hours | about 15 hours |
+| Your computer, fast mode | about 25 minutes | about 4 hours |
 
-So for now: **plan on your computer, make the final video in the cloud,** or say yes to the fast way.
+Claude asks you before every video: fast or normal mode? In the cloud both take about the same time. Fast pictures look almost the same as normal ones.
 
 ## Step 1: Linux inside Windows (skip it on Linux)
 1. Click Start, type **PowerShell**, right-click it, choose **Run as administrator**.

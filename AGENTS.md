@@ -13,11 +13,18 @@ Makes and improves YouTube videos. The owner is not a programmer: **explain ever
 2. `bash setup.sh`, then `bash tests/run_all.sh`.
 3. Tell him what works, what is missing and what he has to do himself (accounts, passwords).
 
+## Ask before every video, every time
+Before any video is generated, a test too, ask him these two questions together and wait for the answers. An earlier answer counts only for that video.
+1. **Audio:** "Will you give me the audio, or should I make it?" He gives it: ask for the file, the script and who says which line. You make it: list the methods in `.agents/skills/roblox-short-studio/references/voices.md`, and with Qwen3-TTS tell him about the wait first.
+2. **Fast or normal mode?** Tell him the expected time for both. Normal: the approved pictures. Fast: about four times quicker on an ordinary computer, pictures almost the same; in the Claude cloud both take about the same time.
+
+Fast mode: put `STUDIO_FAST=1` in front of the render command (only the Roblox engine has it). Normal mode: nothing. Until he has tried both, remind him in one line that he wanted to compare them.
+
 ## Rules
 - Story before pictures. Three pitches, he picks, then build.
 - Fix only major faults a normal viewer notices (P0, P1). One review, one round of fixes, one final render. Deliver one video file, in the best quality.
 - **A test video is never longer than 30 seconds.** Long renders: tell him the expected time first.
-- He supplies the audio; fit the pictures to it. Qwen3-TTS only when he asks: warn him about the wait, then keep trying until it is done (`.agents/skills/roblox-short-studio/references/voices.md`).
+- His audio: fit the pictures to it. Qwen3-TTS: keep trying until it is done.
 - With every finished video: a short, catchy title, a description and tags, researched from what works in the niche now, saved in `videos/NAME/youtube.md`. No voice credit in them.
 - No paid generation, new tool or download from GitHub without his yes.
 - Never change `config/approved.json`, `tests/baseline` or an asset by hand: `quality_lock.py`, `tests/regress.py --accept`, `tools/assets.py --accept`.

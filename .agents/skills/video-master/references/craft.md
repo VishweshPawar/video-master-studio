@@ -19,7 +19,7 @@ Pace that is only counted while somebody talks hides the pauses. Both first vide
 Number right, but does it sound hurried, unclear or flat? Then it is wrong. Compare with a reference video and let the owner listen: no number proves that a voice sounds good.
 
 ## Voices
-- Standard: **the owner supplies the audio** (made in ElevenLabs). Fit pictures to it, do not re-voice it. Every person has an own voice: different in at least two of pitch, speed, roughness, rhythm. Never one voice for all unless he wants it for that video.
+- **Ask before every video** whether he gives the audio or you make it. His audio: fit pictures to it, do not re-voice it. Every person has an own voice: different in at least two of pitch, speed, roughness, rhythm. Never one voice for all unless he wants it for that video.
 - Every line gets a verb and a listener ("begs her sister"), a feeling, a strength. Neighbours differ.
 - Never the voice of a real person without a written yes. Licence must allow paid videos.
 - A wrong or missing word is a new take. One measurement alone is no reason for one.

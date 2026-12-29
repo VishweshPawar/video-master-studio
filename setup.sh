@@ -29,8 +29,9 @@ if [ "$CHECK" != --check ]; then
   fi
   if ! pw_ok; then
     echo "== 2/5 The browser that draws the pictures"; SN=(); [ -w "$(npm root -g)" ] || [ -w "$(dirname "$(npm root -g)")" ] || SN=("${SUDO[@]}")
-    "${SN[@]}" npm i -g playwright && "$(npm root -g)/playwright/cli.js" install --with-deps chromium && "${SUDO[@]}" apt-get install -y -q mesa-vulkan-drivers || echo "The browser could not be installed: see the message above."
+    "${SN[@]}" npm i -g playwright && "$(npm root -g)/playwright/cli.js" install --with-deps chromium || echo "The browser could not be installed: see the message above."
   fi
+  ls /usr/share/vulkan/icd.d/lvp_icd*.json >/dev/null 2>&1 || { "${SUDO[@]}" apt-get update -q >/dev/null; "${SUDO[@]}" apt-get install -y -q mesa-vulkan-drivers >/dev/null; } || echo "Fast mode could not be installed. Normal mode still works."
   echo "== 3/5 Video and sound tools (about 2 minutes)"; bash studio/setup.sh || echo "The video tools are not complete: see the message above."
   echo "== 4/5 Speech to words with times (faster-whisper)"
   [ -x tools/venv/bin/python ] || python3 -m venv tools/venv; tools/venv/bin/python -m pip install -q faster-whisper==1.2.1 "av<18" || echo "faster-whisper could not be installed: see the message above."
@@ -48,5 +49,6 @@ bash studio/setup.sh --check >/dev/null 2>&1; row $? "Roblox maker        engine
 tools/venv/bin/python -c 'import faster_whisper' 2>/dev/null; row $? "faster-whisper      times words for captions and scenes"
 graphify --version >/dev/null 2>&1; row $? "Graphify            finds things without reading everything"
 for s in video-master roblox-short-studio ponytail faster-whisper graphify; do [ -f .agents/skills/$s/SKILL.md ]; row $? "skill $s"; done
+ls /usr/share/vulkan/icd.d/lvp_icd*.json >/dev/null 2>&1 && echo "Fast mode: ready" || echo "Fast mode: not installed, normal mode works"
 echo "Optional: Hugging Face account (free Qwen3-TTS voice) · ElevenLabs account (your own audio)"; echo
 if [ $bad = 0 ]; then echo "READY. Now open Claude Code in this folder and say: Give me three video ideas."; else echo "NOT READY: something above is missing. Run  bash setup.sh  again, or show this list to Claude."; fi; exit $bad

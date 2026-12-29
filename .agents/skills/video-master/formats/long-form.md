@@ -31,7 +31,7 @@ A viewer's eye and ear tire of one mode. Between chapters change at least one: v
 Starting rules, **not proven yet** on a finished long video. Correct them with `learn.py` after the first one.
 1. **Script, then look, then a 30-second test, then the rest.** The test is the hardest 30 seconds, not the easiest. No long render before his yes to it.
 2. **Chapter by chapter:** each chapter is its own episode with its own files, rendered and checked alone, then joined without encoding twice. One fault costs one chapter, not the whole night.
-3. **Tell him the time first.** Measured with the Roblox engine on 4 cores: about 4 minutes for 15 seconds, so roughly 2.5 to 3 hours for 10 minutes. That is the cloud. On an ordinary computer it is about 15 hours, or 4 with the fast way (`PENDING.md`, point 0).
+3. **Tell him the time first.** Measured with the Roblox engine on 4 cores: about 4 minutes for 15 seconds, so roughly 2.5 to 3 hours for 10 minutes. That is the cloud. On an ordinary computer it is about 15 hours, or 4 in fast mode.
 4. Keep people, places and light the same across chapters: one cast sheet, one place list.
 5. Loudness is measured over the whole film, not per chapter.
 6. The reviewer looks at the first 60 seconds, every chapter seam, the 40 to 60 % zone and the last minute completely, the rest in steps.
