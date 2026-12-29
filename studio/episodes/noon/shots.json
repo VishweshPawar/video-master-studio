@@ -124,7 +124,8 @@
        "face": "grin",
        "look": "cam"
       }
-     ]
+     ],
+     "gy": 0.17
     },
     {
      "id": "dobb",
@@ -142,7 +143,8 @@
        "look": "gran"
       }
      ],
-     "hold": "tomato"
+     "hold": "tomato",
+     "gy": 0.17
     }
    ],
    "props": [
@@ -370,7 +372,8 @@
        "face": "laugh",
        "look": null
       }
-     ]
+     ],
+     "gy": 0.17
     },
     {
      "id": "folk",
@@ -387,7 +390,8 @@
        "face": "yell",
        "look": null
       }
-     ]
+     ],
+     "gy": 0
     },
     {
      "id": "folk2",
@@ -404,7 +408,8 @@
        "face": "grin",
        "look": null
       }
-     ]
+     ],
+     "gy": 0.17
     }
    ],
    "props": [
@@ -1183,7 +1188,8 @@
         2
        ]
       }
-     ]
+     ],
+     "gy": 0.17
     }
    ],
    "props": [
@@ -1361,7 +1367,8 @@
        "face": "asleep",
        "look": null
       }
-     ]
+     ],
+     "gy": 0.17
     },
     {
      "id": "folk2",
@@ -1384,7 +1391,8 @@
        "face": "asleep",
        "look": null
       }
-     ]
+     ],
+     "gy": 0.17
     },
     {
      "id": "gran",
@@ -1413,7 +1421,8 @@
        "face": "asleep",
        "look": null
       }
-     ]
+     ],
+     "gy": 0.17
     },
     {
      "id": "miller",
@@ -1436,7 +1445,8 @@
        "face": "asleep",
        "look": null
       }
-     ]
+     ],
+     "gy": 0.17
     },
     {
      "id": "folk3",
@@ -1459,7 +1469,8 @@
        "face": "asleep",
        "look": null
       }
-     ]
+     ],
+     "gy": 0.17
     }
    ],
    "props": [
@@ -1757,7 +1768,8 @@
         36
        ]
       }
-     ]
+     ],
+     "gy": 0
     }
    ],
    "props": [
@@ -1885,7 +1897,8 @@
        "face": "asleep",
        "look": null
       }
-     ]
+     ],
+     "gy": 0
     }
    ],
    "props": [
@@ -2029,7 +2042,8 @@
        "face": "smug",
        "look": "folk3"
       }
-     ]
+     ],
+     "gy": 30
     },
     {
      "id": "folk3",
@@ -2046,7 +2060,8 @@
        "face": "scared",
        "look": "king"
       }
-     ]
+     ],
+     "gy": 30
     }
    ],
    "props": [
@@ -2201,7 +2216,8 @@
        "face": "grin",
        "look": "cam"
       }
-     ]
+     ],
+     "gy": 30
     }
    ],
    "props": [
@@ -2323,7 +2339,8 @@
        "face": "deadpan",
        "look": "folk3"
       }
-     ]
+     ],
+     "gy": 30
     },
     {
      "id": "folk3",
@@ -2344,7 +2361,8 @@
         -106.6
        ]
       }
-     ]
+     ],
+     "gy": 30
     }
    ],
    "props": [
@@ -2520,7 +2538,8 @@
        "face": "grin",
        "look": "cam"
       }
-     ]
+     ],
+     "gy": 30
     }
    ],
    "props": [
@@ -2657,7 +2676,8 @@
        "face": "smug",
        "look": "cam"
       }
-     ]
+     ],
+     "gy": 30
     },
     {
      "id": "mina",
@@ -2674,7 +2694,8 @@
        "face": "shocked",
        "look": "king"
       }
-     ]
+     ],
+     "gy": 30
     }
    ],
    "props": [
@@ -2818,7 +2839,8 @@
        "face": "smug",
        "look": null
       }
-     ]
+     ],
+     "gy": 30
     }
    ],
    "props": [
@@ -2953,7 +2975,8 @@
        "look": null
       }
      ],
-     "scale": 2.6
+     "scale": 2.6,
+     "gy": 30
     }
    ],
    "props": [
@@ -3077,7 +3100,8 @@
        "face": "relieved",
        "look": "cam"
       }
-     ]
+     ],
+     "gy": 0
     },
     {
      "id": "folk",
@@ -3094,7 +3118,8 @@
        "face": "shocked",
        "look": "king"
       }
-     ]
+     ],
+     "gy": 0
     }
    ],
    "props": [
@@ -3251,7 +3276,8 @@
        "face": "grin",
        "look": null
       }
-     ]
+     ],
+     "gy": 0
     },
     {
      "id": "dobb",
@@ -3268,7 +3294,8 @@
        "face": "shocked",
        "look": "king"
       }
-     ]
+     ],
+     "gy": 0.17
     }
    ],
    "props": [
@@ -3506,7 +3533,8 @@
        ],
        "dur": 2.6
       }
-     ]
+     ],
+     "gy": 0.17
     },
     {
      "id": "gran",
@@ -3523,7 +3551,8 @@
        "face": "shocked",
        "look": "king"
       }
-     ]
+     ],
+     "gy": 0.17
     },
     {
      "id": "folk",
@@ -3540,7 +3569,8 @@
        "face": "shocked",
        "look": "king"
       }
-     ]
+     ],
+     "gy": 0.17
     }
    ],
    "props": [
@@ -3747,7 +3777,8 @@
        "face": "grin",
        "look": "cam"
       }
-     ]
+     ],
+     "gy": 2.77
     }
    ],
    "props": [
@@ -3873,7 +3904,8 @@
         40
        ]
       }
-     ]
+     ],
+     "gy": -2.4
     },
     {
      "id": "dobb",
@@ -3895,7 +3927,8 @@
        ]
       }
      ],
-     "hold": "tomato"
+     "hold": "tomato",
+     "gy": -2.4
     },
     {
      "id": "gran",
@@ -3916,7 +3949,8 @@
         40
        ]
       }
-     ]
+     ],
+     "gy": -2.4
     },
     {
      "id": "miller",
@@ -3937,7 +3971,8 @@
         40
        ]
       }
-     ]
+     ],
+     "gy": -2.4
     },
     {
      "id": "folk",
@@ -3958,7 +3993,8 @@
         40
        ]
       }
-     ]
+     ],
+     "gy": -2.4
     }
    ],
    "props": [
@@ -4224,7 +4260,8 @@
        "face": "smug",
        "look": "cam"
       }
-     ]
+     ],
+     "gy": 30
     }
    ],
    "props": [
@@ -4331,7 +4368,8 @@
        "face": "deadpan",
        "look": "bro"
       }
-     ]
+     ],
+     "gy": 30
     },
     {
      "id": "bro",
@@ -4440,7 +4478,8 @@
        "face": "shocked",
        "look": null
       }
-     ]
+     ],
+     "gy": 30
     }
    ],
    "props": [
@@ -4750,7 +4789,8 @@
        "face": "yell",
        "look": null
       }
-     ]
+     ],
+     "gy": -8
     }
    ],
    "props": [
@@ -5104,7 +5144,8 @@
        "face": "deadpan",
        "look": "cam"
       }
-     ]
+     ],
+     "gy": 0.17
     },
     {
      "id": "folk",
@@ -5140,7 +5181,8 @@
        "face": "nervous",
        "look": "mina"
       }
-     ]
+     ],
+     "gy": 0.17
     },
     {
      "id": "folk3",
@@ -5176,7 +5218,8 @@
        "face": "nervous",
        "look": "mina"
       }
-     ]
+     ],
+     "gy": 0.17
     },
     {
      "id": "folk2",
@@ -5212,7 +5255,8 @@
        "face": "nervous",
        "look": "mina"
       }
-     ]
+     ],
+     "gy": 0.17
     },
     {
      "id": "miller",
@@ -5248,7 +5292,8 @@
        "face": "nervous",
        "look": "mina"
       }
-     ]
+     ],
+     "gy": 0.17
     }
    ],
    "props": [
@@ -5524,7 +5569,8 @@
        "face": "happy",
        "look": "cam"
       }
-     ]
+     ],
+     "gy": 0.17
     },
     {
      "id": "folk",
@@ -5545,7 +5591,8 @@
         0.8
        ]
       }
-     ]
+     ],
+     "gy": 0.17
     },
     {
      "id": "folk3",
@@ -5566,7 +5613,8 @@
         0.8
        ]
       }
-     ]
+     ],
+     "gy": 0.17
     }
    ],
    "props": [
@@ -5750,7 +5798,8 @@
        "face": "yell",
        "look": null
       }
-     ]
+     ],
+     "gy": 0.17
     },
     {
      "id": "folk2",
@@ -5773,7 +5822,8 @@
        "face": "yell",
        "look": null
       }
-     ]
+     ],
+     "gy": 0.17
     }
    ],
    "props": [
@@ -6328,7 +6378,8 @@
        ],
        "yaw": 150
       }
-     ]
+     ],
+     "gy": 0
     }
    ],
    "props": [
@@ -6568,7 +6619,8 @@
        "face": "smug",
        "look": "cam"
       }
-     ]
+     ],
+     "gy": 0
     },
     {
      "id": "folk2",
@@ -6585,7 +6637,8 @@
        "face": "smug",
        "look": "cam"
       }
-     ]
+     ],
+     "gy": 0
     },
     {
      "id": "gran",
@@ -6602,7 +6655,8 @@
        "face": "happy",
        "look": null
       }
-     ]
+     ],
+     "gy": 0
     }
    ],
    "props": [
@@ -6785,7 +6839,8 @@
        "face": "grin",
        "look": null
       }
-     ]
+     ],
+     "gy": 0.17
     },
     {
      "id": "folk",
@@ -6802,7 +6857,8 @@
        "face": "happy",
        "look": null
       }
-     ]
+     ],
+     "gy": 0.17
     },
     {
      "id": "folk3",
@@ -6819,7 +6875,8 @@
        "face": "laugh",
        "look": null
       }
-     ]
+     ],
+     "gy": 0.17
     },
     {
      "id": "mina",
@@ -6836,7 +6893,8 @@
        "face": "deadpan",
        "look": "folk"
       }
-     ]
+     ],
+     "gy": 0.17
     }
    ],
    "props": [
@@ -7277,7 +7335,8 @@
        "face": "happy",
        "look": "cam"
       }
-     ]
+     ],
+     "gy": 0.17
     }
    ],
    "props": [
@@ -7396,7 +7455,8 @@
         2.4
        ]
       }
-     ]
+     ],
+     "gy": 0.17
     },
     {
      "id": "dobb",
@@ -7423,7 +7483,8 @@
         2
        ]
       }
-     ]
+     ],
+     "gy": 0.17
     }
    ],
    "props": [
@@ -7613,7 +7674,8 @@
        "face": "happy",
        "look": "cam"
       }
-     ]
+     ],
+     "gy": 0.17
     },
     {
      "id": "mina",
@@ -7634,7 +7696,8 @@
         2.4
        ]
       }
-     ]
+     ],
+     "gy": 0.17
     }
    ],
    "props": [
@@ -7820,7 +7883,8 @@
         2.4
        ]
       }
-     ]
+     ],
+     "gy": 0.17
     }
    ],
    "props": [
@@ -7967,7 +8031,8 @@
        "face": "yell",
        "look": "cam"
       }
-     ]
+     ],
+     "gy": 0.17
     }
    ],
    "props": [
@@ -8091,7 +8156,8 @@
         2
        ]
       }
-     ]
+     ],
+     "gy": 0.17
     },
     {
      "id": "dobb",
@@ -8114,7 +8180,8 @@
        "face": "shocked",
        "look": "mina"
       }
-     ]
+     ],
+     "gy": 0.17
     }
    ],
    "props": [
@@ -8338,7 +8405,8 @@
        "face": "happy",
        "look": "cam"
       }
-     ]
+     ],
+     "gy": 0.17
     }
    ],
    "props": [
@@ -8465,7 +8533,8 @@
        "face": "yell",
        "look": "cam"
       }
-     ]
+     ],
+     "gy": 0.17
     },
     {
      "id": "dobb",
@@ -8483,7 +8552,8 @@
        "look": "mina"
       }
      ],
-     "hold": "tomato"
+     "hold": "tomato",
+     "gy": 0.17
     }
    ],
    "props": [
@@ -8633,7 +8703,8 @@
        "face": "grin",
        "look": "cam"
       }
-     ]
+     ],
+     "gy": 0.17
     },
     {
      "id": "dobb",
@@ -8651,7 +8722,8 @@
        "look": "mina"
       }
      ],
-     "hold": "tomato"
+     "hold": "tomato",
+     "gy": 0.17
     }
    ],
    "props": [
@@ -8807,7 +8879,8 @@
        "face": "grin",
        "look": "cam"
       }
-     ]
+     ],
+     "gy": 0.17
     },
     {
      "id": "dobb",
@@ -8838,7 +8911,8 @@
        "face": "shocked",
        "look": "cam"
       }
-     ]
+     ],
+     "gy": 0.17
     }
    ],
    "props": [
@@ -9013,7 +9087,8 @@
        "face": "grin",
        "look": "cam"
       }
-     ]
+     ],
+     "gy": 0.17
     },
     {
      "id": "dobb",
@@ -9040,7 +9115,8 @@
         9
        ]
       }
-     ]
+     ],
+     "gy": 0.17
     }
    ],
    "props": [
@@ -9185,7 +9261,8 @@
        "face": "grin",
        "look": null
       }
-     ]
+     ],
+     "gy": 0.17
     },
     {
      "id": "dobb",
@@ -9206,7 +9283,8 @@
         8
        ]
       }
-     ]
+     ],
+     "gy": 0.17
     }
    ],
    "props": [
@@ -9357,7 +9435,8 @@
        "face": "grin",
        "look": "cam"
       }
-     ]
+     ],
+     "gy": 0.17
     },
     {
      "id": "dobb",
@@ -9374,7 +9453,8 @@
        "face": "worried",
        "look": null
       }
-     ]
+     ],
+     "gy": 0.17
     }
    ],
    "props": [
@@ -9525,7 +9605,8 @@
        ],
        "dur": 3.0
       }
-     ]
+     ],
+     "gy": 2.71
     },
     {
      "id": "king",
@@ -9542,7 +9623,8 @@
        "face": "smug",
        "look": null
       }
-     ]
+     ],
+     "gy": 30
     }
    ],
    "props": [
@@ -9711,7 +9793,8 @@
         -100
        ]
       }
-     ]
+     ],
+     "gy": 30
     }
    ],
    "props": [
@@ -9812,7 +9895,8 @@
        "face": "suspicious",
        "look": "mina"
       }
-     ]
+     ],
+     "gy": 30
     },
     {
      "id": "mina",
@@ -9835,7 +9919,8 @@
        "face": "happy",
        "look": "cam"
       }
-     ]
+     ],
+     "gy": 30
     }
    ],
    "props": [],
@@ -9960,7 +10045,8 @@
        "face": "smug",
        "look": "cam"
       }
-     ]
+     ],
+     "gy": 30
     }
    ],
    "props": [
@@ -10067,7 +10153,8 @@
        "face": "smug",
        "look": "cam"
       }
-     ]
+     ],
+     "gy": 30
     }
    ],
    "props": [],
@@ -10162,7 +10249,8 @@
         24
        ]
       }
-     ]
+     ],
+     "gy": 0.17
     },
     {
      "id": "folk2",
@@ -10183,7 +10271,8 @@
         24
        ]
       }
-     ]
+     ],
+     "gy": 0.17
     },
     {
      "id": "gran",
@@ -10204,7 +10293,8 @@
         24
        ]
       }
-     ]
+     ],
+     "gy": 0.17
     },
     {
      "id": "miller",
@@ -10225,7 +10315,8 @@
         24
        ]
       }
-     ]
+     ],
+     "gy": 0.17
     }
    ],
    "props": [
@@ -10443,7 +10534,8 @@
        "look": null
       }
      ],
-     "scale": 1
+     "scale": 1,
+     "gy": 30
     },
     {
      "id": "mina",
@@ -10460,7 +10552,8 @@
        "face": "angry",
        "look": "king"
       }
-     ]
+     ],
+     "gy": 30
     }
    ],
    "props": [],
@@ -10614,7 +10707,8 @@
        "look": null
       }
      ],
-     "scale": 1
+     "scale": 1,
+     "gy": 30
     },
     {
      "id": "mina",
@@ -10631,7 +10725,8 @@
        "face": "angry",
        "look": "king"
       }
-     ]
+     ],
+     "gy": 30
     }
    ],
    "props": [],
@@ -10763,7 +10858,8 @@
        "face": "yell",
        "look": "cam"
       }
-     ]
+     ],
+     "gy": 30
     }
    ],
    "props": [
@@ -11080,7 +11176,8 @@
        "face": "deadpan",
        "look": "cam"
       }
-     ]
+     ],
+     "gy": 30
     }
    ],
    "props": [
@@ -11211,7 +11308,8 @@
        "look": null
       }
      ],
-     "scale": 1
+     "scale": 1,
+     "gy": 30
     },
     {
      "id": "mina",
@@ -11228,7 +11326,8 @@
        "face": "angry",
        "look": "king"
       }
-     ]
+     ],
+     "gy": 30
     }
    ],
    "props": [
@@ -11425,7 +11524,8 @@
        "face": "yell",
        "look": null
       }
-     ]
+     ],
+     "gy": 30
     },
     {
      "id": "mina",
@@ -11448,7 +11548,8 @@
        "face": "scared",
        "look": "king"
       }
-     ]
+     ],
+     "gy": 30
     }
    ],
    "props": [
@@ -11834,7 +11935,8 @@
         60
        ]
       }
-     ]
+     ],
+     "gy": 0
     }
    ],
    "props": [
@@ -11973,7 +12075,8 @@
        "face": "happy",
        "look": "cam"
       }
-     ]
+     ],
+     "gy": 30
     },
     {
      "id": "mina",
@@ -11996,7 +12099,8 @@
        "face": "deadpan",
        "look": "cam"
       }
-     ]
+     ],
+     "gy": 30
     }
    ],
    "props": [
@@ -12186,7 +12290,8 @@
        "look": null
       }
      ],
-     "scale": 1.15
+     "scale": 1.15,
+     "gy": 30
     },
     {
      "id": "mina",
@@ -12203,7 +12308,8 @@
        "face": "angry",
        "look": "king"
       }
-     ]
+     ],
+     "gy": 30
     }
    ],
    "props": [
@@ -12438,7 +12544,8 @@
        1.28,
        "inout"
       ]
-     ]
+     ],
+     "gy": 30
     },
     {
      "id": "mina",
@@ -12455,7 +12562,8 @@
        "face": "worried",
        "look": "king"
       }
-     ]
+     ],
+     "gy": 30
     }
    ],
    "props": [
@@ -12603,7 +12711,8 @@
        "look": null
       }
      ],
-     "scale": 1.28
+     "scale": 1.28,
+     "gy": 30
     },
     {
      "id": "mina",
@@ -12620,7 +12729,8 @@
        "face": "scared",
        "look": "king"
       }
-     ]
+     ],
+     "gy": 30
     }
    ],
    "props": [
@@ -12898,7 +13008,8 @@
         -84
        ]
       }
-     ]
+     ],
+     "gy": 30
     }
    ],
    "props": [
@@ -13453,7 +13564,8 @@
        "face": "laugh",
        "look": null
       }
-     ]
+     ],
+     "gy": 0
     },
     {
      "id": "folk",
@@ -13470,7 +13582,8 @@
        "face": "laugh",
        "look": null
       }
-     ]
+     ],
+     "gy": 0
     },
     {
      "id": "folk2",
@@ -13487,7 +13600,8 @@
        "face": "happy",
        "look": null
       }
-     ]
+     ],
+     "gy": 0
     }
    ],
    "props": [
@@ -13807,7 +13921,8 @@
        "face": "calm",
        "look": "cam"
       }
-     ]
+     ],
+     "gy": 30
     }
    ],
    "props": [
@@ -13925,7 +14040,8 @@
        "look": "cam"
       }
      ],
-     "scale": 1.28
+     "scale": 1.28,
+     "gy": 30
     }
    ],
    "props": [
@@ -14053,7 +14169,8 @@
        "look": null
       }
      ],
-     "scale": 1.35
+     "scale": 1.35,
+     "gy": 30
     },
     {
      "id": "mina",
@@ -14070,7 +14187,8 @@
        "face": "angry",
        "look": "king"
       }
-     ]
+     ],
+     "gy": 30
     }
    ],
    "props": [
@@ -14330,7 +14448,8 @@
        "face": "nervous",
        "look": "cam"
       }
-     ]
+     ],
+     "gy": 30
     }
    ],
    "props": [
@@ -14462,7 +14581,8 @@
        "yaw": 10
       }
      ],
-     "scale": 1.35
+     "scale": 1.35,
+     "gy": 30
     }
    ],
    "props": [
@@ -14653,7 +14773,8 @@
        "look": "mina"
       }
      ],
-     "scale": 1.35
+     "scale": 1.35,
+     "gy": 30
     },
     {
      "id": "mina",
@@ -14674,7 +14795,8 @@
         -110
        ]
       }
-     ]
+     ],
+     "gy": 30
     }
    ],
    "props": [
@@ -14824,7 +14946,8 @@
        "look": "cam"
       }
      ],
-     "scale": 1.35
+     "scale": 1.35,
+     "gy": 30
     }
    ],
    "props": [
@@ -14931,7 +15054,8 @@
        "face": "calm",
        "look": "cam"
       }
-     ]
+     ],
+     "gy": 30
     }
    ],
    "props": [],
@@ -15028,7 +15152,8 @@
        "face": "smug",
        "look": "cam"
       }
-     ]
+     ],
+     "gy": 30
     }
    ],
    "props": [],
@@ -15154,7 +15279,8 @@
        ]
       }
      ],
-     "scale": 1.35
+     "scale": 1.35,
+     "gy": 30
     }
    ],
    "props": [
@@ -15299,7 +15425,8 @@
        "look": null
       }
      ],
-     "scale": 1.35
+     "scale": 1.35,
+     "gy": 30
     },
     {
      "id": "mina",
@@ -15316,7 +15443,8 @@
        "face": "calm",
        "look": null
       }
-     ]
+     ],
+     "gy": 30
     }
    ],
    "props": [
@@ -15553,7 +15681,8 @@
        "look": "cam"
       }
      ],
-     "scale": 1.35
+     "scale": 1.35,
+     "gy": 30
     }
    ],
    "props": [
@@ -15715,7 +15844,8 @@
        "look": "cam"
       }
      ],
-     "scale": 1.35
+     "scale": 1.35,
+     "gy": 30
     }
    ],
    "props": [
@@ -15865,7 +15995,8 @@
        "look": null
       }
      ],
-     "scale": 1.35
+     "scale": 1.35,
+     "gy": 30
     }
    ],
    "props": [
@@ -16001,7 +16132,8 @@
        "look": null
       }
      ],
-     "scale": 1.35
+     "scale": 1.35,
+     "gy": 30
     },
     {
      "id": "dobb",
@@ -16019,7 +16151,8 @@
        "look": "cam"
       }
      ],
-     "hold": "tomato"
+     "hold": "tomato",
+     "gy": 30
     }
    ],
    "props": [
@@ -16181,7 +16314,8 @@
        "look": "cam"
       }
      ],
-     "hold": "tomato"
+     "hold": "tomato",
+     "gy": 30
     },
     {
      "id": "king",
@@ -16199,7 +16333,8 @@
        "look": null
       }
      ],
-     "scale": 1.35
+     "scale": 1.35,
+     "gy": 30
     }
    ],
    "props": [
@@ -16401,7 +16536,8 @@
        "L55.w2+0.15",
        1.0
       ]
-     ]
+     ],
+     "gy": 30
     },
     {
      "id": "dobb",
@@ -16429,7 +16565,8 @@
        ]
       }
      ],
-     "hold": "tomato"
+     "hold": "tomato",
+     "gy": 30
     }
    ],
    "props": [
@@ -16621,7 +16758,8 @@
        "look": "cam"
       }
      ],
-     "hold": "tomato"
+     "hold": "tomato",
+     "gy": 30
     }
    ],
    "props": [
@@ -16725,7 +16863,8 @@
        "look": "cam",
        "blend": 0.12
       }
-     ]
+     ],
+     "gy": 30
     }
    ],
    "props": [
@@ -16824,7 +16963,8 @@
        "face": "calm",
        "look": "cam"
       }
-     ]
+     ],
+     "gy": 30
     },
     {
      "id": "king",
@@ -16841,7 +16981,8 @@
        "face": "shocked",
        "look": "mina"
       }
-     ]
+     ],
+     "gy": 30
     },
     {
      "id": "dobb",
@@ -16859,7 +17000,8 @@
        "look": "mina"
       }
      ],
-     "hold": "tomato"
+     "hold": "tomato",
+     "gy": 30
     }
    ],
    "props": [
@@ -17049,7 +17191,8 @@
        "face": "whisper",
        "look": "cam"
       }
-     ]
+     ],
+     "gy": 30
     }
    ],
    "props": [
@@ -17146,7 +17289,8 @@
        "face": "calm",
        "look": "cam"
       }
-     ]
+     ],
+     "gy": 30
     }
    ],
    "props": [
@@ -17249,7 +17393,8 @@
        "face": "smug",
        "look": "cam"
       }
-     ]
+     ],
+     "gy": 30
     }
    ],
    "props": [
@@ -17364,7 +17509,8 @@
      ],
      "wear": {
       "hat": false
-     }
+     },
+     "gy": 30
     },
     {
      "id": "mina",
@@ -17391,7 +17537,8 @@
         -94.4
        ]
       }
-     ]
+     ],
+     "gy": 30
     }
    ],
    "props": [
@@ -17543,7 +17690,8 @@
        "face": "grin",
        "look": "cam"
       }
-     ]
+     ],
+     "gy": 30
     },
     {
      "id": "king",
@@ -17567,7 +17715,8 @@
      ],
      "wear": {
       "hat": false
-     }
+     },
+     "gy": 30
     }
    ],
    "props": [
@@ -17745,7 +17894,8 @@
        "face": "suspicious",
        "look": "king"
       }
-     ]
+     ],
+     "gy": 0
     },
     {
      "id": "king",
@@ -17762,7 +17912,8 @@
        "face": "asleep",
        "look": null
       }
-     ]
+     ],
+     "gy": 0
     }
    ],
    "props": [
@@ -17916,7 +18067,8 @@
        "face": "crying",
        "look": null
       }
-     ]
+     ],
+     "gy": 0
     }
    ],
    "props": [
@@ -18032,7 +18184,8 @@
        "face": "soft",
        "look": null
       }
-     ]
+     ],
+     "gy": 0
     }
    ],
    "props": [
@@ -18149,7 +18302,8 @@
        "look": "cam"
       }
      ],
-     "hold": "nspoon"
+     "hold": "nspoon",
+     "gy": 0.17
     }
    ],
    "props": [
@@ -18275,7 +18429,8 @@
         2.4
        ]
       }
-     ]
+     ],
+     "gy": 0.17
     },
     {
      "id": "dobb",
@@ -18302,7 +18457,8 @@
        "face": "happy",
        "look": "cam"
       }
-     ]
+     ],
+     "gy": 0.17
     },
     {
      "id": "mina",
@@ -18319,7 +18475,8 @@
        "face": "smug",
        "look": "king"
       }
-     ]
+     ],
+     "gy": 0.17
     }
    ],
    "props": [
@@ -18546,7 +18703,8 @@
        "face": "grin",
        "look": null
       }
-     ]
+     ],
+     "gy": 0.17
     },
     {
      "id": "folk",
@@ -18563,7 +18721,8 @@
        "face": "happy",
        "look": null
       }
-     ]
+     ],
+     "gy": 0.17
     },
     {
      "id": "folk3",
@@ -18580,7 +18739,8 @@
        "face": "laugh",
        "look": null
       }
-     ]
+     ],
+     "gy": 0.17
     },
     {
      "id": "folk2",
@@ -18597,7 +18757,8 @@
        "face": "laugh",
        "look": null
       }
-     ]
+     ],
+     "gy": 0.17
     }
    ],
    "props": [
@@ -19031,7 +19192,8 @@
        "face": "smug",
        "look": "cam"
       }
-     ]
+     ],
+     "gy": 0.17
     },
     {
      "id": "dobb",
@@ -19048,7 +19210,8 @@
        "face": "happy",
        "look": "cam"
       }
-     ]
+     ],
+     "gy": 0.17
     }
    ],
    "props": [
