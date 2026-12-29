@@ -25,7 +25,7 @@
   ]
  },
  "reason": "Owner: Roblox videos must not feel slow. Jars ran at 3.11 words/s, measured hits at 3.3 to 4.6",
- "status": "proposed",
+ "status": "approved",
  "config": {
   "version": "3.0.0",
   "approved_on": "2026-12-27",
@@ -106,5 +106,30 @@
     "technical": 5
    }
   }
- }
+ },
+ "tested_on": "2026-12-29",
+ "tests": [
+  "PASS  rules   rules: 26/26",
+  "PASS  assets   assets: 151 files in 10 groups, all present and unchanged",
+  "PASS  pace   ",
+  "PASS  patient   ",
+  "PASS  skill   ",
+  "PASS  script   ",
+  "PASS  lint_bench   7 shots, 14.8 s, average 2.11, median 2.00, range 1.01-3.92, moving 2, 2+ people 3; 0 errors, 3 warnings",
+  "PASS  lint_shorter   49 shots, 68.9 s, average 1.41, median 1.33, range 0.60-3.45, moving 4, 2+ people 35; 0 errors, 14 warnings",
+  "PASS  lint_nine   65 shots, 102.2 s, average 1.57, median 1.44, range 0.53-2.77, moving 6, 2+ people 15; 0 errors, 114 warnings",
+  "PASS  mouths_shorter   RESULT: PASS",
+  "PASS  mouths_nine   RESULT: PASS",
+  "PASS  continuity_shorter   shorter: 551 moments, P0 1, P1 1, P2 21, P3 12 -> PASS",
+  "PASS  continuity_nine   nine: 814 moments, P0 0, P1 3, P2 13, P3 8 -> PASS",
+  "PASS  faults   planted faults: 14/14",
+  "PASS  rebuild   done /home/user/video-master-studio/tests/out/bench.mp4 normal mode 98 ms/frame",
+  "PASS  sync   RESULT: PASS  (26 pass, 0 P0, 0 P1, 0 P2, 2 P3) TEST ONLY, not a release check: small",
+  "PASS  late   PASS sound 1.7 s late -> P0, must be fixed ",
+  "PASS  regress   PASS picture nine: 5 stills, likeness min 0.9998 mean 1.0000   [>= 0.985]",
+  "ALL TESTS PASS"
+ ],
+ "gain": "Noon: 189.6 s of recording became 142.7 s, 3.58 words a second, 99 % of the words understood in the final mix; Jars ran at 3.11",
+ "owner": "Make the default speed of Roblox videos to 1.25x or adjust according to you but it should not feel slow.",
+ "version": "3.1.0"
 }

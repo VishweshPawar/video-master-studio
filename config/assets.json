@@ -296,6 +296,24 @@
    "history": [
     "2026-12-28: Forty Jars recording registered"
    ]
+  },
+  {
+   "name": "Noon: voice recording",
+   "version": "29 Dec 2026",
+   "purpose": "all speakers of \"I Trained at Noon\" in one file, as delivered by the owner",
+   "files": [
+    "studio/voice/takes_noon/full.mp3"
+   ],
+   "licence": "Recording given by the owner on 2026-12-29. Which voice service and which plan: not known yet, ask him",
+   "needed_by": "videos/noon",
+   "restore": "git history, or the owner's ElevenLabs history",
+   "warning": "Plan not known. On a free ElevenLabs plan: credit needed and no earning money with it",
+   "sha256": {
+    "studio/voice/takes_noon/full.mp3": "4bda8c11ad41b5aebbe3654c0ab486f6a81e821df2e702a73d92120dddbe7a9d"
+   },
+   "history": [
+    "2026-12-29: his recording for I Trained at Noon"
+   ]
   }
  ]
 }
