@@ -2,7 +2,7 @@ import {lerp,clamp} from './util.js';
 import {canvas,texOf} from './textures.js';
 // Parametric drawn face. eo eye open, pu pupil size, bY brow height, bA brow angle (+ = angry), bC arch, bS brow asymmetry, lid = upper lid slant (+ angry, - sad), lo lower-lid push,
 // w mouth width, sm smile(+)/frown(-), op base open, rd roundness, te teeth, sk skew, wv wobble, bl blush, tr tears, sw sweat, sh small shake
-const F=(o)=>({eo:1,pu:1,ew:1,bY:0,bA:0,bC:.5,bS:0,lid:0,lo:0,w:.30,sm:.25,op:0,rd:0,te:0,sk:0,wv:0,bl:0,tr:0,sw:0,sh:0,cl:0,y:0,...o});
+const F=(o)=>({eo:1,pu:1,ew:1,bY:0,bA:0,bC:.5,bS:0,lid:0,lo:0,w:.30,sm:.25,op:0,rd:0,te:0,sk:0,wv:0,bl:0,tr:0,sw:0,sh:0,cl:0,y:0,wk:0,...o});
 export const FACES={
   neutral:F({sm:.12,w:.24}), happy:F({sm:.85,w:.34,bY:.25,bC:.8,lo:.18,bl:.35,op:.10,te:.5}), grin:F({sm:.95,w:.40,op:.34,te:1,bY:.2,lo:.28,bl:.2,bC:.7}),
   smug:F({eo:.62,sm:.55,w:.29,sk:.55,bS:.75,bY:.05,lid:.12,lo:.12,bC:.6}), worried:F({bA:-.75,bY:.25,sm:-.38,w:.23,pu:.88,eo:1.04,lid:-.18,wv:.15}),
@@ -13,6 +13,7 @@ export const FACES={
   deadpan:F({eo:.56,sm:0,w:.22,bY:-.12,bC:0,lid:0,pu:1}), sleepy:F({eo:.28,sm:-.05,w:.18,op:.12,rd:.7,bY:.25,bC:.4,lid:-.12}),
   laugh:F({cl:1,sm:1,w:.40,op:.86,te:.8,bY:.5,bC:.9,bl:.5,sh:.35}), relieved:F({cl:.0,eo:.70,sm:.6,w:.30,bA:-.45,bY:.35,op:.12,te:.4,bl:.35,lid:-.2,lo:.15}), whisper:F({eo:.86,sm:.05,w:.15,op:.16,rd:.8,bY:.35,bA:-.2,sk:.2}),
   asleep:F({eo:0,sm:.12,w:.18,bY:.10,bA:-.1,bC:.4}), soft:F({eo:1.05,sm:.35,w:.22,bA:-.35,bY:.2,pu:1.12}), calm:F({eo:.74,sm:.30,w:.26,bY:.08,lid:-.05}), hum:F({eo:.92,sm:.05,w:.12,op:.10,rd:.9,bY:.3,bA:-.25}),
+  oneeye:F({wk:1,eo:1.0,pu:.7,bA:-.6,bY:.4,bS:-.5,sm:-.4,w:.28,wv:.35,sw:.4}),
   chew:F({eo:1.05,bA:-.6,bY:.4,sm:.45,w:.30,wv:.35,pu:.7,te:0,op:0,bl:.2,sw:.35}), blank:F({eo:1.1,pu:.6,sm:0,w:.14})
 };
 export function mixFace(a,b,k){const o={};for(const q in b)o[q]=lerp(a[q],b[q],k);return o}
@@ -26,7 +27,7 @@ export class Face{
     const jx=f.sh*.004*Math.sin(wob*2.4),jy=f.sh*.004*Math.cos(wob*3.7); x.translate(jx,jy);
     const eyY=.497-f.y, ex=.205, ew=.098*f.ew*o.eyeR, eh0=.124*o.eyeR; const mY=.765;
     if(f.bl>.02)for(const s of [-1,1]){const g=x.createRadialGradient(.5+s*.30,.63,0,.5+s*.30,.63,.09);g.addColorStop(0,`rgba(240,96,80,${.42*f.bl})`);g.addColorStop(1,'rgba(240,96,80,0)');x.fillStyle=g;x.fillRect(.5+s*.30-.1,.52,.2,.22)}
-    for(const s of [-1,1]){ const cx=.5+s*ex; let open=clamp(f.eo*(1-blink),0,1.4); const closed=f.cl>.5||open<.12;
+    for(const s of [-1,1]){ const cx=.5+s*ex; let open=clamp(f.eo*(1-blink)*(s<0?1-f.wk:1),0,1.4); const closed=f.cl>.5||open<.12;
       if(closed){ x.strokeStyle=INK;x.lineWidth=.026;x.beginPath(); const up=f.cl>.5?1:-.45; x.moveTo(cx-ew*1.02,eyY+.02*up);x.quadraticCurveTo(cx,eyY-.085*up,cx+ew*1.02,eyY+.02*up);x.stroke(); }
       else{ const eh=eh0*Math.max(1,open); x.save(); x.beginPath();x.ellipse(cx,eyY,ew,eh,0,0,7);x.fillStyle='#fdfdfb';x.fill();x.clip();
         const g=x.createLinearGradient(0,eyY-eh,0,eyY+eh);g.addColorStop(0,'rgba(70,60,90,.42)');g.addColorStop(.4,'rgba(70,60,90,0)');x.fillStyle=g;x.fillRect(cx-ew,eyY-eh,ew*2,eh*2);

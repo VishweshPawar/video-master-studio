@@ -76,3 +76,5 @@ import {NPROPS,NHOLD} from './nine.js';
 Object.assign(PROPS,NPROPS);Object.assign(HOLD,NHOLD);
 import {JPROPS,JHOLD} from './jars.js';
 Object.assign(PROPS,JPROPS);Object.assign(HOLD,JHOLD);
+import {NOONPROPS,NOONHOLD} from './noon.js';
+Object.assign(PROPS,NOONPROPS);Object.assign(HOLD,NOONHOLD);

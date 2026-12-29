@@ -153,3 +153,5 @@ export class Char{
 }
 import {JCAST} from './jars.js';
 Object.assign(CAST,JCAST);
+import {NOONCAST} from './noon.js';
+Object.assign(CAST,NOONCAST);

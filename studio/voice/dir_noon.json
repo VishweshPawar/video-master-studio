@@ -1,0 +1,485 @@
+{
+ "L01": {
+  "wps": 3.69,
+  "gap": 0.2,
+  "inst": "Talks at a lively, natural pace, talking to a friend. Matter of fact.",
+  "max_stretch": 1.15,
+  "takes": 3
+ },
+ "L02": {
+  "wps": 3.6,
+  "gap": 0.2,
+  "inst": "Talks at a lively, natural pace, talking to a friend. Proud.",
+  "max_stretch": 1.15,
+  "takes": 3
+ },
+ "L03": {
+  "wps": 3.51,
+  "gap": 0.2,
+  "inst": "Talks at a lively, natural pace, talking to a friend. Dry.",
+  "max_stretch": 1.15,
+  "takes": 3
+ },
+ "L04": {
+  "wps": 3.96,
+  "gap": 0.14,
+  "inst": "Talks rapidly at a fast, natural chatting pace with no pauses. Matter of fact, warning.",
+  "max_stretch": 1.15,
+  "takes": 3
+ },
+ "L05": {
+  "wps": 3.6,
+  "gap": 0.2,
+  "inst": "Talks at a lively, natural pace, talking to a friend. Telling a secret.",
+  "max_stretch": 1.15,
+  "takes": 3
+ },
+ "L06": {
+  "wps": 3.51,
+  "gap": 0.2,
+  "inst": "Talks at a lively, natural pace, talking to a friend. Dry.",
+  "max_stretch": 1.15,
+  "takes": 3
+ },
+ "L07": {
+  "wps": 3.6,
+  "gap": 0.2,
+  "inst": "Talks at a lively, natural pace, talking to a friend. Awed.",
+  "max_stretch": 1.15,
+  "takes": 3
+ },
+ "L08": {
+  "wps": 3.69,
+  "gap": 0.2,
+  "inst": "Talks at a lively, natural pace, talking to a friend. Flat.",
+  "max_stretch": 1.15,
+  "takes": 3
+ },
+ "L09": {
+  "wps": 3.06,
+  "gap": 0.2,
+  "inst": "Talks at a lively, natural pace, talking to a friend. Smug.",
+  "max_stretch": 1.1,
+  "takes": 3
+ },
+ "L10": {
+  "wps": 3.78,
+  "gap": 0.2,
+  "inst": "Talks at a lively, natural pace, talking to a friend. Flat.",
+  "max_stretch": 1.15,
+  "takes": 3
+ },
+ "L11": {
+  "wps": 3.15,
+  "gap": 0.2,
+  "inst": "Talks at a lively, natural pace, talking to a friend. Smug.",
+  "max_stretch": 1.1,
+  "takes": 3
+ },
+ "L12": {
+  "wps": 3.6,
+  "gap": 0.2,
+  "inst": "Talks at a lively, natural pace, talking to a friend. Dry.",
+  "max_stretch": 1.15,
+  "takes": 3
+ },
+ "L13": {
+  "wps": 3.42,
+  "gap": 0.2,
+  "inst": "Talks at a lively, natural pace, talking to a friend. Dry.",
+  "max_stretch": 1.15,
+  "takes": 3
+ },
+ "L14": {
+  "wps": 3.6,
+  "gap": 0.2,
+  "inst": "Talks at a lively, natural pace, talking to a friend. Brave.",
+  "max_stretch": 1.15,
+  "takes": 3
+ },
+ "L15": {
+  "wps": 3.51,
+  "gap": 0.2,
+  "inst": "Talks at a lively, natural pace, talking to a friend. Dry.",
+  "max_stretch": 1.15,
+  "takes": 3
+ },
+ "L16": {
+  "wps": 3.6,
+  "gap": 0.2,
+  "inst": "Talks at a lively, natural pace, talking to a friend. Bossy.",
+  "max_stretch": 1.1,
+  "takes": 3
+ },
+ "L17": {
+  "wps": 3.78,
+  "gap": 0.2,
+  "inst": "Talks at a lively, natural pace, talking to a friend. Dry.",
+  "max_stretch": 1.15,
+  "takes": 3
+ },
+ "L18": {
+  "wps": 3.33,
+  "gap": 0.2,
+  "inst": "Talks at a lively, natural pace, talking to a friend. Thinking, then sure.",
+  "max_stretch": 1.15,
+  "takes": 3
+ },
+ "L19": {
+  "wps": 3.33,
+  "gap": 0.2,
+  "inst": "Talks at a lively, natural pace, talking to a friend. Effort.",
+  "max_stretch": 1.15,
+  "takes": 3
+ },
+ "L20": {
+  "wps": 3.69,
+  "gap": 0.2,
+  "inst": "Talks at a lively, natural pace, talking to a friend. Dry.",
+  "max_stretch": 1.15,
+  "takes": 3
+ },
+ "L21": {
+  "wps": 2.97,
+  "gap": 0.4,
+  "inst": "Takes time, leaves the words room, but never drags. Hushed.",
+  "max_stretch": 1.15,
+  "takes": 3
+ },
+ "L22": {
+  "wps": 2.7,
+  "gap": 0.4,
+  "inst": "Takes time, leaves the words room, but never drags. Amused.",
+  "max_stretch": 1.15,
+  "takes": 3
+ },
+ "L23": {
+  "wps": 3.15,
+  "gap": 0.2,
+  "inst": "Talks at a lively, natural pace, talking to a friend. Deeply happy.",
+  "max_stretch": 1.15,
+  "takes": 3
+ },
+ "L24": {
+  "wps": 3.6,
+  "gap": 0.2,
+  "inst": "Talks at a lively, natural pace, talking to a friend. Rising.",
+  "max_stretch": 1.15,
+  "takes": 3
+ },
+ "L25": {
+  "wps": 3.24,
+  "gap": 0.2,
+  "inst": "Talks at a lively, natural pace, talking to a friend. Excited.",
+  "max_stretch": 1.1,
+  "takes": 3
+ },
+ "L26": {
+  "wps": 3.78,
+  "gap": 0.2,
+  "inst": "Talks at a lively, natural pace, talking to a friend. Dry.",
+  "max_stretch": 1.15,
+  "takes": 3
+ },
+ "L27": {
+  "wps": 2.7,
+  "gap": 0.4,
+  "inst": "Takes time, leaves the words room, but never drags. Calm.",
+  "max_stretch": 1.1,
+  "takes": 3
+ },
+ "L28": {
+  "wps": 3.6,
+  "gap": 0.2,
+  "inst": "Talks at a lively, natural pace, talking to a friend. Calm.",
+  "max_stretch": 1.15,
+  "takes": 3
+ },
+ "L29": {
+  "wps": 2.7,
+  "gap": 0.4,
+  "inst": "Takes time, leaves the words room, but never drags. Calm, dry.",
+  "max_stretch": 1.1,
+  "takes": 3
+ },
+ "L30": {
+  "wps": 3.51,
+  "gap": 0.2,
+  "inst": "Talks at a lively, natural pace, talking to a friend. Determined.",
+  "max_stretch": 1.15,
+  "takes": 3
+ },
+ "L31": {
+  "wps": 2.7,
+  "gap": 0.4,
+  "inst": "Takes time, leaves the words room, but never drags. Smug.",
+  "max_stretch": 1.1,
+  "takes": 3
+ },
+ "L32": {
+  "wps": 3.78,
+  "gap": 0.2,
+  "inst": "Talks at a lively, natural pace, talking to a friend. Flat.",
+  "max_stretch": 1.15,
+  "takes": 3
+ },
+ "L33": {
+  "wps": 2.7,
+  "gap": 0.4,
+  "inst": "Takes time, leaves the words room, but never drags. Flat.",
+  "max_stretch": 1.1,
+  "takes": 3
+ },
+ "L34": {
+  "wps": 3.78,
+  "gap": 0.2,
+  "inst": "Talks at a lively, natural pace, talking to a friend. Flat.",
+  "max_stretch": 1.15,
+  "takes": 3
+ },
+ "L35": {
+  "wps": 3.69,
+  "gap": 0.2,
+  "inst": "Talks at a lively, natural pace, talking to a friend. Tense.",
+  "max_stretch": 1.15,
+  "takes": 3
+ },
+ "L36": {
+  "wps": 3.51,
+  "gap": 0.2,
+  "inst": "Talks at a lively, natural pace, talking to a friend. Dry.",
+  "max_stretch": 1.15,
+  "takes": 3
+ },
+ "L37": {
+  "wps": 3.51,
+  "gap": 0.2,
+  "inst": "Talks at a lively, natural pace, talking to a friend. Dry.",
+  "max_stretch": 1.15,
+  "takes": 3
+ },
+ "L38": {
+  "wps": 2.7,
+  "gap": 0.4,
+  "inst": "Takes time, leaves the words room, but never drags. Polite.",
+  "max_stretch": 1.1,
+  "takes": 3
+ },
+ "L39": {
+  "wps": 3.78,
+  "gap": 0.2,
+  "inst": "Talks at a lively, natural pace, talking to a friend. Dry.",
+  "max_stretch": 1.15,
+  "takes": 3
+ },
+ "L40": {
+  "wps": 3.42,
+  "gap": 0.2,
+  "inst": "Talks at a lively, natural pace, talking to a friend. Awed.",
+  "max_stretch": 1.15,
+  "takes": 3
+ },
+ "L41": {
+  "wps": 3.78,
+  "gap": 0.2,
+  "inst": "Talks at a lively, natural pace, talking to a friend. Fast.",
+  "max_stretch": 1.15,
+  "takes": 3
+ },
+ "L42": {
+  "wps": 2.88,
+  "gap": 0.4,
+  "inst": "Takes time, leaves the words room, but never drags. Polite.",
+  "max_stretch": 1.1,
+  "takes": 3
+ },
+ "L43": {
+  "wps": 3.78,
+  "gap": 0.2,
+  "inst": "Talks at a lively, natural pace, talking to a friend. Dry.",
+  "max_stretch": 1.15,
+  "takes": 3
+ },
+ "L44": {
+  "wps": 3.06,
+  "gap": 0.2,
+  "inst": "Talks at a lively, natural pace, talking to a friend. Dry.",
+  "max_stretch": 1.15,
+  "takes": 3
+ },
+ "L45": {
+  "wps": 3.33,
+  "gap": 0.2,
+  "inst": "Talks at a lively, natural pace, talking to a friend. Exhausted.",
+  "max_stretch": 1.15,
+  "takes": 3
+ },
+ "L46": {
+  "wps": 2.97,
+  "gap": 0.4,
+  "inst": "Takes time, leaves the words room, but never drags. Triumphant.",
+  "max_stretch": 1.1,
+  "takes": 3
+ },
+ "L47": {
+  "wps": 3.78,
+  "gap": 0.2,
+  "inst": "Talks at a lively, natural pace, talking to a friend. Flat.",
+  "max_stretch": 1.15,
+  "takes": 3
+ },
+ "L48": {
+  "wps": 2.97,
+  "gap": 0.4,
+  "inst": "Takes time, leaves the words room, but never drags. Calm.",
+  "max_stretch": 1.1,
+  "takes": 3
+ },
+ "L49": {
+  "wps": 3.78,
+  "gap": 0.2,
+  "inst": "Talks at a lively, natural pace, talking to a friend. Calm.",
+  "max_stretch": 1.15,
+  "takes": 3
+ },
+ "L50": {
+  "wps": 2.88,
+  "gap": 0.4,
+  "inst": "Takes time, leaves the words room, but never drags. Calm.",
+  "max_stretch": 1.1,
+  "takes": 3
+ },
+ "L51": {
+  "wps": 2.7,
+  "gap": 0.4,
+  "inst": "Takes time, leaves the words room, but never drags. Quiet.",
+  "max_stretch": 1.15,
+  "takes": 3
+ },
+ "L52": {
+  "wps": 3.33,
+  "gap": 0.2,
+  "inst": "Talks at a lively, natural pace, talking to a friend. Quiet, dry.",
+  "max_stretch": 1.15,
+  "takes": 3
+ },
+ "L53": {
+  "wps": 2.97,
+  "gap": 0.4,
+  "inst": "Takes time, leaves the words room, but never drags. Tense.",
+  "max_stretch": 1.15,
+  "takes": 3
+ },
+ "L54": {
+  "wps": 3.42,
+  "gap": 0.2,
+  "inst": "Talks at a lively, natural pace, talking to a friend. Cold realisation.",
+  "max_stretch": 1.15,
+  "takes": 3
+ },
+ "L55": {
+  "wps": 2.43,
+  "gap": 0.4,
+  "inst": "Takes time, leaves the words room, but never drags. Whisper.",
+  "max_stretch": 1.15,
+  "takes": 3
+ },
+ "L56": {
+  "wps": 2.43,
+  "gap": 0.4,
+  "inst": "Takes time, leaves the words room, but never drags. Whisper.",
+  "max_stretch": 1.15,
+  "takes": 3
+ },
+ "L57": {
+  "wps": 2.88,
+  "gap": 0.4,
+  "inst": "Takes time, leaves the words room, but never drags. Quiet.",
+  "max_stretch": 1.15,
+  "takes": 3
+ },
+ "L58": {
+  "wps": 2.88,
+  "gap": 0.4,
+  "inst": "Takes time, leaves the words room, but never drags. Whisper, shaken.",
+  "max_stretch": 1.1,
+  "takes": 3
+ },
+ "L59": {
+  "wps": 3.6,
+  "gap": 0.2,
+  "inst": "Talks at a lively, natural pace, talking to a friend. Quiet.",
+  "max_stretch": 1.15,
+  "takes": 3
+ },
+ "L60": {
+  "wps": 2.52,
+  "gap": 0.4,
+  "inst": "Takes time, leaves the words room, but never drags. Warm.",
+  "max_stretch": 1.1,
+  "takes": 3
+ },
+ "L61": {
+  "wps": 3.6,
+  "gap": 0.2,
+  "inst": "Talks at a lively, natural pace, talking to a friend. Warm.",
+  "max_stretch": 1.15,
+  "takes": 3
+ },
+ "L62": {
+  "wps": 2.52,
+  "gap": 0.4,
+  "inst": "Takes time, leaves the words room, but never drags. Warm, proud.",
+  "max_stretch": 1.1,
+  "takes": 3
+ },
+ "L63": {
+  "wps": 3.33,
+  "gap": 0.2,
+  "inst": "Talks at a lively, natural pace, talking to a friend. Amused.",
+  "max_stretch": 1.15,
+  "takes": 3
+ },
+ "L64": {
+  "wps": 3.51,
+  "gap": 0.2,
+  "inst": "Talks at a lively, natural pace, talking to a friend. Light.",
+  "max_stretch": 1.15,
+  "takes": 3
+ },
+ "L65": {
+  "wps": 2.52,
+  "gap": 0.4,
+  "inst": "Takes time, leaves the words room, but never drags. Humble.",
+  "max_stretch": 1.1,
+  "takes": 3
+ },
+ "L66": {
+  "wps": 3.6,
+  "gap": 0.2,
+  "inst": "Talks at a lively, natural pace, talking to a friend. Soft.",
+  "max_stretch": 1.15,
+  "takes": 3
+ },
+ "L67": {
+  "wps": 2.88,
+  "gap": 0.4,
+  "inst": "Takes time, leaves the words room, but never drags. Warm.",
+  "max_stretch": 1.15,
+  "takes": 3
+ },
+ "L68": {
+  "wps": 2.88,
+  "gap": 0.4,
+  "inst": "Takes time, leaves the words room, but never drags. Dry.",
+  "max_stretch": 1.15,
+  "takes": 3
+ },
+ "L69": {
+  "wps": 2.97,
+  "gap": 0.4,
+  "inst": "Takes time, leaves the words room, but never drags. Proud, into the camera.",
+  "max_stretch": 1.15,
+  "takes": 3
+ }
+}

@@ -54,7 +54,18 @@
   "kneelgive",
   "nap",
   "cup",
-  "upR"
+  "upR",
+  "tug",
+  "flop",
+  "hold1",
+  "hips1",
+  "toss",
+  "windup",
+  "shake",
+  "sip",
+  "flickR",
+  "whip",
+  "liedown"
  ],
  "light": [
   "lee",
@@ -69,7 +80,11 @@
   "jarnight",
   "jardark",
   "jargold",
-  "jarbed"
+  "jarbed",
+  "noon",
+  "sunset",
+  "late",
+  "gone"
  ],
  "cue": [
   "bell_big",
@@ -120,7 +135,23 @@
   "step_small",
   "squeak",
   "crunch",
-  "crack_small"
+  "crack_small",
+  "splash",
+  "low_thump",
+  "crack",
+  "tick",
+  "strain",
+  "creak",
+  "soup",
+  "drip",
+  "clang",
+  "slurp",
+  "gulp",
+  "gasp",
+  "birds",
+  "scratch",
+  "slam",
+  "slide_whistle"
  ],
  "set": [
   "alp",
@@ -129,12 +160,14 @@
   "lane",
   "tower",
   "bedroom",
-  "bath"
+  "bath",
+  "valley"
  ],
  "face": [
   "asleep",
   "soft",
   "calm",
-  "hum"
+  "hum",
+  "oneeye"
  ]
 }
