@@ -1,0 +1,21 @@
+{
+ "narrator": {
+  "engine": "recording",
+  "raw": true,
+  "voice": "ElevenLabs v4, Adam - Dominant, Firm"
+ },
+ "etta": {
+  "engine": "recording",
+  "raw": true,
+  "voice": "ElevenLabs v4, Adam - Dominant, Firm"
+ },
+ "crumb": {
+  "engine": "recording",
+  "raw": true,
+  "voice": "ElevenLabs v4, Adam - Dominant, Firm"
+ },
+ "one": {
+  "engine": "file",
+  "file": "refs/nine_one_shhh.wav"
+ }
+}

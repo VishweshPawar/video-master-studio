@@ -1,0 +1,2015 @@
+================================================================================
+STORYTELLING IN ROBLOX-STYLE YOUTUBE SHORTS
+Nine channels, 20 videos taken apart, one playbook, three original stories
+================================================================================
+Checked on: 27 December 2026 (UTC)
+Format: this one text file contains everything. No other file is needed.
+
+TABLE OF CONTENTS
+  1  Executive summary and key discoveries
+  2  Method, selection, date checked and limitations
+  3  The nine channels
+       3.1 Ashyyy   3.2 Blocko   3.3 Ryo   3.4 OddlyBlox   3.5 goopie
+       3.6 Calypzi   3.7 Beyond Human   3.8 UltimatelyAnimated   3.9 In This Town
+  4  Deep analysis of the 20 videos
+        1  Ashyyy: Insane Karma Story! 🥲
+        2  Ashyyy: House Drawing 🖋️
+        3  Ashyyy: Disneyland Crush! 💖
+        4  Blocko: Slowpoke 🐢
+        5  Blocko: Off Switch 🔌
+        6  Blocko: Inside Voice 🤫
+        7  Ryo: Golden Rain 👑
+        8  Ryo: Bed Town 🛏️
+        9  OddlyBlox: In This Town, the GIANT Only Moves in the DARK
+       10  OddlyBlox: ONE CHAIN is the only thing holding the GIANT in our town
+       11  goopie: In this town, there is a town inside a town...
+       12  goopie: In this town…. No stop, I don’t wanna do this anymore. I’m l
+       13  Calypzi: In This Town, you see HOW LONG you have left with someone...
+       14  Calypzi: In This Town, Sleeping RESTARTS Your Day  😴
+       15  UltimatelyAnimated: In This Town, If You Frown, The Grin Takes You 😁
+       16  UltimatelyAnimated: In This Town, If You Break What You Borrow, It Takes You 🏷️
+       17  Beyond Human: In This Town, Every Tuesday At Noon, The Floor Turns Into La
+       18  Beyond Human: In this town, if you answer wrong, you get teleported to the
+       19  In This Town: In this town, Grandma Is KING 👑
+       20  In This Town: In this town, everyone gets a watch
+  5  Cross-channel comparison, and what makes the top videos different
+  6  Original creator playbook and checklists
+  7  Three original story concepts
+  8  Sources, links and transcript notes
+
+================================================================================
+1. EXECUTIVE SUMMARY AND KEY DISCOVERIES
+================================================================================
+
+WHAT THIS IS. A study of nine YouTube channels that tell short animated stories with
+Roblox-style characters. 20 Shorts are taken apart beat by beat. 8 weak Shorts from
+the same channels were logged as a counter-check. From that comes a playbook and three
+original stories.
+
+THE ONE-PARAGRAPH ANSWER
+The strongest videos give every person in a town one visible object with one rule. They
+show with jokes what it does to daily life. Then they follow the one person for whom the
+rule goes wrong. Someone that person loves gets into danger, normal help fails, and the
+solution comes out of a detail that was shown earlier as a joke. The last line brings
+back something from the first third.
+
+TEN KEY DISCOVERIES
+
+ 1. ONLY ONE CHANNEL IS CONSISTENTLY HIGH RIGHT NOW: BLOCKO. 21 of its 30 newest
+    Shorts have passed one million views, median about 3.55 million. [M]
+ 2. THE FAMOUS OLDER CHANNELS LIVE FROM OLDER HITS. Every Ashyyy video in our top-50 list
+    has more than 7 million views, but its 30 newest have a median of about 49,500. Ryo:
+    about 189,500, with 8 of 30 above one million. [M] Why is not visible from outside.
+ 3. THE SMALL CHANNELS HAVE ONE OR TWO OUTLIERS, NOT A STEADY LEVEL. Six of the nine have
+    a newest-30 median between about 14,000 and 62,000, and hits of 0.5 to 11 million
+    beside it. [M]
+ 4. THE RULE IS AN OBJECT, NOT AN IDEA. Dial, switch, knob, watch, number, chain, light.
+    In 12 of the 20 videos something can be counted on screen. In the 8 weak ones: 2. [W]
+    Small sample, so a lead and not a proof.
+ 5. THE FLAW IS THE KEY. All three Blocko hits: too slow, cannot be switched off, too
+    quiet. The flaw solves exactly the crisis that defeats everybody else. [W]
+ 6. THE BEST CLUES HIDE IN A JOKE OR A TENDER MOMENT. The three flashes that mean "I love
+    you" bring the giant closer (video 9). The extra link "for you" makes the chain longer
+    (video 10). [W]
+ 7. SOLUTIONS COME FROM INSIDE THE RULE. No police, no luck, no new magic. [W]
+ 8. THE LAST LINE IS PLANTED IN THE FIRST THIRD in at least 18 of 20. Pizza, slowpoke,
+    nine minutes, biscuit, the same bridge. [W]
+ 9. A GOOD STRUCTURE IS NOT ENOUGH. Blocko's "Sandman" uses the same skeleton as its hits
+    (flaw, sister in danger, flaw saves her, callback) and got 137,117 views. Ashyyy's
+    "Cry Wolf" is cleverly built and showed 14,000. The visible difference is the
+    premise: worn-out figure or a rule with several clauses, no object one would like to
+    try out. [W, I]
+10. THE BEST-BUILT STORY IS NOT THE MOST VIEWED. "Everyone gets a watch" (video 20) has
+    240,340 views on a channel with five uploads. Reach also depends on channel, timing
+    and distribution. Do not mistake views for quality or quality for views. [M, I]
+
+IF YOU ONLY DO THREE THINGS
+ a) Say the rule in one sentence that a seven-year-old can act out with one object.
+ b) Show the solution as a joke before the problem exists.
+ c) Write the last line first and plant it before second 45.
+
+================================================================================
+2. METHOD, SELECTION, DATE CHECKED AND LIMITATIONS
+================================================================================
+
+DATE CHECKED: 27 December 2026 (UTC). All view counts are from that day and will change.
+
+HOW TO READ THE LABELS
+ [M] Metadata: title, date, length, views, likes, comments (vidIQ data and public
+     YouTube channel pages).
+ [W] Watched by machine: Google's Gemini model processed the complete public video,
+     picture and sound, and wrote a time-stamped log. The author of this file (Claude)
+     read these logs. Nobody watched the videos with human eyes for this study.
+ [S] Checked on public still pictures that YouTube itself serves (three per video).
+ [I] Interpretation, judgement or hypothesis by the author. Not a measured fact.
+
+ACCESS TO THE NINE CHANNELS
+ Channel pages of all nine opened normally. Names, subscribers, upload counts and the
+ newest 5 to 48 Shorts were read from them. The handle @inthistown37 opens a channel
+ that now calls itself "Beyond Human" and shows the handle @BeyondHuman211.
+ Single watch pages were answered with a robot check. It was not bypassed. Therefore no
+ comments and no YouTube caption files were read, and nothing was downloaded.
+
+STEPS
+ 1. For each channel: up to 50 of its most viewed Shorts with exact data (vidIQ), 336
+    videos altogether, plus the newest uploads from the channel page. 448 different
+    titles in total.
+ 2. Two yardsticks: the median of a channel's 30 newest Shorts (what a normal video does
+    today) and the median of its top list.
+ 3. 20 videos selected (criteria below), logged by Gemini, checked against 60 stills.
+ 4. 8 weak Shorts from eight of the channels logged in a shorter form.
+ 5. Comparison, playbook, stories.
+
+SELECTION CRITERIA FOR THE 20
+ - Every channel gets at least two. The two with the greatest reach in the list, Ashyyy
+   and Blocko, get three each.
+ - First choice: far above what is normal for that channel, not just absolute views.
+ - Different kinds of story, so that not one format fills the list.
+ - From small channels also videos of medium success (16, 18, 19, 20), otherwise they
+   would be missing completely.
+ - Nothing was left out because it did not fit a theory.
+
+CHANNELS THAT COULD NOT BE SAMPLED EQUALLY WELL
+ - In This Town (@inthistown-p3x): five uploads in total. Statements about a "system" are
+   weak.
+ - Beyond Human and UltimatelyAnimated: one real hit each. The second video chosen is
+   clearly weaker.
+
+CHECKS ON THE MACHINE LOGS
+ - Three Gemini versions gave the same first and last sentence for video 4.
+ - Scenes and captions on the 60 stills were compared with the logs. None contradicted
+   them.
+ - Known errors: in two logs the stated total length was wrong (videos 11 and 19). All
+   lengths in this file come from the metadata. Times of single beats can be off by two
+   to three seconds. Word counts are estimates by Gemini.
+ - Short quotations were transcribed by machine. Check them against the video before you
+   quote them in public.
+
+WHAT NOBODY CAN SEE FROM OUTSIDE
+ Retention curves, swipe rate, traffic sources, advertising, watch time, audience age.
+ Every sentence about why a video was successful is therefore an interpretation.
+ Correlation is not causation: 20 successful videos share many features that the
+ unsuccessful ones have as well (see section 5.12).
+
+OTHER LIMITATIONS
+ - The sample mostly consists of winners. The eight weak ones only balance that a little.
+ - Views grow with age. The videos are between 5 and 171 days old.
+ - Sound, timing of the edit and quality of the voices were judged only by machine and
+   very roughly.
+
+================================================================================
+3. THE NINE CHANNELS
+================================================================================
+
+Overview. "Newest 30" is the median of the 30 newest Shorts (rounded page figures);
+"over 1M" is how many of these have passed one million. For In This Town: all five.
+
+Channel              Subs    Uploads  Newest 30   Over 1M   Best Short     Typical length
+Ashyyy               1M      675         49,500    2 / 30   39,064,819      59 s
+Ryo                  807K    354        189,500    8 / 30   16,278,253     143 s
+Blocko               351K     55      3,550,000   21 / 30   41,152,700     151 s
+goopie               66.8K    58         57,500    2 / 30   10,486,636     130 s
+OddlyBlox            30.6K    28         62,000    6 / 26   11,082,244     144 s
+Calypzi              11.7K    45         28,000    1 / 30    3,157,371     142 s
+Beyond Human         6.98K    34         30,000    1 / 30    2,062,984      46 s
+UltimatelyAnimated   4.89K    47         14,000    1 / 30    1,383,553     116 s
+In This Town         2.09K     5         62,000    0 / 5       516,201      84 s
+
+Typical length = median of the channel's most viewed Shorts. [M]
+Calypzi has a second video above one million that is older than its newest 30.
+
+--------------------------------------------------------------------------------
+3.1  ASHYYY   https://www.youtube.com/@ashyyy-
+--------------------------------------------------------------------------------
+Inventory: 1M subscribers, 675 uploads. About 2 of the top 50 per week between 9 July
+and 8 December 2026. Recurring formats: karma and revenge stories, love and school
+drama, lately also rule-town stories. Looks for animators and programmers in public. [M]
+Promise: injustice today, satisfaction in one minute.
+Recurring material: bully, betrayed love, reversal of power, long time jumps. Newer:
+"in this town" with proverbs taken literally ("Cry Wolf", "Red Handed"). [M, W]
+Different from the others: no world rule necessary, extremely dense (about 275 to 330
+words in one minute), an outside narrator is possible.
+Strongest pattern: wrong done in sentence one, effort, return of the culprit, mirrored
+line (videos 1 and 3).
+Strengths: instant anger or hope, crystal-clear roles.
+Weaknesses: cruelty as an attention grabber, coincidences, thin side characters. The
+newest uploads reach only a fraction of the old numbers. [M, I]
+Repeatable: mirrored line, time jump, act of kindness before the punishment.
+Creator-dependent: one million subscribers, an existing series rhythm.
+
+--------------------------------------------------------------------------------
+3.2  BLOCKO   https://www.youtube.com/@blockotown
+--------------------------------------------------------------------------------
+Inventory: 351K subscribers, 55 uploads, about 7 to 8 a week since 6 November 2026. One
+format: one impossible rule per video, two-word titles with an emoji. The channel
+itself says: worlds with one impossible rule and the kids who have to live in them. [M]
+Promise: you understand a new world in five seconds and it ends well in two and a half
+minutes.
+Recurring material: a child with a "defect", a loving relative, the whole town as a
+helpless chorus, technology on the body. [W]
+Different from the others: the rule has a mechanism (stopper, number, switch), so the
+solution can be thought through.
+Strongest pattern: rule, jokes, exception, bond, crisis, three failures, flaw wins,
+two or three payoffs. Videos 4, 5 and 6 follow it closely.
+Strengths: plants everything, three moods in one video, very steady level. A sequel
+worked as well (Fastpoke, 24.4 million).
+Weaknesses: the skeleton becomes predictable. The same pattern with a worn-out premise
+drops sharply (Sandman 137,117; Scary Face 130,835). Weekly medians were highest between
+16 November and 6 December, lower afterwards; the newest ones are still young. [M]
+Repeatable: nearly everything. The skeleton is free, the rules are not.
+Creator-dependent: volume and speed of a practised production.
+
+--------------------------------------------------------------------------------
+3.3  RYO   https://www.youtube.com/@ryorants
+--------------------------------------------------------------------------------
+Inventory: 807K subscribers, 354 uploads. Its 50 most viewed go back to November 2025,
+so it is the channel with the longest-lasting success in the study. Says the videos are
+made "by me and my team". [M]
+Promise: a childhood dream is taken seriously. What if my room, my shop, my rain...
+Recurring material: tiny worlds, children's businesses, wishes, food, secret places
+(Bed Town, Pencil Shop, Candy Company, Ant Kingdom, Golden Rain). [M]
+Different from the others: adventure and wonder instead of danger. Often 140 to 170
+seconds.
+Strongest pattern: ordinary object + society that lives by it + one decent decision.
+Strengths: many ideas for pictures, warm, high like rate (2.16 and 2.32 per cent in our
+two).
+Weaknesses: middle parts that only list; problems come late (video 8 at 1:03); solutions
+without a price. In the weak "Unit Seven" the hook contains a forest, a robot, its memory
+and a sunken city, all in one sentence. [W, I]
+Repeatable: "look at a boring place from below", last joke with a small object.
+Creator-dependent: trust of a large audience for slow starts.
+
+--------------------------------------------------------------------------------
+3.4  ODDLYBLOX   https://www.youtube.com/@oddlybloxproductions
+--------------------------------------------------------------------------------
+Inventory: 30.6K subscribers, 28 uploads, about 6 a week since 27 November 2026. Formats:
+giants and dangerous town rules, long titles with words in CAPITALS. [M]
+Promise: something gigantic is near, and there is a rule that keeps it away.
+Recurring material: a giant, a child, a protective parent, a measurable distance. [W]
+Different from the others: a realistic monster beside toy people; the mystery is solved
+with evidence.
+Strongest pattern: love is the cause of the danger (videos 9 and 10). The same mechanism
+is reversed at the end.
+Strengths: the best reveals in the sample, 6 of 26 uploads above one million. The most
+interesting small channel. [M, I]
+Weaknesses: without a giant or a clear mechanism it falls off (Reflection 15,758). Titles
+sometimes give away a lot.
+Repeatable: "who caused it out of love?", clues in footprints, links, distances.
+Creator-dependent: look of the creatures.
+
+--------------------------------------------------------------------------------
+3.5  GOOPIE   https://www.youtube.com/@goopie_yt
+--------------------------------------------------------------------------------
+Inventory: 66.8K subscribers, 58 uploads, about 8 a week since 11 November 2026. The
+channel advertises learning to make such videos with AI. [M]
+Promise: the silliest town idea of the day.
+Recurring material: giants as landscape, worlds inside worlds, jokes about the genre and
+about the audience itself. [M, W]
+Different from the others: breaks the fourth wall. Viewers become part of the story.
+Strongest pattern: escalation in one direction up to the viewer (videos 11 and 12).
+Strengths: loops, comments. Video 12 has 1.5 comments per 1,000 views; the median of the
+20 is about 0.17.
+Weaknesses: many ideas without a story; the median hardly moves for weeks; the course
+advert interrupts video 12. "Everything works like a video game" is a list, the hero's
+problem comes at 1:04 and is solved with one click. [W, I]
+Repeatable: loop sentence, one video that argues with its own format.
+Creator-dependent: insider jokes need regular viewers.
+
+--------------------------------------------------------------------------------
+3.6  CALYPZI   https://www.youtube.com/@robloxcalypzi
+--------------------------------------------------------------------------------
+Inventory: 11.7K subscribers, 45 uploads, about 6 a week since 7 November 2026. Titles
+with key words in CAPITALS and a feeling as an emoji. [M]
+Promise: heart first. A rule that makes a relationship visible.
+Recurring material: friendship, being forgotten, saying goodbye, time. [M, W]
+Different from the others: ends on a feeling instead of a joke, and asks viewers to send
+it to somebody.
+Strongest pattern: a number shows the hero something about a relationship, he misreads it
+(video 13), or the victory costs him the relationship (video 14).
+Strengths: highest like rates in the study: median 3.12 per cent over its list, the two
+videos 3.35 and 3.90. [M]
+Weaknesses: reach swings strongly; worn-out premises stay small (the giant at night,
+10,768). The moral is sometimes said out loud.
+Repeatable: making an invisible thing between two people visible; sharing request that
+fits the subject.
+Creator-dependent: little. A good model for newcomers.
+
+--------------------------------------------------------------------------------
+3.7  BEYOND HUMAN   https://www.youtube.com/@inthistown37
+--------------------------------------------------------------------------------
+Inventory: 6.98K subscribers, 34 uploads, about 5 a week since 9 November 2026. Format:
+"In this town, if you..., then..." in about 46 seconds. [M]
+Promise: one silly rule, one laugh, done.
+Recurring material: children's games as law (the floor is lava, Simon says, tag, pinky
+promise). [M]
+Different from the others: the shortest in the study.
+Strongest pattern: rule, four jokes, an outsider, one sentence that destroys the rule
+(video 17).
+Strengths: speed, comprehensibility.
+Weaknesses: one real hit; stories end with an explanation instead of a decision (video 18;
+also "if you stop dancing", 7,143, where the floor turns out to be throwing a party). [W]
+Repeatable: joke structure for under 45 seconds.
+Creator-dependent: nothing obvious.
+
+--------------------------------------------------------------------------------
+3.8  ULTIMATELYANIMATED   https://www.youtube.com/@ultimatelyanimated
+--------------------------------------------------------------------------------
+Inventory: 4.89K subscribers, 47 uploads, about 7 a week since 19 November 2026. Two
+lines: rule monsters with rhymes ("If you frown, the Grin takes you") and love stories. [M]
+Promise: a small horror for children, with a heart.
+Recurring material: a collector figure (the Grin, the Lender, the Gulper), an innocent
+sibling, a town that adapts. [M, W]
+Different from the others: names its monsters and gives them rules of business.
+Strongest pattern: forbidden emotion + monster that suffers itself (video 15).
+Strengths: strong figures, neat titles; script quality is higher than the views.
+Weaknesses: many versions of the same threat sentence. After the hit its follow-ups
+(plate, yawn, sneeze, stake) show 3,000 to 13,000, though they are only days old.
+"Whatever you draw comes to life" has a beautiful reveal (the best friend is a drawing
+himself) and got 1,459 views:
+a hook that has been used a thousand times. [W, I]
+Repeatable: rhyme as a memory aid, inside of the monster as a second place.
+Creator-dependent: design of the monsters.
+
+--------------------------------------------------------------------------------
+3.9  IN THIS TOWN   https://www.youtube.com/@inthistown-p3x
+--------------------------------------------------------------------------------
+Inventory: 2.09K subscribers, 5 uploads between 17 and 25 December 2026. [M]
+Promise: a complete little film in 85 seconds.
+Recurring material: too few videos. The two studied: family love, exact plants, one funny,
+one moving. [W]
+Different from the others: no gram of fat. In video 19 every object is used twice.
+Strongest pattern: a flaw or lie shown early and paid off in the very last sentence.
+Strengths: script. In our judgement the best in the study.
+Weaknesses: tiny sample; later uploads dropped the "in this town" title and got 31,000 to
+35,000 (but are only a few days old). [M]
+Repeatable: ending on the reveal itself.
+Creator-dependent: unknown.
+
+================================================================================
+4. DEEP ANALYSIS OF THE 20 VIDEOS
+================================================================================
+
+Every analysis has the same 14 points. Labels: [M] metadata, [W] watched by machine,
+[S] seen on stills, [I] interpretation (see section 2). "x normal" = views divided by the
+median of the channel's newest uploads. For Ashyyy and Ryo this figure is inflated,
+because their newest videos are far weaker than their older ones. Beats are paraphrased;
+only short phrases are quoted.
+
+--------------------------------------------------------------------------------
+VIDEO 1 of 20
+--------------------------------------------------------------------------------
+1. DATA [M]
+   Title:     Insane Karma Story! 🥲
+   Channel:   Ashyyy (@ashyyy-)
+   Link:      https://www.youtube.com/shorts/0Ur2e2rfuz0
+   Format:    vertical Short, 1:03, Roblox-style 3D animation, narrated
+   Views:     39,064,819   Likes: 503,810 (1.29%)   Comments: 3,295
+   Published: 2026-07-09 (171 days before the check)   x normal: 789.2
+2. OPENING HOOK. First sentence: a restaurant owner pours boiling soup over a
+   child dishwasher's hands because the boy dropped a plate. First image: the owner
+   lifts the steaming pot. The cruelty, the victim, the reason and the culprit are
+   all there in one sentence. [W]
+3. CORE PREMISE. A boy whose hands were ruined becomes the best surgeon in the
+   city, and the man who ruined them ends up on his table with burned hands. [W]
+4. CHARACTERS. The boy, later the surgeon (wants his hands back, later holds
+   power). The owner (villain, then helpless patient). An outside narrator tells it
+   all; nobody has a separate voice. [W]
+5. SETTING. No fantasy rule. Three rooms are enough: kitchen, bedroom, operating
+   theatre. [W]
+6. STORY BEATS [W]
+   0:00 Setup and inciting incident together: soup, burned hands, insult ("If you
+        can't hold a plate you're worthless").
+   0:12 Consequences: he cannot hold a glass, write or tie his shoes. Age eleven.
+   0:20 Effort: every night he squeezes a rubber ball under his bunk bed.
+   0:25 Time jump: six years until a knife is steady; at thirty he is top surgeon.
+   0:34 Second incident: burn patient from a restaurant grease fire, risky case.
+   0:42 Turning point: he sees the face and freezes.
+   0:46 The patient begs him to save his hands.
+   0:50 Nine hours of surgery. He saves lungs, ribs, life. Stops at the hands.
+   0:56 Climax: he takes off his glove and shows his scars.
+   1:00 Resolution: he leans down and turns the old insult round.
+7. CONFLICT AND STAKES. First the boy's body, then the patient's hands. The moral
+   question (will he help?) is what holds the second half. [I]
+8. RETENTION. The next need is always open: will the hands heal, who is the
+   patient, will he operate, what will he say. New picture about every 2 seconds. [W/I]
+9. TWIST. The patient is the owner (0:44). Prepared by the opening and by the words
+   "restaurant" and "grease fire" ten seconds before the face. [W]
+10. ENDING. Closed. The last line mirrors the insult from 0:10. The final picture
+    looks up at the surgeon from the patient's position: power has changed sides. [W]
+11. SCRIPT STRUCTURE
+    0-12s  injustice (make the viewer angry)
+    12-25s cost and effort (make the viewer respect him)
+    25-34s jump to strength (reward the effort)
+    34-46s the villain returns, needy (open the moral question)
+    46-56s he does more than he has to (keeps the hero decent)
+    56-63s mirrored line (release)
+12. WHY IT WORKS. By far the most viewed Ashyyy video in the list and 2nd of our 20.
+    The plot is one closed circle: hands, plate, hands. Every fact returns. A viewer
+    can retell it in one breath. [I]
+13. WEAKNESSES. It opens on cruelty to a child, which is not suitable for every
+    audience or advertiser. "Refuses to save the hands" is grim. The coincidence
+    (exactly this patient) is large; it is accepted because it comes in the middle and
+    not as a rescue. [I]
+14. TRANSFERABLE LESSON. Put the last line into the villain's mouth in the first ten
+    seconds. Then build the story that turns it round.
+
+--------------------------------------------------------------------------------
+VIDEO 2 of 20
+--------------------------------------------------------------------------------
+1. DATA [M]
+   Title:     House Drawing 🖋️
+   Channel:   Ashyyy (@ashyyy-)
+   Link:      https://www.youtube.com/shorts/Xmox2N7VXwU
+   Format:    vertical Short, 2:15, Roblox-style 3D animation, narrated
+   Views:     19,230,361   Likes: 319,328 (1.66%)   Comments: 646
+   Published: 2026-11-13 (44 days before the check)   x normal: 388.5
+2. OPENING HOOK. "In this town, whatever house you draw at five is the house you live
+   in forever." First image: a figure holds up a child's drawing of a house. Childhood
+   plus "forever" gives a small shock. [W]
+3. CORE PREMISE. Little Max is afraid of drawing his house badly. In the archive he and
+   his brother find out what Grandpa really drew. [W]
+4. CHARACTERS. The older brother (narrator), Max, Grandpa in a tiny square house, Mum
+   (castle with moat), Dad (forgot the door), the mayor (lives in a pizza). [W]
+5. WORLD. Every house is a character portrait. Builders carry out even mistakes. An
+   empty plot lies between Grandpa's house and theirs. [W, S]
+6. STORY BEATS [W]
+   0:00 Rule in four sentences: one sheet, one box of crayons, no rubber.
+   0:13 Jokes: Dad climbs through a window, the postman swims the moat.
+   0:34 They live in the house Mum grew up in.
+   0:40 Grandpa's tiny square with one window, and the empty plot (plants).
+   0:50 Inciting incident: Max turns five in a week and draws terribly.
+   1:00 He practises on napkins, receipts and Dad's arm.
+   1:06 Fear: what if he has to live in a cat for ever?
+   1:10 Decision: look at good drawings in the town hall.
+   1:27 The oldest drawer. 1:36 Reveal: Grandpa did not draw a tiny square. He drew
+        their house, "for my family, one day", and in the corner a small square for
+        himself.
+   1:52 Max knows what to draw.
+   1:55 Climax: both houses and in the gap one large room with a door.
+   2:04 Grandpa's one window becomes a door.
+   2:09 Resolution: Grandpa sits at their kitchen table.
+7. CONFLICT AND STAKES. No villain. Fear of a decision that cannot be undone, and an
+   old man's loneliness that nobody noticed. [I]
+8. RETENTION. Curiosity about the drawings, a one-week deadline, an archive as a place
+   of discovery. New picture every 2 to 4 seconds. [W]
+9. TWIST. What looked like a lack of imagination was a sacrifice. Prepared by the tiny
+   square, the empty plot and "the house Mum grew up in". [W]
+10. ENDING. Closed. The empty plot, visible since 0:44, is filled. [W]
+11. SCRIPT STRUCTURE
+    0-13s rule     13-34s jokes      34-50s two quiet clues
+    50-70s child's problem           70-105s search and reveal
+    105-125s generous answer         125-135s table picture
+12. WHY IT WORKS. Unusual for Ashyyy: 135 seconds instead of about 58, warm instead of
+    vengeful, and still third in the channel's list. The solution to Max's problem and
+    the healing of Grandpa's are one drawing. [M, I]
+13. WEAKNESSES. The real problem comes at 0:50. A viewer who does not laugh at the
+    jokes has no question to stay for until then. [I]
+14. TRANSFERABLE LESSON. Let a joke character of the first third become the emotional
+    centre of the last third.
+
+--------------------------------------------------------------------------------
+VIDEO 3 of 20
+--------------------------------------------------------------------------------
+1. DATA [M]
+   Title:     Disneyland Crush! 💖
+   Channel:   Ashyyy (@ashyyy-)
+   Link:      https://www.youtube.com/shorts/vDEnFaNSg_g
+   Format:    vertical Short, 0:58, Roblox-style 3D animation, narrated
+   Views:     18,840,123   Likes: 353,078 (1.87%)   Comments: 1,718
+   Published: 2026-08-13 (136 days before the check)   x normal: 380.6
+2. OPENING HOOK. The narrator says he saved for three months to take a girl to
+   Disneyland. First image: a bedside table with a lamp; the couple follows a second
+   later. Weak picture, strong sentence: effort plus hope, so we expect the fall. [W]
+3. CORE PREMISE. His bully takes his date, so he sets out to date the bully's
+   guarded sister, and really falls in love with her. [W]
+4. CHARACTERS. Narrator (crown, wants love and payback), first date, bully (grey
+   hair, rabbit ears, paper hat), the bully's sister (warm, funny). One voice for
+   all. [W]
+5. SETTING. Ordinary life: theme park, bedroom, front door, dinner table. [W]
+6. STORY BEATS [W]
+   0:00 Setup: savings, first real date.
+   0:05 Inciting incident: the bully invites her onto the Ferris wheel. She goes.
+   0:13 Low point: he stands there with two pairs of mouse ears.
+   0:18 Decision: he does not cry, he plans.
+   0:20 Complication: the sister is guarded so closely that no boy gets near her.
+   0:24 Patient approach by messages.
+   0:30 Turning point: she is nothing like her brother. By month two it is real.
+   0:40 Climax: the bully opens the door to him.
+   0:45 The sister takes his hand and sides with him.
+   0:49 He returns the exact smile the bully gave him at the park.
+   0:53 Resolution: a year on, Sunday dinners with the brother.
+7. CONFLICT AND STAKES. Pride and loneliness. Small stakes, but everyone knows
+   them. The inner question (revenge or love?) raises it above a prank. [I]
+8. RETENTION. A plan is promised at 0:18 and only explained step by step. Cuts every
+   1 to 2 seconds. Funny numbers ("six emotions in three seconds"). [W]
+9. TWIST. The revenge turns into love (0:34); the door scene (0:40) is the payoff
+   that has been promised since 0:18. The returned smile is planted at the park. [W]
+10. ENDING. Closed, with a contrast line: the worst two hours of his week are the
+    best two hours of mine. [W, paraphrased]
+11. SCRIPT STRUCTURE
+    0-5s   hope        5-18s  humiliation     18-24s plan
+    24-40s change of heart   40-53s confrontation   53-58s last laugh
+12. WHY IT WORKS. The viewer gets payback without the hero becoming nasty, because
+    the love is real. 275 words in 58 seconds keep it moving. [W/I]
+13. WEAKNESSES. The first date is a cardboard figure. The first picture (a lamp) has
+    nothing to do with the hook. A real park name ties the story to a brand. [I]
+14. TRANSFERABLE LESSON. Let the hero win by becoming better, and give the villain a
+    gesture early on that the hero can hand back without a word.
+
+--------------------------------------------------------------------------------
+VIDEO 4 of 20
+--------------------------------------------------------------------------------
+1. DATA [M]
+   Title:     Slowpoke 🐢
+   Channel:   Blocko (@blockotown)
+   Link:      https://www.youtube.com/shorts/iFfrPSpYHaY
+   Format:    vertical Short, 2:15, Roblox-style 3D animation, narrated
+   Views:     41,152,700   Likes: 553,117 (1.34%)   Comments: 1,370
+   Published: 2026-11-17 (40 days before the check)   x normal: 11.6
+2. OPENING HOOK. "In this town, everybody is born with a speed dial on their belt,
+   from 1 to 10." First image: a child with a 1 and a woman with a 5 at a front
+   door. Rule, number and picture agree in four seconds. [W, S]
+3. CORE PREMISE. A boy whose dial has been stuck on 1 since birth has to catch a dog
+   that is dragging his sister towards a lake. [W]
+4. CHARACTERS. The boy (slow, stubborn, first person), Poppy (little sister, the
+   only one who slows down for him), Rocket (greyhound), coach Lane (fastest man in
+   town), Mum and Dad. One voice. [W]
+5. WORLD. One visible object on every belt. The tour shows it in daily life: late
+   children set to 10, a school corridor with a limit of 3, Dad at 10 for the bin
+   lorry. [W, S]
+6. STORY BEATS [W]
+   0:00 Rule, then five quick everyday jokes.
+   0:21 Exception: his dial is rusted at 1. Breakfast takes 40 minutes.
+   0:28 He pulls at it 20 times a day. Side effect: he can open any pickle jar.
+   0:34 Heart: only Poppy turns herself down to walk with him.
+   0:43 Inciting incident: skates, a looped dog lead, a squirrel.
+   0:57 Stakes in numbers: people reach 20 mph, the dog 40, lake in four blocks.
+   1:02 Fail 1: the whole town at 10. The coach misses by a hand.
+   1:12 Low point: the boy is still walking at 1.
+   1:16 He pulls. The dial cracks, spins past 10 and up to 60.
+   1:44 Fail 2: at 60 he is too fast to grab anything and shoots past.
+   1:47 Idea: a greyhound chases whatever is fastest. That is now him.
+   1:52 Climax: he leads the dog away from the lake.
+   2:01 He turns himself down to 1 again.
+   2:10 Resolution: Poppy sets herself to 10 and calls him a slowpoke.
+7. CONFLICT AND STAKES. The one person who waited for him is in danger, and his flaw
+   is exactly what stops him. External and inner stakes are the same thing. [I]
+8. RETENTION. Rising numbers (11, 15, 30, 60), a countdown in street blocks, a
+   solution that creates a new problem at 1:44, new picture every 2 to 4 seconds. [W]
+9. TWIST. "Stuck" was not "weak": the dial has no upper limit once freed. The pickle
+   jar joke (0:28) explains his grip. The better twist is the second: he does not
+   catch the dog, he becomes the bait. [W/I]
+10. ENDING. Closed. Last words "Come on, slowpoke!", the same teasing as at 0:38,
+    now said by the slower one. [W]
+11. SCRIPT STRUCTURE
+    0-21s   rule as jokes         21-43s  exception and the one friend
+    43-62s  danger, with numbers  62-76s  everyone else fails
+    76-104s power, then new problem
+    104-125s clever solution      125-135s reversed joke
+12. WHY IT WORKS. Most viewed of the 20 (41.2 million) and it had a sequel with 24.4
+    million (Fastpoke). Nothing in it is decoration: jar, lead, greyhound speed and
+    the word slowpoke all come back. [M, I]
+13. WEAKNESSES. The first incident comes only at 0:43. That works because the tour is
+    funny; with weaker jokes it would be too late. The squirrel is a coincidence, but
+    it causes the trouble, it does not solve it. [I]
+14. TRANSFERABLE LESSON. Give the flaw a harmless, funny side effect early. Later that
+    side effect is the key. Then let the first solution fail through its own strength.
+
+--------------------------------------------------------------------------------
+VIDEO 5 of 20
+--------------------------------------------------------------------------------
+1. DATA [M]
+   Title:     Off Switch 🔌
+   Channel:   Blocko (@blockotown)
+   Link:      https://www.youtube.com/shorts/tR_CZjmaN0k
+   Format:    vertical Short, 2:02, Roblox-style 3D animation, narrated
+   Views:     28,055,606   Likes: 395,474 (1.41%)   Comments: 585
+   Published: 2026-11-16 (41 days before the check)   x normal: 7.9
+2. OPENING HOOK. In this town everyone has an off switch on the back of the neck.
+   First image: a hand reaches for the switch of a boy in duck pyjamas. The picture
+   is an action, not a view of the town. [W, S]
+3. CORE PREMISE. The only child without a switch faces a burglar who switches off a
+   whole street. [W]
+4. CHARACTERS. The boy (no switch, endless energy), a loving but worn-out mum, dad,
+   a sister frozen in a sneeze, a burglar who is much taller than him. [W]
+5. WORLD. The switch in use: bedtime in one second, the dentist, a sneeze that is
+   finished days later. Each use shows a different consequence. [W]
+6. STORY BEATS [W]
+   0:00 Rule + jokes.
+   0:22 Exception: he was born without one.
+   0:30 Cost: eleven babysitters; the longest lasted nine minutes.
+   0:34 Wish: mum would give a million for one quiet hour.
+   0:38 Inciting incident, 2 a.m.: a burglar switches off house after house.
+   0:51 Fail 1: he shouts. "A switched-off street can't hear you."
+   0:58 The burglar comes to his house.
+   1:00 Fail 2: he wakes dad; the burglar switches dad off again.
+   1:05 Fail 3: he jumps for the burglar's neck. Too high.
+   1:10 Turn: the burglar feels for the boy's switch and finds nothing.
+   1:21 Chase in laps, counted on screen. The boy never tires.
+   1:31 Lap 14: the burglar has to sit down on the lowest stair.
+   1:40 Climax: now the neck is at eye level. Click.
+   1:43 He wakes the street, 40 adults in four minutes.
+   1:54 For the first time he falls asleep first.
+   1:57 Resolution: mum has her quiet hour. She lasts nine minutes, then wakes him.
+7. CONFLICT AND STAKES. Alone against an adult; everyone who could help is switched
+   off. The rule itself isolates the hero. [I]
+8. RETENTION. On-screen counters (babysitters, laps, adults), a hunt inside the house,
+   height as a clear physical obstacle. [W]
+9. TWIST. Two: what everyone called a defect makes him untouchable (1:10); mum cannot
+   bear the quiet she wished for (1:57). Both prepared at 0:22 to 0:37. [W]
+10. ENDING. Closed. Number nine returns: the babysitter's record is now mum's. [W]
+11. SCRIPT STRUCTURE
+    0-22s   rule as jokes          22-38s  exception, its cost, mum's wish
+    38-58s  threat uses the rule   58-70s  three failed tries
+    70-100s flaw wins              100-122s two payoffs: street and mum
+12. WHY IT WORKS. The antagonist is not random: he exploits the rule. The solution is
+    visible (tired man sits down, switch comes into reach) and needs no explanation. [I]
+13. WEAKNESSES. About 340 words in two minutes with no pause; the moment he stands
+    behind the burglar could breathe. The police scene is an extra. [W/I]
+14. TRANSFERABLE LESSON. Ask who would abuse your rule. That person is your villain.
+    Then plant one wish in the first third and grant it at the end with a sting.
+
+--------------------------------------------------------------------------------
+VIDEO 6 of 20
+--------------------------------------------------------------------------------
+1. DATA [M]
+   Title:     Inside Voice 🤫
+   Channel:   Blocko (@blockotown)
+   Link:      https://www.youtube.com/shorts/H_v-xXfyVkc
+   Format:    vertical Short, 2:31, Roblox-style 3D animation, narrated
+   Views:     21,860,583   Likes: 333,782 (1.53%)   Comments: 939
+   Published: 2026-11-11 (46 days before the check)   x normal: 6.2
+2. OPENING HOOK. In this town every person has a volume knob on the chest. First
+   image: two people on a pavement, displays at 0 to 10 and at 5. By second 6 we know
+   a stopper keeps the knob from going past 10. [W]
+3. CORE PREMISE. A boy whose knob falls back to 1 has to be heard by twelve boats lost
+   in fog. [W]
+4. CHARACTERS. The boy, nicknamed Mumbles; his father, a fisherman who turns himself
+   down to 1 every evening so that they match; Brock, who broke the knob. [W]
+5. WORLD. Restaurant, classroom, library, time-out, a snoring grandfather who is
+   turned to 0. The knob replaces the sentence "be quiet". [W, S]
+6. STORY BEATS [W]
+   0:00 Rule, including the stopper.
+   0:13 Seven short jokes.
+   0:33 Wound: at six, Brock twists too hard and the stopper snaps.
+   0:38 The knob always falls back to 1. Holding it up burns.
+   0:46 Funny cost: eleven pizza orders, not one pizza.
+   0:49 Heart: "our channel" with dad.
+   0:55 Inciting incident: heavy fog, twelve boats out, power cut, dead foghorn.
+   1:08 Fail 1: 400 people shout at 10. Fail 2: the church bell.
+   1:18 A boat scrapes the rocks.
+   1:26 Fail 3: he turns to 10, as loud as everybody, and it is not enough.
+   1:37 Realisation: the stopper is the only thing that ends at 10, and his is gone.
+   1:42 11, 12, 20, 50.
+   1:48 Climax: one word, "DAD!" Windows crack, gulls fall off their posts.
+   1:56 One light turns, then another, then ten more.
+   2:08 Dad gets off the boat and first turns himself down to 1.
+   2:19 The town turns to 0 whenever he speaks, Brock first.
+   2:27 Resolution: he orders a pizza. It comes in nine minutes.
+7. CONFLICT AND STAKES. Father in mortal danger, and the son's flaw is precisely the
+   thing that is needed least, until it is not. [I]
+8. RETENTION. A number that climbs, a clock without a clock (the boat scrapes), and
+   three payoffs in a row after the climax: big, tender, funny. [W/I]
+9. TWIST. A broken part is also a missing limit. Shown in mechanical detail at 0:06
+   and 0:36, so the viewer can solve it one second before the hero. [W]
+10. ENDING. Closed. The pizza joke from 0:46 is the last line. [W]
+11. SCRIPT STRUCTURE
+    0-13s  rule with its limit     13-33s  jokes
+    33-55s wound, cost, bond       55-78s  danger, others fail
+    78-97s hero matches others: not enough
+    97-120s hero goes past the limit
+    120-150s emotional payoff, social payoff, joke
+12. WHY IT WORKS. The cleanest example in the sample of rule, wound, crisis and
+    solution all being about one object. Tears and a laugh lie 15 seconds apart. [I]
+13. WEAKNESSES. The epilogue takes 30 of 150 seconds. It holds because each beat pays
+    something off; fewer payoffs would make it drag. [I]
+14. TRANSFERABLE LESSON. Tell the audience where the limit of your rule is before you
+    need it. The climax is then a discovery and not a trick.
+
+--------------------------------------------------------------------------------
+VIDEO 7 of 20
+--------------------------------------------------------------------------------
+1. DATA [M]
+   Title:     Golden Rain 👑
+   Channel:   Ryo (@ryorants)
+   Link:      https://www.youtube.com/shorts/hLRVYGq16o8
+   Format:    vertical Short, 2:20, Roblox-style 3D animation, narrated
+   Views:     16,278,253   Likes: 377,981 (2.32%)   Comments: 3,014
+   Published: 2026-11-03 (54 days before the check)   x normal: 85.9
+2. OPENING HOOK. "In my world, rain is basically a lottery." First image: a boy
+   staring open-mouthed into the rain. One familiar thing (rain) plus one familiar
+   thing (lottery) gives a new thing. [W]
+3. CORE PREMISE. Now and then one raindrop is gold and grants one wish. A boy has
+   waited for it all his life. [W]
+4. CHARACTERS. The narrator (dreams of a house, an island, money), a stranger who
+   takes the drop from him, a town full of rain hunters. One voice. [W]
+5. WORLD. Nets on roofs, cancelled picnics, a rain lottery billboard. You see how a
+   whole society bends around the rule. [W, S]
+6. STORY BEATS [W]
+   0:00 Rule in four sentences.
+   0:10 The town goes mad when rain is forecast.
+   0:20 His notebook with three selfish wishes. Golden drops seen so far: 0.
+   0:31 The biggest storm of the year.
+   0:45 The drop falls. He runs.
+   0:51 Blow: a stranger steps in front. The drop hits his shoulder.
+   0:59 The stranger wishes for riches and gets them at once.
+   1:12 Defeat. Months of trying with a home-made umbrella.
+   1:26 Almost a year later: four hours on the roof, nothing.
+   1:35 The drop lands in his palm.
+   1:45 Turning point: he looks down at soaked families with empty jars.
+   1:55 Climax: he wishes that everyone gets a wish.
+   2:01 Every drop turns gold.
+   2:13 Resolution: he always wanted to change his own world.
+7. CONFLICT AND STAKES. Longing against luck, then self against others. The stake is
+   his lifelong dream, and he gives it away. [I]
+8. RETENTION. The wish is promised at 0:04 and paid only at 1:55. A near miss at 0:51
+   doubles the tension. A counter at zero. [W]
+9. TWIST. He does not use his list. The list was shown at 0:22 and again at 1:41, so
+   that we feel what he gives up. [W]
+10. ENDING. Closed, warm, golden picture. The last line sets "my world" against
+    "everyone". [W]
+11. SCRIPT STRUCTURE
+    0-10s   rule        10-31s  mania and longing
+    31-72s  chance lost to a stranger
+    72-95s  patience    95-113s the choice
+    113-140s generous wish, big picture
+12. WHY IT WORKS. Ryo's most viewed Short in our list, 86 times the median of his 30
+    newest. A wish is a question to every viewer: what would I take? [M, I]
+13. WEAKNESSES. The middle (months, umbrella) has little cause and effect; the drop
+    simply comes. The donut umbrella is set up but does not matter. The stranger never
+    returns. The moral is said out loud. [W/I]
+14. TRANSFERABLE LESSON. Write down what the hero wants, show it twice, and let the
+    ending be the moment when he could have it and chooses something bigger.
+
+--------------------------------------------------------------------------------
+VIDEO 8 of 20
+--------------------------------------------------------------------------------
+1. DATA [M]
+   Title:     Bed Town 🛏️
+   Channel:   Ryo (@ryorants)
+   Link:      https://www.youtube.com/shorts/DMNtIyca3eQ
+   Format:    vertical Short, 2:43, Roblox-style 3D animation, narrated
+   Views:     13,708,757   Likes: 296,253 (2.16%)   Comments: 3,057
+   Published: 2026-12-07 (20 days before the check)   x normal: 72.3
+2. OPENING HOOK. He finds a civilisation under his bed, "and apparently, I was
+   responsible for almost every disaster in their history." The second half makes it
+   personal and guilty. First image: a camera drives through a tiny street under the
+   bed frame. [W]
+3. CORE PREMISE. Tiny people live under his bed, and the bed will be thrown away in
+   three days. [W]
+4. CHARACTERS. The boy (a giant and a god to them), Mayor Button, the Shoe King, mum
+   and dad who know nothing, an explorer. Two tiny outcries have their own voices. [W]
+5. WORLD. Ordinary things seen from below: a biscuit is a festival, the fan is a storm,
+   cleaning is the Great Moving Day, lost socks are building material. [W]
+6. STORY BEATS [W]
+   0:00 Hook. 0:07 A biscuit rolls under the bed. Small voices cheer.
+   0:16 Discovery by torchlight. 0:25 Alarm: the giant is back.
+   0:37 The mayor retells the boy's life as natural history.
+   0:52 He helps; the town grows.
+   1:03 Inciting incident: mum has ordered a new bed. Three days.
+   1:17 Fail 1: the wardrobe is taken by the Shoe Kingdom.
+   1:27 Fail 2: the Shoe King says no.
+   1:34 New plan: flats on the bookshelf. 1:40 Fail 3: moving takes too long.
+   1:46 Solution: a toy train. The Shoe Kingdom helps after all.
+   2:02 Dad carries the old bed out and finds only scraps.
+   2:14 Resolution: Shelf City.
+   2:27 New door: a third civilisation in the garden shed.
+   2:33 Last joke: one biscuit every Friday for the builders.
+7. CONFLICT AND STAKES. A whole people against an everyday household chore. The hero
+   caused the danger, so he has to put it right. [I]
+8. RETENTION. New places every 20 to 30 seconds, a deadline in days, jokes built on
+   scale. About 430 words in 163 seconds. [W]
+9. TWIST. Lost socks explained (0:47). A second and a third civilisation widen the
+   world each time it seems complete. [W]
+10. ENDING. Story closed, world open. The biscuit from 0:07 is the last line. [W]
+11. SCRIPT STRUCTURE
+    0-16s   hook and discovery   16-52s  world as comedy of guilt
+    52-63s  friendship           63-116s deadline and three obstacles
+    116-140s rescue and new city 140-163s bigger world + callback
+12. WHY IT WORKS. Everyone has a dark space under the bed. The viewer looks at their
+    own room differently. Second-best Ryo Short in our list. [M, I]
+13. WEAKNESSES. The first real problem comes at 1:03, the latest in the sample. The
+    Shoe King changes his mind without a visible reason. Many names and places. [W/I]
+14. TRANSFERABLE LESSON. Retell a boring fact of everyday life from the smallest
+    possible point of view, and give the household a date.
+
+--------------------------------------------------------------------------------
+VIDEO 9 of 20
+--------------------------------------------------------------------------------
+1. DATA [M]
+   Title:     In This Town, the GIANT Only Moves in the DARK
+   Channel:   OddlyBlox (@oddlybloxproductions)
+   Link:      https://www.youtube.com/shorts/HwSX4fLgFJQ
+   Format:    vertical Short, 2:24, Roblox-style 3D animation, narrated
+   Views:     11,082,244   Likes: 202,183 (1.82%)   Comments: 987
+   Published: 2026-12-03 (24 days before the check)   x normal: 178.7
+2. OPENING HOOK. "In this town, it only moves in the dark." First image: a child with
+   an ice cream at night, behind it a huge skeletal giant in the sea. The word "it"
+   asks the question, the picture answers with fear. [W, S]
+3. CORE PREMISE. A lighthouse keeps a giant frozen. The keeper says goodnight to his
+   child with three flashes, and that is what brings the giant closer. [W]
+4. CHARACTERS. The child (narrator), dad the keeper (loving, always on duty), the
+   giant (wants light, no villain), the mayor (looks in the wrong place). [W]
+5. WORLD. One light, one sea, one creature, plus the footprint of the neighbouring town
+   as a warning. A realistic monster next to toy-like people makes it feel large. [W, S]
+6. STORY BEATS [W]
+   0:00 Rule: it moves only in the dark, the light holds it.
+   0:16 Proof of danger: another town is now a footprint.
+   0:24 Joke: a whole street hunts one moth.
+   0:28 Wound: dad has never tucked the child in.
+   0:35 Ritual at eight: three flashes, "I love you".
+   0:45 Inciting incident: the giant is closer. First a thumb, by winter a hand over
+        the roof.
+   0:53 False lead: the bulb is perfect.
+   0:56 Investigation at low tide: three steps, stop, three steps, stop.
+   1:09 Reveal: to flash a light you have to switch it off.
+   1:18 Countdown: almost eight. 400 stairs.
+   1:27 One flash happens. The face is at the window.
+   1:36 Observation: he looks at the bulb, not at them.
+   1:39 New plan: dad signals from a boat, far out.
+   1:48 Climax: the child does the forbidden thing and turns the light off.
+   2:00 The giant follows the small lamp. Light on. He freezes, back to the town.
+   2:07 Resolution: dad can tuck the child in every morning.
+   2:11 Every "I love you" now sends the giant three steps away.
+7. CONFLICT AND STAKES. Love itself is the danger. To save the town the child would
+   have to stop the only thing that connects them. [I]
+8. RETENTION. A mystery with evidence, growing size as a clock, a race, eight seconds
+   of darkness. Something new about every 10 seconds. [W/I]
+9. TWIST. 1:09. All three clues are openly on the table (dark, three flashes, three
+   steps). The second turn uses the same mechanism in reverse. [W]
+10. ENDING. Closed. The deadly signal becomes the solution, and the missing bedtime
+    from 0:30 is repaired. [W]
+11. SCRIPT STRUCTURE
+    0-16s  rule and warning       16-45s  love ritual (hides the clue)
+    45-69s mystery and evidence   69-78s  reveal
+    78-96s race, partial failure  96-127s same rule used the other way
+    127-144s healed wound, reversed effect
+12. WHY IT WORKS. 11 million views on a channel whose newest uploads have a median of about
+    62,000. The clue is hidden inside the most tender scene, where nobody looks for a
+    clue. [M, I]
+13. WEAKNESSES. The child walks alone under the giant at low tide without any danger.
+    Why he does not move in moonlight or fog is left open. [I]
+14. TRANSFERABLE LESSON. Hide the cause of the disaster in the scene the viewer loves
+    most. Then solve it with the same action, reversed.
+
+--------------------------------------------------------------------------------
+VIDEO 10 of 20
+--------------------------------------------------------------------------------
+1. DATA [M]
+   Title:     ONE CHAIN is the only thing holding the GIANT in our town
+   Channel:   OddlyBlox (@oddlybloxproductions)
+   Link:      https://www.youtube.com/shorts/ax4q4C0DJkI
+   Format:    vertical Short, 2:30, Roblox-style 3D animation, narrated
+   Views:     6,032,163   Likes: 74,538 (1.24%)   Comments: 223
+   Published: 2026-12-22 (5 days before the check)   x normal: 97.3
+2. OPENING HOOK. "In this town, we keep a giant on a chain." Then the safe distance,
+   and at five seconds: one morning he could reach further. First image: the giant's
+   face, close. Rule and broken rule within five seconds, the fastest of the giant
+   stories. [W]
+3. CORE PREMISE. A mother makes the giant's chain stronger every night to protect her
+   child, and that is exactly why he gets closer. [W]
+4. CHARACTERS. Nell (narrator, best at swingball, plays alone), Mum the blacksmith, the
+   giant (wants only what he cannot reach), Mr Dobbs (the yellow line runs between his
+   kitchen and his toilet), the mayor. [W] Gemini describes Nell as a boy; the stills
+   do not settle it, so this file says "child". [S]
+5. WORLD. A yellow line on the ground makes danger measurable. 200 captured footballs
+   show the giant's character without a word about it. [W]
+6. STORY BEATS [W]
+   0:00 Rule. 0:05 Break: he takes the bus stop.
+   0:12 Nell and swingball (plant: a ball on a string round a pole).
+   0:30 The footballs (plant: soft landing, and he drops what he has).
+   0:45 Backstory: his finger once stopped at Nell's nose.
+   0:52 Since then Mum replaces every cracked link with two. One carries Nell's name.
+   1:04 He reaches the school gates. A new line. He passes that too.
+   1:10 False theory: his arms are growing.
+   1:14 Discovery at night: twenty links say Nell.
+   1:24 Reveal: more links do not only make a chain stronger, they make it longer.
+   1:33 He wakes and takes Mum.
+   1:42 Plan: "You can't reach me!" He drops her into the footballs and runs.
+   1:51 Round the tower: the chain gets shorter with each lap.
+   2:03 Nell slips. The finger stops at Nell's nose again.
+   2:12 Mum locks the chain.
+   2:20 Resolution: footballs back; Mr Dobbs has been in the toilet since Tuesday.
+   2:26 First sentence again, plus Nell's name on the last link.
+7. CONFLICT AND STAKES. A mother's care is the cause. Nell has to undo what love did,
+   without blaming her. [I]
+8. RETENTION. A line that moves back, a false theory, a chase with a measurable
+   shrinking distance, jokes in between. [W]
+9. TWIST. 1:24, prepared by "two instead of one" and the scratched names. Every child
+   can check it with paper clips. [W, I]
+10. ENDING. Circular: it repeats the opening line and adds one meaning. [W]
+11. SCRIPT STRUCTURE
+    0-12s  rule broken          12-45s  three jokes that are all tools
+    45-63s love as a habit      63-84s  mystery and wrong answer
+    84-93s reveal               93-130s crisis and swingball in giant size
+    130-150s order restored + circle
+12. WHY IT WORKS. Everything funny is a component: swingball is the solution, footballs
+    are the landing, the greed is the bait. 6 million views within five days. [W, M]
+13. WEAKNESSES. About 450 words in 150 seconds: dense. The mayor adds little. [W/I]
+14. TRANSFERABLE LESSON. Let the hero's hobby be the climax in miniature. Show it as a
+    joke at second twelve.
+    COMPARE WITH VIDEO 9: same skeleton. A protective act of love brings the giant
+    nearer; a child finds the evidence; the same mechanism is used in reverse.
+
+--------------------------------------------------------------------------------
+VIDEO 11 of 20
+--------------------------------------------------------------------------------
+1. DATA [M]
+   Title:     In this town, there is a town inside a town...  #animation#roblox #robloxshorts #story #robloxedit
+   Channel:   goopie (@goopie_yt)
+   Link:      https://www.youtube.com/shorts/rGUiTZwsHpk
+   Format:    vertical Short, 2:02, Roblox-style 3D animation, narrated
+   Views:     10,486,636   Likes: 149,994 (1.43%)   Comments: 2,563
+   Published: 2026-11-14 (43 days before the check)   x normal: 182.4
+2. OPENING HOOK. In this town there is a town, in which there is a town. The camera
+   dives through three worlds in six seconds. The movement is the hook. [W]
+3. CORE PREMISE. Everyone has a tiny town in the cellar, and Ben discovers that his own
+   town also stands in a cellar. [W]
+4. CHARACTERS. Ben, hundreds of identical Bens above and below, and the viewer. [W, S]
+5. WORLD. One mechanism: whatever I do below is done to me from above. A sneeze is a
+   hurricane one level down. [W]
+6. STORY BEATS [W]
+   0:00 Dive. 0:14 Sneeze joke; seven towns further down a house explodes.
+   0:25 Inciting incident: a tiny boy speaks, and he says Ben's own sentences.
+   0:42 Hundreds of Bens.
+   0:48 Turning point: he looks up. The sky has a lid, and an eye is behind it.
+   1:04 Experiment: he drops a biscuit. A house-sized biscuit hits his street.
+   1:14 A gold coin. Rich, but the neighbour's car is flat.
+   1:23 New question: who is at the very top?
+   1:26 Climb through lid after lid; after fifty towns with a helicopter.
+   1:39 Climax: at the top is a phone, and behind it your face.
+   1:52 A thumb comes. "Don't scroll!"
+   1:57 Have you ever checked your own cellar?
+   1:59 The last sentence runs into the first.
+7. CONFLICT AND STAKES. Hardly any danger. Curiosity alone drives it. [I]
+8. RETENTION. Three surprises on one line: below, above, you. An experiment the viewer
+   can predict by one second. A perfect loop. [W/I]
+9. TWIST. 0:48 (I am the small one too) and 1:39 (you are at the top). Both follow
+   strictly from the first sentence. [W]
+10. ENDING. A loop. "...in this town, there's a town" is both end and beginning. [W]
+11. SCRIPT STRUCTURE
+    0-14s rule as camera move   14-25s cause and effect as a joke
+    25-58s discovery            58-83s playing with the rule
+    83-100s climb               100-122s the viewer, scroll joke, loop
+12. WHY IT WORKS. 137 times the median of goopie's list. The video uses the phone it
+    is watched on: scrolling away becomes part of the plot. [M, I]
+13. WEAKNESSES. No feeling and no person you worry about. Works once. The word "town"
+    very often in the first seconds could confuse. [I]
+14. TRANSFERABLE LESSON. Look for a premise whose last sentence is grammatically the
+    first half of the first sentence.
+
+--------------------------------------------------------------------------------
+VIDEO 12 of 20
+--------------------------------------------------------------------------------
+1. DATA [M]
+   Title:     In this town…. No stop, I don’t wanna do this anymore. I’m leaving 🏃‍♂️💬
+   Channel:   goopie (@goopie_yt)
+   Link:      https://www.youtube.com/shorts/8HBunsP4s48
+   Format:    vertical Short, 2:39, Roblox-style 3D animation, narrated
+   Views:     2,440,125   Likes: 57,181 (2.34%)   Comments: 3,687
+   Published: 2026-12-05 (22 days before the check)   x normal: 42.4
+2. OPENING HOOK. He begins with the familiar "In this town, everybody..." and breaks
+   off: no, no, stop, cut. First image: a cheerful town square like a hundred others.
+   The broken pattern is the hook. The title does the same. [W, M]
+3. CORE PREMISE. The actor of an "in this town" series is tired of new rules every day
+   and walks off the set. [W]
+4. CHARACTERS. Jerome, 27, who plays a twelve-year-old; a shouting director; parents
+   he met on Monday; a grandmother who has died 14 times; the viewer. [W]
+5. WORLD. The genre itself is the world: same town, new paint. Eight extras walk in a
+   circle, a frog is a tennis ball on a stick. [W]
+6. STORY BEATS [W]
+   0:00 Breaks off. 0:06 Lists old rules (backwards day, raining soup).
+   0:21 Reveals his real name and age. 0:31 What he wants: an ordinary life, fishing.
+   0:46 Backstage jokes, one every five seconds.
+   1:04 "One rule you must never break", and he always has to break it.
+   1:15 Turning point: the trapdoor opens and he simply goes home.
+   1:35 A door not in the script. 1:38 Behind it a bigger set with another boy.
+   1:53 Nine, ten, eleven sets. 2:02 At the top a giant hand with a phone.
+   2:07 Climax: he accuses the viewer. 2:13 Above the viewer hangs a script as well.
+   2:21 He asks for a comment to free him.
+   2:34 Last joke: he goes fishing and hits the camera.
+7. CONFLICT AND STAKES. A small wish (to go home) against an endless machine. Funny
+   because it is small. [I]
+8. RETENTION. Rapid jokes for insiders, then an escalation in one direction (up), then
+   a direct address to the person holding the phone. [W]
+9. TWIST. Three steps, each larger: set, phone, your own script. The first camera pull
+   back at 0:04 already prepares it. [W]
+10. ENDING. Open, with a clear task ("FREE JEROME"). It gathered 3,687 comments on
+    2.4 million views, a high rate for this channel's format. [W, M]
+11. SCRIPT STRUCTURE
+    0-6s break the format   6-31s complaint and true identity
+    31-75s jokes on the genre   75-98s he leaves
+    98-127s sets inside sets   127-140s the viewer is in it
+    140-159s call to action as a joke
+12. WHY IT WORKS. The audience has seen many such towns; the video says what they
+    already think. The call to action is part of the plot, so it does not feel like
+    begging. [I]
+13. WEAKNESSES. Needs an audience that knows the genre. It also advertises the
+    creator's own course in the middle (1:25), which stops the story. Hard to repeat
+    more than once. [W/I]
+14. TRANSFERABLE LESSON. When your format has become a habit, one episode that argues
+    with the format can beat ten that obey it.
+
+--------------------------------------------------------------------------------
+VIDEO 13 of 20
+--------------------------------------------------------------------------------
+1. DATA [M]
+   Title:     In This Town, you see HOW LONG you have left with someone... 🫂
+   Channel:   Calypzi (@robloxcalypzi)
+   Link:      https://www.youtube.com/shorts/00eL2sy0jb0
+   Format:    vertical Short, 1:20, Roblox-style 3D animation, narrated
+   Views:     3,157,371   Likes: 105,929 (3.35%)   Comments: 241
+   Published: 2026-11-08 (49 days before the check)   x normal: 112.8
+2. OPENING HOOK. When you look at someone in this town you see how long you have left
+   together. First image: a street with numbers above heads (40 years, 2 months). The
+   words "left together" already hurt. [W, S]
+3. CORE PREMISE. Over his best friend's head Ollie suddenly reads three days. [W]
+4. CHARACTERS. Ollie (loyal, secretly jealous), Max (open, gifted). Bakers, a bus
+   driver, the nurse and Max's mother only serve the rule. [W]
+5. WORLD. A number above a head. A couple with 41 years, a passenger with four
+   minutes: tender and funny in five seconds. [W]
+6. STORY BEATS [W]
+   0:00 Rule + two examples.
+   0:11 Inciting incident: three days. In second eleven, the earliest among the
+        longer stories.
+   0:17 Investigation: is he ill, is he moving away? No.
+   0:21 He makes an effort, he even lets him win at basketball. Twice.
+   0:27 Clue: after every quarrel the number falls faster.
+   0:33 Max wins the art competition with a picture he did in one night.
+   0:44 Climax 1: Ollie says something ugly. Ten seconds. Nine. Eight.
+   0:51 Reveal: Max is not going anywhere. I am the one who is leaving.
+   0:55 He really looks at the picture for the first time: the two of them on their
+        bench. He finishes the sentence differently and apologises.
+   1:02 The number stops at one second and spins to 62 years.
+   1:08 Max asks. Ollie keeps it to himself.
+   1:11 Nobody tells you that you can change it.
+7. CONFLICT AND STAKES. The enemy is his own envy. The stake is a friendship. [I]
+8. RETENTION. A ticking number that is explained wrongly at first. The countdown runs in
+   the middle of one spoken sentence. [W]
+9. TWIST. The number does not measure fate, it measures behaviour. 0:27 says so openly.
+   [W]
+10. ENDING. Closed, then a request to send it to your best friend. It fits the subject.
+    [W]
+11. SCRIPT STRUCTURE
+    0-9s rule    9-17s alarm      17-33s wrong explanations
+    33-51s envy and countdown     51-62s insight and apology
+    62-72s reward                 72-80s thought + sharing request
+12. WHY IT WORKS. 112 times the channel median, 3.35 per cent likes, far above most of
+    the sample. 80 seconds. The turning point is one half-sentence. [M, I]
+13. WEAKNESSES. That the number moves is noted at 0:27 and then treated as news at the
+    end. The moral is spoken. [I]
+14. TRANSFERABLE LESSON. Give the hero a number he reads wrongly. The solution is then
+    not to change the number, but himself.
+
+--------------------------------------------------------------------------------
+VIDEO 14 of 20
+--------------------------------------------------------------------------------
+1. DATA [M]
+   Title:     In This Town, Sleeping RESTARTS Your Day  😴
+   Channel:   Calypzi (@robloxcalypzi)
+   Link:      https://www.youtube.com/shorts/nQGHK83BCcY
+   Format:    vertical Short, 2:22, Roblox-style 3D animation, narrated
+   Views:     1,200,367   Likes: 46,841 (3.9%)   Comments: 194
+   Published: 2026-12-21 (6 days before the check)   x normal: 42.9
+2. OPENING HOOK. Sleep restarts the day, and everyone forgets, except me. First image:
+   an alarm clock, Thursday, 7:00. Known pattern (time loop) and loneliness in one
+   sentence. [W]
+3. CORE PREMISE. On day 247 of the same Thursday Finn meets June, who remembers too. [W]
+4. CHARACTERS. Finn (lonely, inventive), June (builds a snowman every day as a sign),
+   Mr Berg and Mrs Dahl as clockwork. June has her own voice, which is rare here. [W]
+5. WORLD. A snowy street with three fixed events: snowplough, hat, alarm clock. When
+   they change we know without a word that time has changed. [W, S]
+6. STORY BEATS [W]
+   0:00 Rule, day 247. 0:08 The street as clockwork (plants).
+   0:25 Fail 1: stay awake. 0:32 Fail 2: walk away. 0:38 Fail 3: sledge into a tree.
+   0:42 Inciting incident: a snowman that was not there yesterday. Then a second one,
+        waving.
+   0:56 June. 1:05 "Just in case someone notices."
+   1:10 A crackle between them (plant).
+   1:13 Happiness: snowballs, pancakes, promise to find each other.
+   1:26 Her goodbye every evening: see you today.
+   1:32 They have never touched. She slips, he holds out his hand.
+   1:40 Climax: a vortex tears them apart.
+   1:47 Friday, 7:00. The plough misses the car, the hat stays on.
+   2:05 He runs to her: we have done it.
+   2:08 Reveal: "Do I know you?"
+   2:16 He introduces himself. Above her door is a 1.
+7. CONFLICT AND STAKES. He wins the world back and loses the only person who shared it.
+   [I]
+8. RETENTION. Counter (247, 263, 291), mystery of the snowman, small romance, a victory
+   that tips over. [W/I]
+9. TWIST. Prepared by the first sentence: whoever sleeps forgets. The viewer had the
+   information for two minutes. [W/I]
+10. ENDING. Bitter-sweet: the counter that used to mean prison now starts something.
+    After that a sharing request that fits the theme. [W]
+11. SCRIPT STRUCTURE
+    0-25s loop as comedy    25-42s three failures    42-73s someone else!
+    73-95s happiness        95-107s touch            107-125s victory
+    125-142s price and new start
+12. WHY IT WORKS. Highest like rate of the 20 (3.90 per cent). It dares to give a sad
+    ending a small hope instead of a joke. [M, I]
+13. WEAKNESSES. Why a touch ends the loop is not explained. The search for a way out
+    stops once June appears. The time loop itself is a well-known pattern. [W/I]
+14. TRANSFERABLE LESSON. Show three small everyday events at the start. At the end change
+    all three, and nobody has to say that the world is a different one.
+
+--------------------------------------------------------------------------------
+VIDEO 15 of 20
+--------------------------------------------------------------------------------
+1. DATA [M]
+   Title:     In This Town, If You Frown, The Grin Takes You 😁 #shorts
+   Channel:   UltimatelyAnimated (@ultimatelyanimated)
+   Link:      https://www.youtube.com/shorts/rHmGCxZfxvM
+   Format:    vertical Short, 1:11, Roblox-style 3D animation, narrated
+   Views:     1,383,553   Likes: 14,651 (1.06%)   Comments: 404
+   Published: 2026-12-14 (13 days before the check)   x normal: 98.8
+2. OPENING HOOK. If you frown, the Grin takes you. First image: a thin white giant with
+   a fixed smile over the town. Threat, behaviour and monster in one short, rhythmic
+   sentence. [W, S]
+3. CORE PREMISE. Everyone has to smile all the time. Then a boy's goldfish dies. [W]
+4. CHARACTERS. Leo (good at smiling), Mum (afraid for him), the Grin, and the small sad
+   figure inside that holds the smile up with ropes. [W, S]
+5. WORLD. Three smiling jobs in six seconds: bus driver, dentist, teacher. [W]
+6. STORY BEATS [W]
+   0:00 Rule. "The smile never moves, not even when it eats." (plant)
+   0:10 Everyone smiles.
+   0:18 Inciting incident: Bubbles dies on a Tuesday.
+   0:23 Mum begs him to smile.
+   0:25 He holds his cheeks up with his fingers.
+   0:27 Someone asks about Bubbles. He lets go.
+   0:30 The Grin comes. 0:37 He is dropped into its smile.
+   0:39 A room full of people who frown.
+   0:44 Reveal: a tiny, sad creature pulls the smile up with two ropes.
+   0:52 Climax: Leo tells it that it may be sad.
+   0:54 It lets go. The Grin cries and washes everyone out.
+   1:03 Resolution: funeral for the goldfish. The Grin comes too.
+   1:07 On Sundays everybody may frown.
+7. CONFLICT AND STAKES. Real grief against a rule that forbids it. Small cause, big
+   feeling. [I]
+8. RETENTION. Clear danger, then a change of place into the monster's head at the
+   half-way point. About 240 words in 71 seconds: the calmest narration among the
+   better videos. [W/I]
+9. TWIST. The monster is a prisoner of the same rule. Leo's fingers on his cheeks and
+   the creature's ropes are the same gesture, and that makes the twist feel right. [I]
+10. ENDING. Closed; the rule is changed, not abolished. Last idea: the Grin frowns with
+    us every Sunday. [W]
+11. SCRIPT STRUCTURE
+    0-10s rule and threat     10-23s normal life, then loss
+    23-37s he hides it, fails 37-52s inside the monster
+    52-63s kindness as solution   63-71s funeral, new rule
+12. WHY IT WORKS. 62 times the median of this channel's top list. It is also the only one
+    of its rule-monster stories we studied whose rule is about a feeling. [M, I]
+13. WEAKNESSES. Leo succeeds with his first sentence. One failed attempt (he orders it,
+    he pulls at the rope) would make the kindness count for more. [I]
+14. TRANSFERABLE LESSON. Forbid an emotion instead of an action. The hero then has to
+    break the rule because he is human, not because he is careless.
+
+--------------------------------------------------------------------------------
+VIDEO 16 of 20
+--------------------------------------------------------------------------------
+1. DATA [M]
+   Title:     In This Town, If You Break What You Borrow, It Takes You 🏷️ #shorts
+   Channel:   UltimatelyAnimated (@ultimatelyanimated)
+   Link:      https://www.youtube.com/shorts/Qmut59EGtI4
+   Format:    vertical Short, 2:43, Roblox-style 3D animation, narrated
+   Views:     119,557   Likes: 1,222 (1.02%)   Comments: 26
+   Published: 2026-12-21 (6 days before the check)   x normal: 8.5
+2. OPENING HOOK. If you break something you borrowed, the Lender takes you. First image:
+   a many-armed giant above a square. A few seconds later: last week my little sister
+   broke what she had borrowed. Rule, monster and personal case by second five. [W]
+3. CORE PREMISE. The friendly repair man who saves everyone is the one who feeds the
+   monster. [W]
+4. CHARACTERS. Max (narrator), Ellie, the Lender (coat of pockets, people peep out), Mr
+   Penn (cocoa, free repairs), Mr Ruiz, who only chipped a vase. [W, S]
+5. WORLD. Paper tags with a date. A pool nobody may splash in, a lawnmower in a glass
+   case. The fear is shown through jokes. [W]
+6. STORY BEATS [W]
+   0:00 Rule, case, monster. 0:15 How lending works.
+   0:29 Four jokes.
+   0:39 Ellie borrows a music box. 0:47 It breaks on Wednesday. Due on Sunday.
+   0:52 Fail 1: glue. 0:57 Hope: Mr Penn.
+   1:09 Night: a finger comes through the window, too early (clue).
+   1:29 They fetch the box. 1:32 The back room is full of items with new cracks.
+   1:38 A list of everybody who was taken.
+   1:48 Reveal: he breaks things and reports the owners.
+   1:58 His own tag: due every Sunday. For sixty years he has been paying with others.
+   2:13 Sunset. 2:18 He pushes Ellie forward.
+   2:21 Climax: Max pushes him into the hand.
+   2:29 The Lender ties the tag round Max's wrist.
+   2:38 Last picture: the shop is open again. Behind the counter stands Max.
+7. CONFLICT AND STAKES. The sister's life; and in the end his decency. [I]
+8. RETENTION. Deadline in days, breach of the rules at night, a helper who becomes a
+   villain, a debt that moves on. [W]
+9. TWIST. Two: Penn (1:48) and Max as his successor (2:29). Prepared by "free of charge"
+   and the visit before the due date. [W/I]
+10. ENDING. Open and dark. The victory was a trap. The last words are the text on his
+    tag. [W]
+11. SCRIPT STRUCTURE
+    0-29s rule and monster   29-39s jokes     39-57s loss and deadline
+    57-88s helper and doubt  88-133s discovery and confession
+    133-149s one second to decide             149-163s he inherits the debt
+12. WHY IT WORKS (partly). Third-best of its channel, but only 119,557 views. As a
+    script it is richer than "The Grin" (1.38 million). [M, I]
+    POSSIBLE REASONS IT REACHED FEWER (hypotheses): 163 seconds instead of 71; the
+    rule needs "borrowed", "due date" and "perfect" before it is clear; many names; a
+    fear few children have, compared with having to smile while sad.
+13. WEAKNESSES. A lot of explanation before the first loss at 0:47. The confession is
+    told, not shown. [I]
+14. TRANSFERABLE LESSON. A dark ending needs a price that was visible before. And: a
+    more complicated plot does not make up for a rule that takes longer to explain.
+
+--------------------------------------------------------------------------------
+VIDEO 17 of 20
+--------------------------------------------------------------------------------
+1. DATA [M]
+   Title:     In This Town, Every Tuesday At Noon, The Floor Turns Into Lava
+   Channel:   Beyond Human (@inthistown37)
+   Link:      https://www.youtube.com/shorts/rngaSkOl3VM
+   Format:    vertical Short, 0:34, Roblox-style 3D animation, narrated
+   Views:     2,062,984   Likes: 20,760 (1.01%)   Comments: 372
+   Published: 2026-11-14 (43 days before the check)   x normal: 68.8
+2. OPENING HOOK. Every Tuesday at noon the floor turns into lava. First image: a boy in
+   mid-jump. It takes a game that every child knows seriously. [W]
+3. CORE PREMISE. A whole town has lived around the lava for years, until a new boy
+   simply stands there. [W]
+4. CHARACTERS. Narrator, skateboarding grandma, pole-vaulting postman, Steve on his
+   trampoline, a dog on a robot vacuum cleaner, the new boy with his sandwich. One joke
+   each. [W, S]
+5. WORLD. A siren, a red floor, four absurd ways of coping. [W]
+6. STORY BEATS [W]
+   0:00 Rule. 0:03 Siren, ten seconds.
+   0:05 Grandma, 0:07 postman, 0:09 Steve, 0:12 dog.
+   0:16 Inciting incident: a new boy. Nobody warned him.
+   0:19 Siren. He stands in the lava and eats.
+   0:23 The town screams, grandma falls off the fence.
+   0:26 He scrapes at the floor with his shoe.
+   0:28 Reveal: it is orange paint.
+   0:30 Payoff: six years on furniture.
+7. CONFLICT AND STAKES. For ten seconds we believe that a child is about to die. Then it
+   turns out that a belief was at stake. [I]
+8. RETENTION. A joke every two to three seconds, then a threat, then the answer. 135
+   words in 34 seconds, no spare sentence. [W]
+9. TWIST. An outsider sees what the others never checked. Fair, because nobody in the
+   video is ever burned. [W/I]
+10. ENDING. Closed. The last line makes the first half funnier: Steve since 2019. [W]
+11. SCRIPT STRUCTURE
+    0-5s rule    5-16s four jokes    16-20s stranger    20-26s danger
+    26-30s reveal    30-34s cost of the mistake
+12. WHY IT WORKS. 66 times the channel's top-list median and by far its best. Emperor's
+    new clothes in half a minute; one idea, one turn. [M, I]
+13. WEAKNESSES. No character has a wish; you laugh and forget. Who paints the floor
+    remains open. [I]
+14. TRANSFERABLE LESSON. Under 45 seconds, leave out obstacles and tell a joke: strange
+    rule, funny consequences, an outsider, one sentence that destroys the rule.
+
+--------------------------------------------------------------------------------
+VIDEO 18 of 20
+--------------------------------------------------------------------------------
+1. DATA [M]
+   Title:     In this town, if you answer wrong, you get teleported to the moon 🌕
+   Channel:   Beyond Human (@inthistown37)
+   Link:      https://www.youtube.com/shorts/sdYHWC-CCNc
+   Format:    vertical Short, 0:46, Roblox-style 3D animation, narrated
+   Views:     173,668   Likes: 2,047 (1.18%)   Comments: 65
+   Published: 2026-11-22 (35 days before the check)   x normal: 5.8
+2. OPENING HOOK. "In this town, if you answer a question wrong, you get teleported to
+   the moon." First image: a smiling pupil at his desk. Understandable at once, and
+   every child knows the fear. [W]
+3. CORE PREMISE. A boy lands on the moon through a wrong answer, finds his missing
+   father and the people behind the rule. [W]
+4. CHARACTERS. The narrator, Sam (first victim), a teacher, dad and mum, a villain in
+   a lab coat. Several characters speak in their own voices. [W]
+5. WORLD. Only a classroom, a flashback, the moon and a laboratory. [W]
+6. STORY BEATS [W]
+   0:00 Rule. 0:04 Demonstration: Sam, ten plus ten, gone.
+   0:07 Personal: last year dad went too. Mum had asked about her haircut.
+   0:14 He did not study. 0:18 His turn. 0:21 Wrong.
+   0:23 The moon is full of people with their heads down.
+   0:26 He sees his father. 0:28 A box, a hatch, a laboratory.
+   0:31 One red button, everything hanging on one cable.
+   0:35 Climax: he cuts it. 0:36 Everyone is home.
+   0:39 Dad hugs mum and says nothing about the haircut.
+   0:42 Voice from the sky: then he will find another town.
+7. CONFLICT AND STAKES. Getting dad back. It is said in one picture and hardly
+   used. [I]
+8. RETENTION. Shows the rule after four seconds, a joke at ten, a change of place at
+   twenty-three. Cuts every 1 to 2 seconds. [W]
+9. TWIST. The rule was made by somebody. No earlier hint points to a machine, so it is
+   a surprise but not a clue the viewer could have used. [I]
+10. ENDING. Story closed, series left open. The best moment is the haircut joke. [W]
+11. SCRIPT STRUCTURE
+    0-7s rule + demonstration   7-14s missing father as a joke
+    14-23s his own test         23-35s discovery
+    35-42s solved at the first try   42-46s villain leaves
+12. WHY IT WORKS (as far as it does). 173,668 views, about 6 times this channel's
+    recent median, but only a twelfth of its best Short. Strong first half. [M, I]
+13. WEAKNESSES. The hero solves everything with one cut, at the first attempt. Three
+    seconds between finding the villains and beating them. Dad, the emotional centre,
+    gets no scene of his own on the moon. [W/I]
+14. TRANSFERABLE LESSON. The same premise with two failed attempts and one line between
+    father and son would use the time better than a laboratory. Do not explain the rule
+    if you do not need the explanation.
+
+--------------------------------------------------------------------------------
+VIDEO 19 of 20
+--------------------------------------------------------------------------------
+1. DATA [M]
+   Title:     In this town, Grandma Is KING 👑 #roblox #inthistown #story #animation
+   Channel:   In This Town (@inthistown-p3x)
+   Link:      https://www.youtube.com/shorts/8MSS_zQlY1A
+   Format:    vertical Short, 1:28, Roblox-style 3D animation, narrated
+   Views:     516,201   Likes: 5,223 (1.01%)   Comments: 96
+   Published: 2026-12-17 (10 days before the check)   x normal: 8.3
+2. OPENING HOOK. If you have a crush on Princess Ivy you get turned into a chicken.
+   First image: the princess and two others in front of a castle wall. The rule is
+   silly, cruel and quick. [W]
+3. CORE PREMISE. A boy with a secret crush has only one confidante: his 91-year-old,
+   very loud and hard-of-hearing grandmother. [W]
+4. CHARACTERS. The boy, Ivy, her brother King Brock (whatever he says comes true),
+   Grandma. Grandma is the engine: every misunderstanding moves the plot. [W]
+5. WORLD. A town with a castle and a street full of chickens. Magic sits in the crown.
+   [W, S]
+6. STORY BEATS [W]
+   0:00 Rule. 0:07 Demonstrations: flower, door, "hi": chicken, chicken, chicken.
+   0:14 His secret. 0:16 Grandma hears nothing.
+   0:23 Royal dance. 0:28 Inciting incident: she shouts his secret through the hall.
+   0:35 Flight under the cake table. 0:38 Ivy: the magic is in the crown.
+   0:44 Three tries: rope becomes soap, light becomes a kite, crown becomes a clown.
+   0:55 The king turns the floor to ice.
+   1:03 Climax: Grandma surfs on the soap, the kite string catches the crown.
+   1:11 Grandma is king. 1:15 Ivy: make him my date.
+   1:21 Reveal: Grandma understands "grape".
+   1:24 He is a grape, and the chickens close in (they eat grapes, it is implied).
+7. CONFLICT AND STAKES. Love against a jealous brother with total power. [I]
+8. RETENTION. A running joke with a pattern (three misheard words), and the useless
+   objects turn out to be the tools. [W]
+9. TWIST. The same flaw that saved him destroys him: she mishears once more. The
+   viewer knows the pattern and still does not expect "grape". [W/I]
+10. ENDING. A closed, nasty little joke. The chickens from the first ten seconds are
+    the last line. [W]
+11. SCRIPT STRUCTURE
+    0-14s rule + victims     14-23s secret + unsafe helper
+    23-35s exposed           35-55s three wrong objects
+    55-75s wrong objects win 75-88s one mistake too many
+12. WHY IT WORKS. The best Short of a channel with five uploads, and a good one: soap,
+    kite, grandma and chickens are all used twice. [M, W]
+13. WEAKNESSES. The crown rule is explained in dialogue at 0:38. The puns only work in
+    English. [I]
+14. TRANSFERABLE LESSON. Let a helper bring the wrong things three times, and then win
+    with exactly those things. End on the first joke.
+
+--------------------------------------------------------------------------------
+VIDEO 20 of 20
+--------------------------------------------------------------------------------
+1. DATA [M]
+   Title:     In this town, everyone gets a watch  #roblox #story #inthistown #animation
+   Channel:   In This Town (@inthistown-p3x)
+   Link:      https://www.youtube.com/shorts/1Au8hps6WXs
+   Format:    vertical Short, 1:24, Roblox-style 3D animation, narrated
+   Views:     240,340   Likes: 2,960 (1.23%)   Comments: 42
+   Published: 2026-12-17 (10 days before the check)   x normal: 3.9
+2. OPENING HOOK. In this town everyone is born with a watch that can go back in time.
+   Ten minutes, and only once. First image: three children jumping, blue watches
+   shining. Power and limit come in the first five seconds. [W]
+3. CORE PREMISE. Milo has saved his one rewind. His big brother "wasted" his. Then the
+   brother dies in a bridge collapse. [W]
+4. CHARACTERS. Milo (proud of saving his), Leo (quiet, black watch, says he forgot what
+   he used it for), Ben (comic example). One voice. [W]
+5. WORLD. One object on every wrist, two states: blue or black. That is all, and it
+   carries the ending. [W, S]
+6. STORY BEATS [W]
+   0:00 Rule and limit. 0:06 Joke: Ben rewinds a dropped ice cream and drops it again.
+   0:12 Mystery: Leo's watch is black. "I forgot." Milo laughs at him too.
+   0:19 Leo burns Milo's birthday cake. 0:21 Milo: you even wasted your watch.
+   0:25 Leo puts on headphones and leaves without a word.
+   0:28 Inciting incident: a crash. The old bridge is gone, and Leo with it.
+   0:32 A new cake box floats in the water. It has Milo's name on it.
+   0:36 Milo presses his watch without thinking. Ten minutes.
+   0:43 Fail 1: Leo's phone rings on the table. 0:46 Fail 2: the bike chain breaks.
+   0:48 He runs. 0:57 Fail 3: Leo has headphones on.
+   1:04 Climax: he pulls Leo off by the hood as the bridge falls.
+   1:13 Leo sees the black watch: "On me?"
+   1:20 Reveal: Leo's was used on the same bridge, when Milo was four.
+7. CONFLICT AND STAKES. A brother's life, and the guilt over the last thing Milo said to
+   him. [I]
+8. RETENTION. A real countdown on screen (9:44 to 0:00), three obstacles that all come
+   out of earlier details, a question from second 12 that is answered in the last
+   line. [W]
+9. TWIST. Prepared five times: black watch, "I forgot", the laughter, the insult, the
+   words "old bridge". It changes the meaning of every scene with Leo. [W]
+10. ENDING. Ends on the revealing sentence itself, no epilogue, no moral. This is an
+    invitation to watch again. [W/I]
+11. SCRIPT STRUCTURE
+    0-12s rule, limit, joke      12-28s mystery and quarrel
+    28-38s loss and decision     38-64s countdown with three failures
+    64-73s rescue                73-84s reveal in the last sentence
+12. WHY IT WORKS. In our judgement the best-built story of the 20, on the smallest
+    channel. The numbers do not say so: 240,340 views against 41 million for Slowpoke.
+    Craft alone does not decide reach; channel size and distribution also count. [M, I]
+13. WEAKNESSES. Very dense at the start (three rules and a joke in nine seconds). The
+    reveal gets only about three seconds; one second of silence would help. [W/I]
+14. TRANSFERABLE LESSON. Give a kind character a lie in the first fifteen seconds. Let
+    the last sentence tell us why he lied, and then stop.
+
+================================================================================
+5. CROSS-CHANNEL COMPARISON
+================================================================================
+
+5.1 OVERVIEW OF THE 20 STORIES
+"Trouble" = second at which the real problem starts. "Count" = is there something to
+count or measure on screen. W/s = spoken words per second (estimate).
+
+ No  Channel       Views   Len  Trouble  W/s  Count  Type of turn
+  1  Ashyyy        39.1M    63      0    5.2   no    culprit returns helpless
+  2  Ashyyy        19.2M   135     50    3.3   no    lack turns out to be sacrifice
+  3  Ashyyy        18.8M    58      5    4.7   no    revenge becomes love
+  4  Blocko        41.2M   135     43    3.1   yes   flaw is strength
+  5  Blocko        28.1M   122     38    2.8   yes   flaw is strength
+  6  Blocko        21.9M   151     55    2.5   yes   flaw is strength
+  7  Ryo           16.3M   140     51    2.5   no    gives the dream away
+  8  Ryo           13.7M   163     63    2.6   yes   world is larger than thought
+  9  OddlyBlox     11.1M   144     45    3.0   yes   love is the cause
+ 10  OddlyBlox      6.0M   150      5    3.0   yes   love is the cause
+ 11  goopie        10.5M   122     25     -    yes   I am the small one; you are the top
+ 12  goopie         2.4M   159      4    2.8   yes   you are in it too
+ 13  Calypzi        3.2M    80     11    3.3   yes   I am the cause
+ 14  Calypzi        1.2M   142     42    2.5   yes   victory costs the friend
+ 15  Ult.Animated   1.4M    71     18    3.4   no    monster is a victim
+ 16  Ult.Animated   0.12M  163     47    2.8   yes   helper is the villain
+ 17  Beyond Human   2.1M    34     16    4.0   no    the rule is false
+ 18  Beyond Human   0.17M   46     21    3.4   no    the rule is man-made
+ 19  In This Town   0.52M   88     28    4.4   no    the helper's flaw strikes again
+ 20  In This Town   0.24M   84     28    4.2   yes   the "waste" was a rescue
+
+5.2 HOOKS
+ 17 of 20 begin with "In this town", one more with "In my world". Two begin with a deed
+ (1, 3). [W]
+ Three jobs are done in the first sentence: who (everybody), what (object or danger), and
+ one word that does not belong ("born with", "off switch", "for ever", "left together").
+ First pictures: an action or a figure in 15 or more of 20; a mere object in two (lamp in
+ 3, alarm clock in 14). [W]
+ Second sentence: the stronger videos add the LIMIT of the rule (only once, not past 10,
+ only in the dark). That is where the later story comes from. [I]
+
+5.3 PREMISE: NEW OR WORN
+ Most successful: a familiar thing in the wrong place (volume knob on a chest, lottery in
+ the rain, town in the cellar). Weaker: a known fairy-tale or film figure without a new
+ mechanism (Sandman, giant at night, mirror world, drawings come to life). [W, M, I]
+
+5.4 CHARACTERS
+ Nearly always a child of about 6 to 12. One feature, one wish, one person who matters.
+ 19 of 20 are told in the first person, 17 of 20 with one single voice. [W]
+ Identification comes from a small embarrassment (nobody hears him, always "it", never
+ one pizza), hardly ever from looks.
+ Side characters have one joke each, and the good ones come back (Mr Dobbs, Steve, the
+ mailman, the uncle).
+
+5.5 WORLD-BUILDING
+ Rule: 4 to 12 seconds. Then 3 to 7 uses of 2 to 4 seconds each: at home, school, shop,
+ old people. No history of the world, no "why". The one video that explains the origin of
+ the rule (18) becomes weaker through it. [W, I]
+
+5.6 CONFLICT, ESCALATION, STAKES
+ In 11 of 20 a specific, close person or group is at stake (sister, father, mother,
+ brother, friend, grandfather, the tiny people under the bed).
+ Typical in videos of 80 seconds and more: three attempts that each fail for a
+ different reason. Best escalation: the first solution
+ creates the next problem (4 at 1:44).
+
+5.7 PACE
+ Machine estimate: new picture every 1.5 to 4 seconds. 2.5 to 3.4 words per second in the
+ longer ones, 4 to 5 in the short ones. The best emotional moments are the slowest ones
+ (video 9: darkness and breathing; video 6: one word).
+
+5.8 TWISTS
+ 20 of 20 have a turn. Usual place: at 55 to 80 per cent of the length, small second turn
+ in the last ten seconds.
+ QUALITY LADDER [I]
+  a) Surprise without a clue (18)
+  b) Surprise with one clue (8, 17)
+  c) All clues open, explained wrongly by the hero (9, 10, 13)
+  d) The turn changes the meaning of earlier scenes (2, 20)
+ Levels c and d are what people want to tell others.
+
+5.9 EMOTIONAL RANGE
+ One mood is enough under 45 seconds. Longer videos need two or three: laugh, fear, warmth.
+ Most frequent order: joke, wound, danger, relief, tenderness, joke.
+
+5.10 ENDINGS, CLIFFHANGERS, LOOPS
+ 16 closed, 1 real loop (11), 3 left open or dark (12, 16, 18). Callback in at least 18.
+ Only three ask the viewer for something (12, 13, 14), each time as part of the story.
+ Circle ending (10) and reveal as the last sentence (20) are cheap ways to invite a second
+ viewing. [W, I]
+
+5.11 VISUAL STORYTELLING
+ Things that worked without words: numbers on belts and chests, footprints in groups of
+ three, black watch, tag on the wrist, 1 above the door, empty plot. A good test: does
+ the most important object change its state at the climax?
+
+5.12 WHAT STRONG AND WEAK VIDEOS HAVE IN COMMON (the honest counter-check)
+ Weak videos logged: Sandman (Blocko, 137,117), video game town (goopie, 28,412),
+ Reflection (OddlyBlox, 15,758), Giant at night (Calypzi, 10,768), Drawings come to life
+ (UltimatelyAnimated, 1,459), Never stop dancing (Beyond Human, 7,143), Unit Seven (Ryo,
+ about 88,000), Cry Wolf (Ashyyy, about 14,000).
+
+  Feature                                  20 selected          8 weak
+  Rule in the first sentence               16                   7
+  Person close to the hero at stake        11                   4 (Sandman, Reflection,
+                                                                Giant, Cry Wolf)
+  Callback in the last line                at least 18          at least 5
+  Trouble starts (median second)           about 28             about 44
+  Something to count on screen             12                   2
+  Known figure or worn premise             few (time loop 14)   5 of 8
+  Mechanism that allows the solution       most                 about half
+
+ CONCLUSION. Rule first, a loved one in danger and a callback are the entry ticket to the
+ genre. They do not separate hits from misses. What did separate them in this small
+ sample: a fresh rule tied to one object, something measurable, and trouble that comes
+ earlier or is preceded by really good jokes. [I]
+
+================================================================================
+WHAT MAKES THE TOP VIDEOS DIFFERENT (section D of the assignment)
+================================================================================
+Principles supported by the sample, each with evidence and a counter-example. All are
+correlations.
+
+ P1. ONE OBJECT CARRIES THE RULE. Evidence: 4, 5, 6, 10, 13, 20. Counter-example: 7 has only
+     a raindrop, 1 has no rule at all.
+ P2. THE LIMIT IS NAMED EARLY AND BROKEN LATE. Evidence: 6 (stopper), 20 (only once), 9
+     (only in the dark). Counter-example: 4 does not name the limit as breakable.
+ P3. THE SOLUTION IS ALREADY IN THE HOUSE. Evidence: 5 (height), 10 (swingball), 19 (soap,
+     kite). Counter-example: 18 (cable), 7 (the drop simply comes).
+ P4. HELP FAILS FIRST. Evidence: 4, 5, 6, 8, 14, 20. Counter-example: 15, solved at once and
+     still a hit.
+ P5. LOVE AND DANGER ARE CONNECTED. Evidence: 6, 9, 10, 13, 20. Counter-example: 11, 12, 17
+     work by wit alone.
+ P6. ONE EMOTIONAL TURN PER ACT. Evidence: 6, 9, 14. Counter-example: 17.
+ P7. LAST LINE REINTERPRETS THE FIRST THIRD. Evidence: 1, 2, 5, 6, 10, 20. But weak
+ videos do
+     it as well.
+ P8. SHORT AND LONG FOLLOW DIFFERENT LAWS. Under 45 seconds: joke with an outsider (17).
+     About 60: one injustice, one reversal (1, 3). 80 to 90: countdown or running joke (19,
+     20). 120 to 160: complete story with three failures (2, 4 to 10, 14).
+     In all 336 videos of the lists, 4 per cent of those between 75 and 120 seconds
+     passed one million, against 35 per cent between 120 and 150. This is distorted by the
+     channels (the big ones hardly make that length), so do not read it as a rule. [M]
+
+================================================================================
+6. ORIGINAL CREATOR PLAYBOOK AND CHECKLISTS
+================================================================================
+
+6.1 FINDING IDEAS: THE FIVE-QUESTION MACHINE
+--------------------------------------------------------------------------------
+ Step 1. Choose something invisible that every child knows: being tired, jealousy, being
+         too loud, waiting, borrowing, being last, growing.
+ Step 2. Turn it into ONE object that everybody wears, owns or passes every day.
+ Step 3. Give it one limit: only once, only at night, never above ten, only together.
+ Step 4. Ask four questions:
+           Who suffers most under it?            -> your hero
+           Who would abuse it?                   -> your threat
+           What does it do that nobody intended? -> your solution
+           What would a loving person do wrong?  -> your twist
+ Step 5. Write the last line. If none comes to mind, drop the idea.
+
+ QUICK SCORE (0 to 2 points each, build only from 8 of 10 upwards)
+   Can a seven-year-old retell the rule after hearing it once?
+   Does the first picture show the rule without sound?
+   Can something be counted or measured?
+   Does the solution come out of the rule?
+   Would I like to try it for a day, or be terrified of it?
+ Check afterwards: search for the premise. If several well-known versions exist, change
+ the object or the limit until yours is a different one.
+
+ EXAMPLES OF THE FIRST THREE STEPS (new, not taken from the channels)
+   Homesickness -> every front door hums a tune -> only its own family can hear it
+   Procrastination -> unfinished tasks follow you like ducklings -> they grow at night
+   Apologising -> each "sorry" is a coin -> it can be spent only once
+
+6.2 HOOK FRAMEWORK
+--------------------------------------------------------------------------------
+ Formula: EVERYBODY + OBJECT OR DANGER + ONE WORD THAT DOES NOT BELONG.
+ Then the limit or the break within the next five seconds.
+ Length of the first sentence: 8 to 18 words. The first picture shows a deed.
+
+ Seven patterns with fresh examples
+  A. Object rule        "In this town, every child gets one door that leads anywhere."
+  B. Threat rule        "In this town, the last light on gets a visitor."
+  C. Rule + own mistake "In this town, nobody touches the bell. I sat on it."
+  D. Injustice          "My brother sold my dog for a bicycle."
+  E. Secret in the everyday "There is a second kitchen behind our fridge, and it is
+                        cooking better than we are."
+  F. Rule + exception   "Everybody here wakes up a day younger. Except my dad."
+  G. Broken format      Begin the usual sentence and let somebody interrupt it.
+ Evidence in the sample: A 4, 5, 6, 13, 20 / B 9, 15, 16 / D 1, 3 / E 8, 11 / F 14 / G 12.
+ C is a hypothesis from the author.
+
+ HOOK TEST. Say it once to a stranger. Ask: "What is going to go wrong?" If they have an
+ answer, the hook works. If they ask "What do you mean?", it does not.
+ WEAK HOOKS: two rules in one sentence; made-up names; "strange things happen here"; the
+ view of a town without a deed; a hook that gives away the ending.
+
+6.3 STRUCTURES WITH FLEXIBLE TIMES
+--------------------------------------------------------------------------------
+ A. 30 to 45 seconds: THE JOKE
+    0-12%   rule
+    12-45%  three or four funny consequences, one sentence each
+    45-60%  outsider arrives
+    60-80%  danger
+    80-100% one sentence turns everything round, one more line on what it cost
+ B. 55 to 65 seconds: INJUSTICE AND REVERSAL
+    0-18%   deed, victim, insult
+    18-40%  cost and effort (time jump)
+    40-70%  the culprit returns and needs something
+    70-90%  the hero does more than he has to
+    90-100% mirrored line
+ C. 75 to 95 seconds: COUNTDOWN OR RUNNING JOKE
+    0-14%   rule, limit, joke
+    14-33%  relationship and a riddle
+    33-45%  loss
+    45-75%  three obstacles, each planted before
+    75-88%  rescue
+    88-100% solution of the riddle, then stop
+ D. 120 to 160 seconds: THE COMPLETE STORY
+    0-5%    rule and limit
+    5-15%   three to five jokes, one of which is the later solution
+    15-28%  exception, what it costs, who loves the hero
+    28-33%  something breaks, stake in numbers
+    33-52%  others fail, hero fails
+    52-60%  recognition from inside the rule
+    60-78%  solution, new problem, second idea
+    78-84%  climax with a moment of silence
+    84-100% two short payoffs: heart first, then joke
+ The times are ranges from the sample, not laws. If the jokes are not first-class, bring
+ the break forward to second 15 to 20.
+
+6.4 FAST WORLD-BUILDING
+--------------------------------------------------------------------------------
+  - One rule, one limit, one sentence each. No origin story.
+  - Three uses in three different places: home, school, street. Each shows a NEW
+    consequence.
+  - At least one use is a hidden tool for later.
+  - Say the goal so that it could be filmed: "get the house down before one o'clock", not
+    "learn to be brave".
+  - Name the stake in one sentence with a number, and show the number.
+  - No more than three names. All others are "the baker", "my uncle".
+
+6.5 ESCALATION
+--------------------------------------------------------------------------------
+  - Try 1: what everybody would do. Try 2: what the clever ones would do. Try 3: what the
+    hero can do, and it is not enough.
+  - Every failure takes something away: time, tools, helpers, hope.
+  - Between two scenes the word "so" or "but" must fit. If only "and then" fits, cut or
+    connect.
+  - Never let the first idea succeed. If it has to, let it cause a new problem.
+  - Something on screen changes with each step: the number, the distance, the light.
+
+6.6 TWISTS
+--------------------------------------------------------------------------------
+  1. Write the twist as one sentence starting with "In truth...".
+  2. Plant at least three clues: one as a joke, one as a tender moment, one in the picture
+     only.
+  3. Let the hero explain one clue wrongly.
+  4. Reveal by an object or a gesture, not by a speech.
+  5. After it, one second without words.
+  Five tried directions: the flaw was the strength / love was the cause / the waste was a
+  rescue / the helper needs it, the monster suffers / I was the one who was leaving.
+  Fairness test: would a second viewer smile at each clue? If they would say "well, how
+  should I have known?", go back to step 2.
+
+6.7 ENDINGS AND PAYOFFS
+--------------------------------------------------------------------------------
+  Mirror      the villain's line comes back from the other side (1)
+  Circle      first sentence again, new meaning (10)
+  Small joke  the smallest problem from the start is solved last (6, 8)
+  Last word   stop on the revealing sentence (20)
+  Counter     the number starts afresh with another meaning (14)
+  Sting       the rule gets one last victim (19, 16)
+  Loop        the last half-sentence is the beginning of the first (11)
+  Rule: one ending. After the last payoff nobody explains, thanks or asks. A request to the
+  viewer only works when it belongs to the theme (13, 14) or is the joke itself (12).
+
+6.8 LANGUAGE AND VOICE
+--------------------------------------------------------------------------------
+  - First person, one voice, short main clauses. About 2.5 to 3.3 words per second for long
+    stories. Up to 4.5 for joke pieces.
+  - The voice says what you cannot see: thoughts, numbers, time. The picture says the rest.
+  - A sentence that only describes the picture goes.
+  - Slow down for three places: the stake, the reveal, the last line.
+  - One word in a place where others need a sentence (6: "DAD!").
+
+6.9 CHECKLIST: RETENTION AND CLARITY (while writing)
+--------------------------------------------------------------------------------
+  [ ] First picture is a deed and shows the rule
+  [ ] Rule and limit are clear by second 10
+  [ ] The hero's flaw is clear by second 25
+  [ ] We know whom he loves before that person is in danger
+  [ ] Something breaks by second 20 (short) or 45 (long, with strong jokes)
+  [ ] The stake is one sentence with a number
+  [ ] At every moment exactly one question is open
+  [ ] Something new every 10 seconds: place, number, tool or feeling
+  [ ] Three failures, three different reasons
+  [ ] The solution was on screen before second 45
+  [ ] One second of silence at the peak
+  [ ] The last line refers to the first third
+  [ ] It is understandable without sound, and also without picture
+
+6.10 COMMON MISTAKES AND QUICK REPAIRS
+--------------------------------------------------------------------------------
+  Rule needs three clauses            -> look for an object that contains them
+  Town known from other videos        -> change the limit, not the decoration
+  Hero is told the solution           -> let him find it in his own hobby
+  Villains appear in the last third   -> show their hand in the first third
+  Rule is explained scientifically    -> delete, use the time for a second attempt (18)
+  Moral is spoken                     -> show it by an object that changes its state
+  Everybody is nice, nothing happens  -> let the nicest person cause the damage
+  Jokes stop the plot                 -> keep only jokes that come back
+  Three endings                       -> cut to the strongest
+  Advert in the middle                -> put it in the pinned comment (12)
+
+6.11 FINAL CHECK BEFORE PUBLISHING
+--------------------------------------------------------------------------------
+  STORY
+  [ ] A stranger can retell it in two sentences
+  [ ] Each plant has a payoff, each payoff a plant (keep a two-column list)
+  [ ] The hero decides; he is not rescued
+  [ ] No plot hole that a ten-year-old finds
+  PICTURE AND SOUND
+  [ ] First second watched with the sound off: is the rule there?
+  [ ] Faces show the feeling before the voice names it
+  [ ] The voice is always in front of the music; reveal and last line are free of noise
+  [ ] Captions are correct and do not cover the important object
+  ORIGINALITY AND SAFETY
+  [ ] No character, sentence or sequence of scenes from another channel
+  [ ] Titles and first lines of the nearest three existing videos compared
+  [ ] No real brand, no real person, nothing that children could copy dangerously
+  [ ] Cruelty is hinted at, not displayed
+  PACKAGING
+  [ ] Title names rule or object in 2 to 10 words and does not give away the twist
+  [ ] Title, first sentence and first picture say the same thing
+  AFTERWARDS
+  [ ] After 24 hours and 7 days write down: swiped away or viewed, average watched
+      percentage, second of the greatest loss, comments that retell the story
+  [ ] Change only one thing in the next video
+
+6.12 NEXT STEPS (test plan for the first ten videos)
+--------------------------------------------------------------------------------
+  1. Write 20 rules with the machine in 6.1. Score them. Keep the best five.
+  2. For each: hook, stake, last line. Say all three aloud to two people.
+  3. Produce two of type D (2:00 to 2:20) and two of type A (under 45 seconds).
+  4. Compare swipe rate and watched percentage, not only views. The small channels in this
+     study show that a hit can come out of nothing: do not judge a style by one video.
+  5. Keep the winner's structure and change the premise completely. The study shows that a
+     repeated premise gets weaker, not a repeated structure. (Interpretation.)
+
+6.13 SMALL GLOSSARY
+--------------------------------------------------------------------------------
+  Hook        the first seconds that decide whether somebody stays
+  Premise     the story in one sentence
+  Stake       what somebody can lose
+  Plant       a detail shown early that matters later
+  Payoff      the moment when it matters
+  Beat        a single step in the story
+  Callback    a late reference to something early
+  Loop        an ending that runs into the beginning
+  Outlier     a video far above what is normal for its channel
+  Median      the middle value; half of the videos are above, half below
+
+================================================================================
+7. THREE ORIGINAL STORY CONCEPTS
+================================================================================
+
+These use the principles in section 6. They do not reuse any sampled channel's
+characters, dialogue, rules or plots. Titles and visible titles of 448 Shorts
+from the nine channels were searched for overlap (nothing matched the premises
+below; "Floating City" by Ashyyy exists as a title but was not in the sample, so
+glance at it before producing concept 1). Views cannot be predicted: treat all
+three as hypotheses to test.
+
+--------------------------------------------------------------------------------
+CONCEPT 1: "SUNDAYS OFF"  (impossible-rule story, target 2:05 to 2:15,
+about 390 to 420 spoken words)
+--------------------------------------------------------------------------------
+HOOK LINE:   "In this town, gravity takes Sundays off."
+FIRST IMAGE: The church clock hits twelve. A cow, a mailbox and a mum calmly
+             drinking coffee all lift off the ground past the clock face.
+PREMISE:     Every Sunday from twelve to one, nothing weighs anything. Everybody
+             loves it except the narrator, a boy who is so scared of floating
+             that he wears iron boots all week long.
+GOAL:        Get his neighbour Grandpa Otto's house down before one o'clock.
+STAKE:       "At one, gravity comes back. A house doesn't float down. It drops."
+VISIBLE CLOCK: the church clock, seen in every second scene.
+
+BEAT OUTLINE
+0:00 Hook + impossible picture (above).
+0:04 Rule tour, four quick jokes. Dogs fly on leads like balloons. Dad eats soup
+     with a butterfly net. Children play shoe tag: throw a shoe left, you fly
+     right. (PLANT 1: throwing pushes you the other way.) Every house is tied to
+     an iron ring in the ground. (PLANT 2: ropes.)
+0:19 The exception. "Everyone loves Sundays. I wear iron boots. On Mondays too."
+     Grandpa Otto leans out of his window, sharpening a pencil with a pocket
+     knife: "You're missing the view, kid." (PLANT 3: the knife. PLANT 4: view.)
+0:32 Break. Twelve-twenty. Otto's rope goes slack. His whole house rises off the
+     street with Otto still at the window.
+0:38 Stake said in two short sentences. Clock: 12:21.
+0:42 FAIL 1. The fire brigade puts up its ladder. The ladder floats away with
+     the fireman on it.
+0:50 FAIL 2. Neighbours make a chain, but each one is tied to the ground. They
+     stop three metres short.
+0:58 CHOICE. Only the boy is not tied to anything, because he trusted his boots.
+     He bends his knees and, for the first time in his life, lets go. He lands
+     on Otto's doorstep. Clock: 12:45.
+1:08 FAIL 3, the belief breaks. He stands in the living room in his iron boots
+     and waits for the house to sink. Nothing. "On Sundays, heavy is just a
+     word."
+1:16 TURN. Otto grumbles "go home" and throws a slipper at him. Otto drifts
+     backwards. The boy stares at the slipper. Shoe tag. (PAYS PLANT 1.)
+1:22 New plan: throw everything UP, and the house goes DOWN. Sofa, bathtub, a
+     piano, all out of the roof hatch. With each throw the house drops.
+1:36 LAST SQUEEZE. 12:59. Ten metres up. The room is empty. The only heavy thing
+     left is on his feet. He unlaces the boots and throws them.
+1:46 PEAK. The house touches the ground as the bell rings one. One second of
+     silence. Then, all along the street, the furniture comes down. The piano is
+     last.
+1:52 REVEAL. The boy picks up the end of the rope. It did not snap. It was cut.
+     Otto slowly folds his pocket knife. "My wife always said you could see the
+     sea from up there." "Could you?" "Cloudy." (PAYS PLANTS 2, 3 and 4.)
+2:02 PAYOFF IMAGE. Next Sunday. Otto's house floats on a very long rope. The two
+     sit on the roof. The boy wears only socks. Sun on the sea.
+2:08 LAST LINE: "In this town, gravity takes Sundays off. Now, so do I."
+
+WHY IT SHOULD HOLD (hypothesis): the rule is one picture; three failures each
+change the problem; the solution is planted as a joke; what he hides behind (the
+boots) is the thing he has to give up; the last line repeats the first with a new
+meaning.
+HOLE CHECK: in this hour objects have no weight but still have mass, so throwing
+something heavy up really does push the house down. Say it once, by showing shoe
+tag, and never explain it in words.
+RISK: two reveals (boots, rope) close together. Leave the one second of silence.
+
+--------------------------------------------------------------------------------
+CONCEPT 2: "FORTY COMPLAINTS"  (everyday grudge that turns warm, target 1:15 to
+1:25, about 230 to 260 spoken words)
+--------------------------------------------------------------------------------
+HOOK LINE:   "My neighbour reported my lemonade stand to the town. Forty times."
+FIRST IMAGE: A tiny lemonade stand. A town inspector in a suit towers over it with
+             a red stamp. Behind him, a curtain moves in the window opposite.
+PREMISE:     A nine-year-old wants to earn a bike by the end of summer. The woman
+             across the road keeps sending officials to shut the stand.
+GOAL:        One bike, 80 coins. A jar with a line on it shows the progress.
+STAKE:       One more failed inspection and the stand is gone.
+
+BEAT OUTLINE
+0:00 Hook + image.
+0:04 The complaints, fast and sillier each time. "Number one: no permit. Number
+     two: too yellow. Number nine: the lemonade is suspiciously cold."
+     (PLANT 1: the reasons are nonsense.)
+0:14 Every time, somebody comes: the inspector, the fire chief, the man who
+     counts trees. Every time, the boy fixes the fault. And every time the
+     official is thirsty and buys a cup. (PLANT 2: the jar fills up.)
+0:26 Each time, the curtain moves. She has chalk marks on the glass, counting.
+     He takes it for a threat. (PLANT 3: she counts.)
+0:32 TURN DOWN. Complaint thirty-nine. The mayor herself comes. "One more and I
+     have to close you." The jar is two coins short.
+0:40 Complaint forty arrives. The mayor closes the stand.
+0:46 CHOICE. He takes the last cup, crosses the road and bangs on the door, ready
+     to throw it.
+0:52 REVEAL. The door opens slowly. She is in a wheelchair, and three high stone
+     steps lie between her and the street. "I couldn't come and buy a cup," she
+     says. "So I sent everybody I could call."
+     (PAYS PLANTS 1, 2 and 3: forty chalk marks, forty customers.)
+1:02 He gives her the cup. She pays with two coins. The jar is full.
+1:07 PAYOFF IMAGE. Next morning there is no bike. There is a wooden ramp over the
+     three steps.
+1:13 LAST LINE: "She still complains. But now she does it in person."
+
+WHY IT SHOULD HOLD (hypothesis): an injustice in the first sentence, a number
+that promises a list, a reveal that changes the meaning of every earlier scene,
+and a joke that ends the emotion before it gets sugary.
+HOLE CHECK: she must never look cruel in close-up; show only the curtain and the
+chalk. A second viewing must be able to find the three clues.
+RISK: predictable if the curtain is shown with sad music. Play it as comedy until
+the door opens.
+
+--------------------------------------------------------------------------------
+CONCEPT 3: "THE BOX"  (secret that everybody shares, target 1:45 to 1:55, about
+320 to 350 spoken words)
+--------------------------------------------------------------------------------
+HOOK LINE:   "In this town, nobody is allowed to open the box. It took me four
+             minutes."
+FIRST IMAGE: A girl on a pedestal room floor, lid in her hand, face frozen. We see
+             her face, not what is inside.
+PREMISE:     For two hundred years one child a year has guarded the box that holds
+             the town's luck. The new keeper opens it on day one. It is empty.
+GOAL:        Get through Luck Day, when the keeper shakes the box in front of
+             everyone, without anybody finding out.
+STAKE:       "If the box is empty, the luck was never real. And it's my fault."
+
+BEAT OUTLINE
+0:00 Hook + image.
+0:05 What the box means, three quick pictures: the baker bows to it before he
+     bakes; the football team kisses it; a man blames it for his hair.
+0:14 She looks in. We see it now: nothing but dust. Tonight is Luck Day.
+0:20 PLANT 1, a wall of portraits: every former keeper has the same strange, tight
+     smile. PLANT 2: last year's keeper gave her the box with the words "whatever
+     you do, don't shake it too gently."
+0:30 FAIL 1. She tries to say she is ill. The whole street brings her soup.
+0:38 FAIL 2. She tries to swap the box. The baker carries it back: "You dropped
+     this!"
+0:46 FAIL 3. She puts a stone in it so that it rattles. It sounds wrong. An old
+     woman in the front row lifts her head. (PLANT 3: people know the sound.)
+0:56 Luck Day. Drums. Everybody is there. Her hands are wet.
+1:04 PEAK. The box slips. It bursts on the steps. Silence.
+1:08 REVEAL. Out rolls her stone. Then, from under a false bottom, a button. A
+     spoon. A tin soldier. A tooth. Dozens of little things.
+1:16 The old woman picks up the button. "That's mine." The baker takes the spoon.
+     He does not look at anyone. One after another, every former keeper steps
+     forward. Each of them had found it empty. Each had put something in so that
+     the next child would hear a rattle. (PAYS PLANTS 1, 2 and 3.)
+1:30 The girl: "So there never was any luck?" The old woman looks round the square
+     at two hundred years of people who had kept quiet for each other. "Look what
+     was in it."
+1:40 PAYOFF IMAGE. The mended box stands open in the square. Children queue to
+     drop something in.
+1:46 LAST LINE: "In this town, nobody is allowed to close the box."
+
+WHY IT SHOULD HOLD (hypothesis): the hook contains the broken rule and a joke; the
+viewer knows the secret before the town does, so every scene is tense; the reveal
+is a chain of small objects that reads without sound; the last line flips one word
+of the first.
+HOLE CHECK: at 0:14 she must see only dust, so the false bottom has to be there in
+that shot: show that the box looks deeper outside than inside.
+RISK: three characters speak at the end. Give the old woman one line and keep the
+baker silent.
+
+NEXT STEP FOR ALL THREE: read the hook, the stake and the last line to somebody who
+has not seen this file. If they cannot say who wants what and what goes wrong,
+rewrite before making any pictures.
+
+================================================================================
+8. SOURCES, LINKS AND TRANSCRIPT NOTES
+================================================================================
+
+TRANSCRIPTS. No official caption file was opened. What is said in the videos comes from
+Gemini, which heard the sound track of the public video. No complete transcripts are
+printed here, for copyright reasons.
+
+DATA SOURCES
+  vidIQ (views, likes, comments, length, date of the most viewed Shorts per channel)
+  Public YouTube channel pages (subscribers, uploads, newest Shorts)
+  Public still pictures from YouTube's own picture server (three per video)
+  Google Gemini (time-stamped log of picture and sound); model named per video
+
+CHANNELS
+  Ashyyy               https://www.youtube.com/@ashyyy-/shorts
+  Blocko               https://www.youtube.com/@blockotown/shorts
+  Ryo                  https://www.youtube.com/@ryorants/shorts
+  OddlyBlox            https://www.youtube.com/@oddlybloxproductions/shorts
+  goopie               https://www.youtube.com/@goopie_yt/shorts
+  Calypzi              https://www.youtube.com/@robloxcalypzi/shorts
+  UltimatelyAnimated   https://www.youtube.com/@ultimatelyanimated/shorts
+  Beyond Human         https://www.youtube.com/@inthistown37/shorts
+  In This Town         https://www.youtube.com/@inthistown-p3x/shorts
+
+THE 20 VIDEOS (log by)
+   1  https://www.youtube.com/shorts/0Ur2e2rfuz0  gemini-3.7-flash
+   2  https://www.youtube.com/shorts/Xmox2N7VXwU  gemini-3-flash-preview
+   3  https://www.youtube.com/shorts/vDEnFaNSg_g  gemini-3.5-flash
+   4  https://www.youtube.com/shorts/iFfrPSpYHaY  gemini-3.8-flash
+   5  https://www.youtube.com/shorts/tR_CZjmaN0k  gemini-3.8-flash
+   6  https://www.youtube.com/shorts/H_v-xXfyVkc  gemini-3.5-flash
+   7  https://www.youtube.com/shorts/hLRVYGq16o8  gemini-3.8-flash
+   8  https://www.youtube.com/shorts/DMNtIyca3eQ  gemini-3.8-flash
+   9  https://www.youtube.com/shorts/HwSX4fLgFJQ  gemini-3.5-flash
+  10  https://www.youtube.com/shorts/ax4q4C0DJkI  gemini-3-flash-preview
+  11  https://www.youtube.com/shorts/rGUiTZwsHpk  gemini-3-flash-preview
+  12  https://www.youtube.com/shorts/8HBunsP4s48  gemini-3.5-flash
+  13  https://www.youtube.com/shorts/00eL2sy0jb0  gemini-3-flash-preview
+  14  https://www.youtube.com/shorts/nQGHK83BCcY  gemini-3.5-flash
+  15  https://www.youtube.com/shorts/rHmGCxZfxvM  gemini-3-flash-preview
+  16  https://www.youtube.com/shorts/Qmut59EGtI4  gemini-3-flash-preview
+  17  https://www.youtube.com/shorts/rngaSkOl3VM  gemini-3-flash-preview
+  18  https://www.youtube.com/shorts/sdYHWC-CCNc  gemini-3.5-flash
+  19  https://www.youtube.com/shorts/8MSS_zQlY1A  gemini-3.5-flash
+  20  https://www.youtube.com/shorts/1Au8hps6WXs  gemini-3.5-flash
+
+THE 8 WEAK VIDEOS USED AS A COUNTER-CHECK (short log)
+  https://www.youtube.com/shorts/YW3xuyOyNak  Blocko, Sandman
+  https://www.youtube.com/shorts/E9mvxWnpqo8  goopie, everything works like a videogame
+  https://www.youtube.com/shorts/YgUUGcmTSxQ  OddlyBlox, Your REFLECTION Can Swap Places
+  https://www.youtube.com/shorts/B2IhNIEj0ig  Calypzi, a GIANT walks among us at NIGHT
+  https://www.youtube.com/shorts/rOOS719h6yg  UltimatelyAnimated, Whatever You Draw Comes To Life
+  https://www.youtube.com/shorts/GRIwB9pc1DQ  Beyond Human, if you stop dancing
+  https://www.youtube.com/shorts/pcAQ29HgEZs  Ryo, Unit Seven
+  https://www.youtube.com/shorts/Egig-Mf46os  Ashyyy, Cry Wolf
+
+ALSO MENTIONED (metadata only, not analysed)
+  Blocko: Fastpoke 24.4 million, Scary Face 130,835
+      https://www.youtube.com/shorts/wYHqkJD1Hx0
+      https://www.youtube.com/shorts/sYQyezJZ1Rc
+
+LEDGER
+  Channels covered: 9 of 9.   Videos analysed: 20 of 20.   Points per video: 14.
+  Watched by machine with picture and sound: 20 of 20 (plus 8 short logs).
+  Watched by a human being: 0.   Comments read: 0.   Retention data: not available.
+
+END OF FILE

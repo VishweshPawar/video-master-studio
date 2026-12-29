@@ -1,0 +1,307 @@
+{
+ "dur": 14.758,
+ "lines": [
+  {
+   "id": "L01",
+   "speaker": "dot",
+   "text": "Listen to me for a second, because I have something to tell you.",
+   "start": 0.0,
+   "end": 3.191
+  },
+  {
+   "id": "L02",
+   "speaker": "max",
+   "text": "I have a red backpack, a broken bike, and a really big secret.",
+   "start": 3.271,
+   "end": 7.107
+  },
+  {
+   "id": "L03",
+   "speaker": "pizza",
+   "text": "Hey, hi, pizza delivery!",
+   "start": 7.307,
+   "end": 9.262
+  },
+  {
+   "id": "L04",
+   "speaker": "pizza",
+   "text": "But the pizza is still totally warm, I promise!",
+   "start": 9.342,
+   "end": 12.654
+  },
+  {
+   "id": "L05",
+   "speaker": "dot",
+   "text": "I still can't believe it.",
+   "start": 12.834,
+   "end": 14.158
+  }
+ ],
+ "words": [
+  {
+   "w": "Listen",
+   "start": 0.04,
+   "end": 0.39,
+   "line": "L01"
+  },
+  {
+   "w": "to",
+   "start": 0.39,
+   "end": 0.47,
+   "line": "L01"
+  },
+  {
+   "w": "me",
+   "start": 0.47,
+   "end": 0.65,
+   "line": "L01"
+  },
+  {
+   "w": "for",
+   "start": 0.65,
+   "end": 0.82,
+   "line": "L01"
+  },
+  {
+   "w": "a",
+   "start": 0.82,
+   "end": 0.9,
+   "line": "L01"
+  },
+  {
+   "w": "second,",
+   "start": 0.9,
+   "end": 1.32,
+   "line": "L01"
+  },
+  {
+   "w": "because",
+   "start": 1.32,
+   "end": 1.82,
+   "line": "L01"
+  },
+  {
+   "w": "I",
+   "start": 1.88,
+   "end": 2.02,
+   "line": "L01"
+  },
+  {
+   "w": "have",
+   "start": 2.02,
+   "end": 2.19,
+   "line": "L01"
+  },
+  {
+   "w": "something",
+   "start": 2.19,
+   "end": 2.52,
+   "line": "L01"
+  },
+  {
+   "w": "to",
+   "start": 2.52,
+   "end": 2.665,
+   "line": "L01"
+  },
+  {
+   "w": "tell",
+   "start": 2.68,
+   "end": 2.86,
+   "line": "L01"
+  },
+  {
+   "w": "you.",
+   "start": 2.86,
+   "end": 3.093,
+   "line": "L01"
+  },
+  {
+   "w": "I",
+   "start": 3.311,
+   "end": 3.401,
+   "line": "L02"
+  },
+  {
+   "w": "have",
+   "start": 3.401,
+   "end": 3.621,
+   "line": "L02"
+  },
+  {
+   "w": "a",
+   "start": 3.631,
+   "end": 3.721,
+   "line": "L02"
+  },
+  {
+   "w": "red",
+   "start": 3.721,
+   "end": 4.089,
+   "line": "L02"
+  },
+  {
+   "w": "backpack,",
+   "start": 4.089,
+   "end": 4.625,
+   "line": "L02"
+  },
+  {
+   "w": "a",
+   "start": 4.687,
+   "end": 4.906,
+   "line": "L02"
+  },
+  {
+   "w": "broken",
+   "start": 4.911,
+   "end": 5.339,
+   "line": "L02"
+  },
+  {
+   "w": "bike,",
+   "start": 5.339,
+   "end": 5.671,
+   "line": "L02"
+  },
+  {
+   "w": "and",
+   "start": 5.671,
+   "end": 5.811,
+   "line": "L02"
+  },
+  {
+   "w": "a",
+   "start": 5.811,
+   "end": 5.861,
+   "line": "L02"
+  },
+  {
+   "w": "really",
+   "start": 5.861,
+   "end": 6.338,
+   "line": "L02"
+  },
+  {
+   "w": "big",
+   "start": 6.338,
+   "end": 6.501,
+   "line": "L02"
+  },
+  {
+   "w": "secret.",
+   "start": 6.501,
+   "end": 6.932,
+   "line": "L02"
+  },
+  {
+   "w": "Hey,",
+   "start": 7.347,
+   "end": 7.647,
+   "line": "L03"
+  },
+  {
+   "w": "hi,",
+   "start": 7.647,
+   "end": 8.186,
+   "line": "L03"
+  },
+  {
+   "w": "pizza",
+   "start": 8.257,
+   "end": 8.651,
+   "line": "L03"
+  },
+  {
+   "w": "delivery!",
+   "start": 8.651,
+   "end": 9.166,
+   "line": "L03"
+  },
+  {
+   "w": "But",
+   "start": 9.393,
+   "end": 9.507,
+   "line": "L04"
+  },
+  {
+   "w": "the",
+   "start": 9.507,
+   "end": 9.579,
+   "line": "L04"
+  },
+  {
+   "w": "pizza",
+   "start": 9.622,
+   "end": 9.989,
+   "line": "L04"
+  },
+  {
+   "w": "is",
+   "start": 10.039,
+   "end": 10.132,
+   "line": "L04"
+  },
+  {
+   "w": "still",
+   "start": 10.132,
+   "end": 10.508,
+   "line": "L04"
+  },
+  {
+   "w": "totally",
+   "start": 10.601,
+   "end": 11.132,
+   "line": "L04"
+  },
+  {
+   "w": "warm,",
+   "start": 11.132,
+   "end": 11.558,
+   "line": "L04"
+  },
+  {
+   "w": "I",
+   "start": 11.795,
+   "end": 11.905,
+   "line": "L04"
+  },
+  {
+   "w": "promise!",
+   "start": 11.972,
+   "end": 12.595,
+   "line": "L04"
+  },
+  {
+   "w": "I",
+   "start": 12.838,
+   "end": 12.914,
+   "line": "L05"
+  },
+  {
+   "w": "still",
+   "start": 12.914,
+   "end": 13.328,
+   "line": "L05"
+  },
+  {
+   "w": "can't",
+   "start": 13.328,
+   "end": 13.594,
+   "line": "L05"
+  },
+  {
+   "w": "believe",
+   "start": 13.594,
+   "end": 13.934,
+   "line": "L05"
+  },
+  {
+   "w": "it.",
+   "start": 13.934,
+   "end": 14.063,
+   "line": "L05"
+  }
+ ],
+ "words_fixed": "11714e2e3cdb"
+}

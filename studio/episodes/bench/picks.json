@@ -1,0 +1,57 @@
+{
+ "L01": {
+  "src": "refs/girl_anchor.wav",
+  "cut": [
+   1.16,
+   5.35
+  ],
+  "tempo": 1.1,
+  "gap": 0.24,
+  "db": 0,
+  "whisper": false
+ },
+ "L02": {
+  "src": "refs/milo_anchor.wav",
+  "cut": [
+   5.3,
+   9.6
+  ],
+  "tempo": 1.1,
+  "gap": 0.24,
+  "db": 0,
+  "whisper": false
+ },
+ "L03": {
+  "src": "refs/pizza_anchor.wav",
+  "cut": [
+   0,
+   2.6
+  ],
+  "tempo": 1.1,
+  "gap": 0.24,
+  "db": 0,
+  "whisper": false
+ },
+ "L04": {
+  "src": "refs/pizza_anchor.wav",
+  "cut": [
+   8.74,
+   12.88
+  ],
+  "tempo": 1.12,
+  "gap": 0.24,
+  "db": 0,
+  "whisper": false
+ },
+ "L05": {
+  "src": "refs/girl_anchor.wav",
+  "cut": [
+   8.22,
+   10.0
+  ],
+  "tempo": 1.05,
+  "gap": 0.24,
+  "db": 0,
+  "whisper": false
+ }
+}

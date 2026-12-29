@@ -1,0 +1,17 @@
+{
+ "dot": {
+  "engine": "recording",
+  "raw": true,
+  "voice": "stored local voice girl"
+ },
+ "max": {
+  "engine": "recording",
+  "raw": true,
+  "voice": "stored local voice milo"
+ },
+ "pizza": {
+  "engine": "recording",
+  "raw": true,
+  "voice": "stored local voice pizza"
+ }
+}

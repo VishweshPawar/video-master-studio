@@ -1,0 +1,7 @@
+[
+ {"id": "DR01", "date": "2026-12-27", "what": "Own renderer in studio/ (three.js, no GPU, no game assets) stays the engine", "why": "Exact, free, any second can be re-rendered; it produced the picture quality he liked", "by": "maker", "status": "active"},
+ {"id": "DR02", "date": "2026-12-27", "what": "studio/ keeps its place and layout; the skill points to it", "why": "Moving 200 working files brings risk and no benefit", "by": "maker", "status": "active"},
+ {"id": "DR03", "date": "2026-12-26", "what": "The look of the 26 Dec OpenArt test is not used again", "why": "He rejected it", "by": "owner", "status": "active", "see": ["M01"]},
+ {"id": "DR04", "date": "2026-12-27", "what": "No Roblox logo, official faces or other creators' characters", "why": "Rights", "by": "owner", "status": "active"},
+ {"id": "DR05", "date": "2026-12-27", "what": "Wanted contact is written down in the shot (allow: who, what, why) instead of loosening the check", "why": "A hug and a fault look the same to a program", "by": "maker", "status": "active"}
+]

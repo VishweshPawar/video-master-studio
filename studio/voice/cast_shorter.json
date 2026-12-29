@@ -1,0 +1,7 @@
+{
+"narrator":{"engine":"qwen-design","design":"An eleven-year-old American boy with a clear, light, bright childish voice and a dry sense of humour, talking close to the microphone.","anchor":"refs/milo_anchor.wav"},
+"max":{"engine":"qwen-design","design":"An eleven-year-old American boy with a clear, light, bright childish voice.","anchor":"refs/milo_anchor.wav","gain":1},
+"dot":{"engine":"qwen-design","design":"A six-year-old American girl with a small, very high, sweet childish voice.","anchor":"refs/girl_anchor.wav"},
+"mayor":{"engine":"qwen-design","design":"A pompous theatrical town mayor in his fifties with a very deep, big, booming male voice, like a stage actor.","anchor":"refs/mayor_anchor.wav","anchor_text":"Good people of this town! I have built you a fountain, a library, and a very handsome golden statue of myself. You are most welcome!"},
+"pizza":{"engine":"qwen-design","design":"An excitable American teenage boy of eighteen with a bright, cracking, fast-talking voice.","anchor":"refs/pizza_anchor.wav","anchor_text":"Hey, hi, pizza delivery! So I took the bus, then I took the wrong bus, and then I ran the whole way here, but the pizza is still totally warm, I promise!"}
+}

@@ -1,0 +1,476 @@
+{
+ "title": "Nine Mountains, and She Counts Ten",
+ "premise": "Etta, who is always first, tries to bring nine walking mountains home faster than their old shepherd, but the number she thinks the old woman gets wrong is Etta herself.",
+ "rule": "When the sun goes, the wind comes. Be inside.",
+ "world": "high white plain where mountains graze by day",
+ "world_type": "wild land",
+ "why_only_here": "The herd is the job, the joke and the wall against the wind. Without walking mountains nobody can be counted wrong, left in the wind or sheltered from it.",
+ "shape": "who is it",
+ "hero": {
+  "name": "Etta, 15",
+  "want": "to hear 'well done, Etta' from a woman who calls her by the dog's name",
+  "flaw": "runs ahead of everybody and times it",
+  "fear": "that nobody would notice if she were not there",
+  "can_lose": "Mrs. Crumb, 81, alone on the plain with one lamp"
+ },
+ "twist": "Number ten was Etta. Mrs. Crumb counts her home every night, and tonight she stands in the wind with the torn cape because one is missing.",
+ "new_meaning": "Before: a muddled old woman who counts wrong and herds mountains. After: she counted right, and the mountains have been walking between her and the wind.",
+ "hook_type": "wrong number",
+ "twist_type": "narrator is the missing one",
+ "ending_type": "quiet last picture",
+ "hero_type": "teenager",
+ "status_device": "chalk board on the gatepost: nine tall strokes and, every night, one small stroke. Tonight the small one is missing",
+ "questions": [
+  {
+   "q": "Who is number ten?",
+   "opens": "L01",
+   "closes": "L25"
+  },
+  {
+   "q": "Will Mrs. Crumb ever learn her name?",
+   "opens": "L03",
+   "closes": "L26"
+  },
+  {
+   "q": "Why do they always walk on the same side?",
+   "opens": "L05",
+   "closes": "L20"
+  },
+  {
+   "q": "Why does Number One refuse to go in?",
+   "opens": "L11",
+   "closes": "L16"
+  },
+  {
+   "q": "Why do mountains stay behind a fence that reaches their ankles?",
+   "opens": "L14",
+   "closes": "L30"
+  },
+  {
+   "q": "Why is the lamp not moving?",
+   "opens": "L16",
+   "closes": "L24"
+  }
+ ],
+ "plants": [
+  {
+   "what": "after 'nine' her eyes go to a red shoulder, then she says 'ten'",
+   "line": "L02",
+   "payoff": "L25"
+  },
+  {
+   "what": "Biscuit instead of Etta",
+   "line": "L03",
+   "payoff": "L26"
+  },
+  {
+   "what": "always on her left, 'your pretty side', no snow lands on her",
+   "line": "L05",
+   "payoff": "L20"
+  },
+  {
+   "what": "nobody ever has to wait for me",
+   "line": "L07",
+   "payoff": "L24"
+  },
+  {
+   "what": "two hours against eleven minutes",
+   "line": "L06",
+   "payoff": "L27"
+  },
+  {
+   "what": "the cape stays in the snow",
+   "line": "L09",
+   "payoff": "L22"
+  },
+  {
+   "what": "fence only reaches their ankles",
+   "line": "L14",
+   "payoff": "L19"
+  }
+ ],
+ "cast": {
+  "narrator": {
+   "name": "Etta telling it later",
+   "age": 16,
+   "voice": "A sixteen-year-old girl, quick, dry and a little breathless, as if she had run here to tell you, who gets slower and lower when it matters.",
+   "same_voice_as": "etta"
+  },
+  "etta": {
+   "name": "Etta",
+   "age": 15,
+   "look": "Small, always leaning forward like an arrow. Red headband, short red runner's cape nobody else wears, dark teal jumper under it, brown skin, one thick black braid that flies behind her, stopwatch on a cord",
+   "voice": "A sixteen-year-old girl, quick, dry and a little breathless, as if she had run here to tell you, who gets slower and lower when it matters.",
+   "trait": "Gives the time for everything"
+  },
+  "crumb": {
+   "name": "Mrs. Crumb",
+   "age": 81,
+   "look": "Short and wide like a bell. Moss-green felt coat with stones sewn into the hem, grey bun, a crook twice her height, a lamp on her belt",
+   "voice": "A woman of eighty, low, dry and unhurried, a country voice that has never needed to shout, with a smile she would deny.",
+   "trait": "Counts in the middle of other people's sentences"
+  },
+  "one": {
+   "name": "Number One",
+   "age": null,
+   "look": "The biggest mountain. Slate blue in square steps, snow for eyebrows, two small caves for eyes, short thick legs, a bell the size of a hut",
+   "voice": "One breath: very deep, soft gravel, like a hill trying not to wake a baby.",
+   "trait": "Could step over every fence and waits at the gate"
+  }
+ },
+ "places": [
+  {
+   "id": "gate",
+   "desc": "Wooden gate between two posts, ankle-high fence, chalk board on the post, tiny hut behind",
+   "light": "golden"
+  },
+  {
+   "id": "postcard",
+   "desc": "Hut wall with a postcard from a barn",
+   "light": "golden"
+  },
+  {
+   "id": "plain",
+   "desc": "Endless white plain, blue hoof-prints as big as ponds",
+   "light": "golden"
+  },
+  {
+   "id": "letterbox",
+   "desc": "Green hill, one letter box, one man, plain sky",
+   "light": "day"
+  },
+  {
+   "id": "storm",
+   "desc": "Gate and plain in the wind: white streaks from the right, one far lamp",
+   "light": "night"
+  },
+  {
+   "id": "lee",
+   "desc": "Behind the mountain: still blue air, flakes falling straight down, storm racing past in front and behind",
+   "light": "night"
+  },
+  {
+   "id": "gate_night",
+   "desc": "The gate at night, moon, wind still racing behind the nine, smoke of the hut goes straight up",
+   "light": "night"
+  }
+ ],
+ "lines": [
+  {
+   "id": "L01",
+   "speaker": "narrator",
+   "beat": "hook",
+   "emotion": "matter of fact",
+   "text": "We have nine mountains. Every night, Mrs. Crumb counts ten.",
+   "see": "Low, evening sun. A mountain with a bell walks towards us through a wooden gate on short thick legs. An old woman, no higher than its toe, pats the toe as it passes, like a cow. More mountains queue behind it.",
+   "new": "mountains walk and come home",
+   "wps": 4.1
+  },
+  {
+   "id": "L02",
+   "speaker": "crumb",
+   "beat": "hook",
+   "emotion": "satisfied, routine",
+   "text": "Eight. Nine. Ten! Shut the gate, Biscuit.",
+   "see": "Mrs. Crumb at the chalk board on the gatepost, chalk on a string. A stroke, a stroke. At the right edge of the picture only a red shoulder. Her eyes flick to it. She draws one small stroke.",
+   "new": "ten, but nobody is there",
+   "wps": 3.5
+  },
+  {
+   "id": "L03",
+   "speaker": "narrator",
+   "beat": "hero",
+   "emotion": "insulted",
+   "text": "I'm not Biscuit, I'm Etta. Biscuit was her dog.",
+   "see": "Etta in a red cape on the fence. Mrs. Crumb pats her head and gives her a bone.",
+   "new": "Etta, and the wrong name",
+   "wps": 4.6
+  },
+  {
+   "id": "L04",
+   "speaker": "narrator",
+   "beat": "world",
+   "emotion": "cheerful about something terrible",
+   "text": "When the sun goes, the wind comes. Our barn still sends postcards.",
+   "see": "The last slice of sun sinks, white streaks shoot in from the right, the gate rattles. Cut: hut wall, a postcard of a barn on a beach under a palm tree.",
+   "new": "the danger, and its clock",
+   "wps": 4.4
+  },
+  {
+   "id": "L05",
+   "speaker": "crumb",
+   "beat": "world",
+   "emotion": "fond, teasing",
+   "text": "Always on my left, eh? Showing me your pretty side.",
+   "see": "Last bit of the way home, sun touching the horizon, first wind of the evening. Mrs. Crumb walks towards us. Number One huge on the right of the picture, the rest behind him in a row, snow blowing off their tops over her head. None lands on her. He turns his profile like a film star.",
+   "new": "always the same side (plant)",
+   "wps": 3.6
+  },
+  {
+   "id": "L06",
+   "speaker": "narrator",
+   "beat": "world",
+   "emotion": "impatient",
+   "text": "That walk takes her two hours.",
+   "see": "Side view at toe height: one step, rest, one step. Etta runs a whole circle round the foot in that time: behind it she vanishes and comes out white with snow, while the side of Mrs. Crumb stays clean.",
+   "new": "how slow she is",
+   "wps": 4.4
+  },
+  {
+   "id": "L07",
+   "speaker": "narrator",
+   "beat": "hero",
+   "emotion": "proud, fast",
+   "text": "I'm the fastest runner in three valleys. Nobody ever has to wait for me.",
+   "see": "Flash: a man beside a letter box is still licking the stamp when Etta is back with the answer. She clicks her stopwatch.",
+   "new": "her speed, and the boast (plant)",
+   "wps": 4.8
+  },
+  {
+   "id": "L08",
+   "speaker": "narrator",
+   "beat": "want",
+   "emotion": "hopeful",
+   "text": "If I beat her time, she'd have to learn my name.",
+   "see": "Etta looks from her stopwatch to the crook that leans on a big toe. She practises a bow. Mrs. Crumb bends down to tie her boot.",
+   "new": "the plan, and what she really wants",
+   "wps": 4.4
+  },
+  {
+   "id": "L09",
+   "speaker": "etta",
+   "beat": "complication",
+   "emotion": "bossy, thrilled",
+   "text": "Run, you lazy lumps!",
+   "see": "Etta with the crook races off, mountains jog behind her with their faces turned back. A big foot catches her cape, it tears off. The snow cloud settles: the red cape alone in the snow, one old boot steps up beside it. Cut.",
+   "new": "mountains can run, and a red cape stays behind",
+   "wps": 4.0,
+   "action_s": 1.2
+  },
+  {
+   "id": "L10",
+   "speaker": "etta",
+   "beat": "complication",
+   "emotion": "triumphant",
+   "text": "Eleven minutes!",
+   "see": "Gate, sun still high. She slides in without the cape, slaps the stopwatch, leans the crook on the post. Nine fat strokes on the board.",
+   "new": "the record",
+   "wps": 3.6
+  },
+  {
+   "id": "L11",
+   "speaker": "narrator",
+   "beat": "complication",
+   "emotion": "annoyed",
+   "text": "But Number One wouldn't go in.",
+   "see": "His foot fills the gateway. His cave eyes look over her head, out at the plain.",
+   "new": "a mountain says no",
+   "wps": 4.6
+  },
+  {
+   "id": "L12",
+   "speaker": "etta",
+   "beat": "complication",
+   "emotion": "sharp",
+   "text": "I counted nine! Move!",
+   "see": "Etta pushes the foot with her back, boots sliding in the snow.",
+   "new": "she thinks she is right",
+   "wps": 3.8
+  },
+  {
+   "id": "L13",
+   "speaker": "narrator",
+   "beat": "complication",
+   "emotion": "smug",
+   "text": "So he moved, and I shut the gate.",
+   "see": "He steps in, very slowly. The bolt goes home.",
+   "new": "the gate is shut at nine",
+   "wps": 4.4
+  },
+  {
+   "id": "L14",
+   "speaker": "narrator",
+   "beat": "world",
+   "emotion": "dry, confiding",
+   "text": "The fence only reaches their ankles, but we don't mention it.",
+   "see": "Wide: nine mountains standing politely behind a fence as high as their ankles. A goat on Number Seven chews.",
+   "new": "they could leave at any time (plant)",
+   "wps": 4.6
+  },
+  {
+   "id": "L15",
+   "speaker": "narrator",
+   "beat": "reversal",
+   "emotion": "hopeful, sinking",
+   "text": "I waited for Mrs. Crumb to say well done, until the sun was gone.",
+   "see": "One fixed frame, time runs: Etta on the fence, ready to bow. The light goes from white to gold to blue, and her smile goes with it. The gate begins to rattle.",
+   "new": "now she is the one who waits",
+   "wps": 3.9,
+   "action_s": 0.4
+  },
+  {
+   "id": "L16",
+   "speaker": "narrator",
+   "beat": "reversal",
+   "emotion": "cold",
+   "text": "One lamp, far out. Hers. Not moving.",
+   "see": "Over the fence: black sky, white streaks from the right, one yellow dot. The board beside her: nine strokes, no small one. The crook still leans on the post.",
+   "new": "who is outside, and because of whom",
+   "wps": 2.8
+  },
+  {
+   "id": "L17",
+   "speaker": "narrator",
+   "beat": "complication",
+   "emotion": "frantic",
+   "text": "I ran, and the wind threw me back. I ran faster, and it took my stopwatch.",
+   "see": "She sprints out, the wind throws her sideways into the fence. She tries again. The stopwatch flies off its cord and is gone.",
+   "new": "her one talent makes it worse",
+   "wps": 4.8
+  },
+  {
+   "id": "L18",
+   "speaker": "etta",
+   "beat": "crisis",
+   "emotion": "desperate",
+   "text": "Mrs. Crumb! Come in!",
+   "see": "Etta holds on to the gatepost, her braid straight out like a flag. The lamp stays where it is.",
+   "new": "she cannot be heard",
+   "wps": 3.2,
+   "action_s": 0.4
+  },
+  {
+   "id": "L19",
+   "speaker": "narrator",
+   "beat": "crisis",
+   "emotion": "whisper, astonished",
+   "text": "Then something stepped over the fence, and the wind stopped.",
+   "see": "A huge foot comes down on the right without a sound. Her braid drops. Behind and in front the storm races on. Around her, flakes fall straight down.",
+   "new": "complete silence behind a mountain",
+   "wps": 3.3,
+   "action_s": 1.2
+  },
+  {
+   "id": "L20",
+   "speaker": "narrator",
+   "beat": "reversal",
+   "emotion": "understanding",
+   "text": "They always walk between her and the wind. That was never their pretty side.",
+   "see": "One second of the walk at sunset again, same framing, snow racing over the tops and none landing on her. Then Number One in the same place beside Etta, his far shoulder white, looking down at her.",
+   "new": "why they walk there",
+   "wps": 3.6
+  },
+  {
+   "id": "L21",
+   "speaker": "narrator",
+   "beat": "choice",
+   "emotion": "holding herself back",
+   "text": "But you can't run behind a mountain. You take a step, and you wait.",
+   "see": "She starts to run, gets slapped by snow outside the shelter, steps back in. Then foot by foot beside his foot. The others are already a dark wall behind him.",
+   "new": "the fastest girl goes slowly",
+   "wps": 3.2,
+   "action_s": 0.4
+  },
+  {
+   "id": "L22",
+   "speaker": "narrator",
+   "beat": "choice",
+   "emotion": "listening",
+   "text": "And in the quiet, I could hear her counting.",
+   "see": "Yellow light. Mrs. Crumb stands chest-deep in an old hoof-print. Lamp up in one hand, the red cape in the other.",
+   "new": "she is alive, and busy",
+   "wps": 3.6
+  },
+  {
+   "id": "L23",
+   "speaker": "crumb",
+   "beat": "payoff",
+   "emotion": "hoarse, stubborn",
+   "text": "Eight, nine... no. Once more. One, two...",
+   "see": "Frost on her eyebrows. The lamp goes from toe to toe, then down to an empty place in the snow, at the height of a girl.",
+   "new": "she will not come in at nine",
+   "wps": 2.4
+  },
+  {
+   "id": "L24",
+   "speaker": "narrator",
+   "beat": "payoff",
+   "emotion": "very small",
+   "text": "She wasn't lost. She was waiting.",
+   "see": "Etta's face at the edge of the light. The cape in the old hand.",
+   "new": "who is looking after whom",
+   "wps": 2.7,
+   "action_s": 0.3
+  },
+  {
+   "id": "L25",
+   "speaker": "etta",
+   "beat": "payoff",
+   "emotion": "almost no voice",
+   "text": "Ten.",
+   "see": "Etta in the lamplight, one hand half up like at school. Then 1.2 s of the second shot again, now wider: the red shoulder is Etta. Her eyes go to the girl. Small stroke, and her old TEN from L02 under it.",
+   "new": "the number is a girl",
+   "wps": 1.6,
+   "pause": 0.4,
+   "action_s": 1.9
+  },
+  {
+   "id": "L26",
+   "speaker": "crumb",
+   "beat": "payoff",
+   "emotion": "dry, so that it does not show",
+   "text": "There you are, Etta. You took your time.",
+   "see": "The lamp comes down. Mrs. Crumb puts the red cape round her.",
+   "new": "she always knew the name",
+   "wps": 3.1,
+   "action_s": 0.4
+  },
+  {
+   "id": "L27",
+   "speaker": "narrator",
+   "beat": "payoff",
+   "emotion": "happy, hiding it badly",
+   "text": "Two hours home. My worst time ever.",
+   "see": "At toe height: huge feet like a wall on the right, storm beyond, in the still light two people arm in arm. One step, rest, one step.",
+   "new": "she walks at the old woman's speed",
+   "wps": 3.7,
+   "action_s": 0.5
+  },
+  {
+   "id": "L28",
+   "speaker": "crumb",
+   "beat": "button",
+   "emotion": "teasing, sure of herself",
+   "text": "Shut the gate, Biscuit. Poor things, they'd be lost without me.",
+   "see": "Gate, moon, wind still racing behind the nine. Mrs. Crumb pats Number One's toe. Behind her he lifts his other foot back over the ankle-high fence, very carefully. Etta opens her mouth.",
+   "new": "she says she has no idea",
+   "wps": 3.8
+  },
+  {
+   "id": "L29",
+   "speaker": "one",
+   "beat": "button",
+   "emotion": "enormous tenderness",
+   "text": "Shhh.",
+   "see": "Number One bends down to Etta, snow eyebrows raised. The first sound he has ever made.",
+   "new": "a mountain speaks",
+   "wps": 1.2,
+   "pause": 0.3
+  },
+  {
+   "id": "L30",
+   "speaker": "narrator",
+   "beat": "button",
+   "emotion": "quiet, grinning",
+   "text": "So we never told her who looks after who. All ten of us.",
+   "see": "Mrs. Crumb walks towards us, lamp under her face. Behind her nine huge innocent faces and one small one. Only we see one corner of her mouth go up.",
+   "new": "ten has a new meaning, and maybe she knows",
+   "wps": 3.4,
+   "action_s": 0.8
+  }
+ ],
+ "target_s": 78,
+ "tone": "tender",
+ "status": "Gate A passed 27 Dec 2026 (fresh reviewer, round 2): hook 8, story 8, retention 8, creativity 7",
+ "side_rule": "Home is behind the camera. The camera always looks out over the plain. Wind and mountains are always on the right of the picture, which is her left when she walks home."
+}

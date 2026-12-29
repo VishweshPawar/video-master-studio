@@ -1,0 +1,458 @@
+{
+ "title": "The Sea Wants the Ending",
+ "premise": "A girl who always skips to the last page reads the sea the one ending it was never meant to hear.",
+ "target_s": 68,
+ "tone": "tender",
+ "rule": "Read the sea every page. Never the last one.",
+ "world": "lighthouse on a tidal island",
+ "world_type": "coast or island",
+ "why_only_here": "The monster, the clock and the audience are the same thing: the sea. Take it away and there is no story.",
+ "hero": {
+  "name": "Nell, 10",
+  "want": "to get the reading over with, and to be trusted with it",
+  "flaw": "skips to the end of everything",
+  "fear": "being the one who breaks it",
+  "can_lose": "Grandpa, asleep below with no voice to call for help"
+ },
+ "twist": "The sea is not attacking. It heard an ending in which someone leaves for ever, and it came to not be alone.",
+ "new_meaning": "Before: a monster that a story keeps asleep. After: a lonely listener who only wants to hear that somebody comes back. Grandpa's good-night sentence was the important part, not the book.",
+ "hook_type": "impossible habit told as normal",
+ "twist_type": "threat is grief",
+ "ending_type": "words come literally true",
+ "hero_type": "child",
+ "status_device": "STEPS TO THE SEA counter on a wooden post",
+ "questions": [
+  {
+   "q": "Why does the sea want a story?",
+   "opens": "L01",
+   "closes": "L25"
+  },
+  {
+   "q": "Why never the last page?",
+   "opens": "L09",
+   "closes": "L21"
+  },
+  {
+   "q": "What happens if she skips?",
+   "opens": "L11",
+   "closes": "L14"
+  },
+  {
+   "q": "Will the water reach Grandpa?",
+   "opens": "L15",
+   "closes": "L26"
+  },
+  {
+   "q": "What does the sea leave this time?",
+   "opens": "L06",
+   "closes": "L27"
+  }
+ ],
+ "plants": [
+  {
+   "what": "\"Same time tomorrow.\"",
+   "line": "L05",
+   "payoff": "L25"
+  },
+  {
+   "what": "it does not let go when the book closes",
+   "line": "L04",
+   "payoff": "L21"
+  },
+  {
+   "what": "Grandpa's pen",
+   "line": "L03",
+   "payoff": "L22"
+  },
+  {
+   "what": "the sentence with NEVER in it",
+   "line": "L12",
+   "payoff": "L23"
+  },
+  {
+   "what": "one shell every morning",
+   "line": "L06",
+   "payoff": "L27"
+  },
+  {
+   "what": "Grandpa has no voice",
+   "line": "L07",
+   "payoff": "L17"
+  }
+ ],
+ "cast": {
+  "narrator": {
+   "name": "Nell telling it later",
+   "age": 11,
+   "voice": "A ten-year-old girl with a bright, slightly hoarse voice, quick and dry, talking to a friend as if she must finish before someone stops her, swallowing a laugh.",
+   "same_voice_as": "nell"
+  },
+  "nell": {
+   "name": "Nell",
+   "age": 10,
+   "look": "Small, tent-shaped yellow raincoat nobody else wears, wet boots, a thumb always between two pages",
+   "voice": "A ten-year-old girl with a bright, slightly hoarse voice, quick and dry, talking to a friend as if she must finish before someone stops her, swallowing a laugh.",
+   "trait": "Skips to the end of everything"
+  },
+  "grandpa": {
+   "name": "Grandpa",
+   "age": 74,
+   "look": "Long, bent like a hook, navy jumper, white beard, pen behind his ear",
+   "voice": "An old sailor in his seventies, warm, hoarse and unhurried, with a smile at the end of the sentence.",
+   "trait": "Never says how much he likes the job"
+  },
+  "sea": {
+   "name": "The sea",
+   "age": null,
+   "look": "A house-high wave, blue-black with cream foam, two lamp reflections for eyes, one finger of water",
+   "voice": "A very deep, soft, slow and unsure voice, like someone huge trying to be quiet, saying a word for the first time.",
+   "trait": "Afraid of goodbyes"
+  }
+ },
+ "places": [
+  {
+   "id": "pier",
+   "desc": "End of a wooden pier, one armchair, one lamp",
+   "light": "night"
+  },
+  {
+   "id": "doorstep",
+   "desc": "Cottage doorstep with wooden post STEPS TO THE SEA",
+   "light": "golden"
+  },
+  {
+   "id": "balcony",
+   "desc": "Lighthouse balcony, railing, chair too big",
+   "light": "night"
+  },
+  {
+   "id": "stairs",
+   "desc": "Spiral stairs down to the front door",
+   "light": "night"
+  },
+  {
+   "id": "kitchen",
+   "desc": "Small kitchen with one large window, jars of shells",
+   "light": "day"
+  }
+ ],
+ "lines": [
+  {
+   "id": "L01",
+   "speaker": "narrator",
+   "beat": "hook",
+   "emotion": "matter of fact, warm",
+   "text": "Every night, my grandpa reads the sea a bedtime story.",
+   "see": "Wide, low. Old man in an armchair at the end of a pier. A house-high wave leans over his shoulder like a child, chin on the chair. One lamp between them.",
+   "new": "a wave that listens",
+   "wps": 3.9
+  },
+  {
+   "id": "L02",
+   "speaker": "narrator",
+   "beat": "hook",
+   "emotion": "dry",
+   "text": "If he skips a page, it notices.",
+   "see": "He turns two pages at once. A finger of water taps the book.",
+   "new": "it can read along",
+   "wps": 4.2
+  },
+  {
+   "id": "L03",
+   "speaker": "grandpa",
+   "beat": "hook",
+   "emotion": "caught, sheepish",
+   "text": "Sorry! Page nine.",
+   "see": "Close on Grandpa, pen behind his ear, turning back. The wave nods.",
+   "new": "pen behind the ear (plant)",
+   "wps": 4,
+   "do": "apologises to the sea like to a strict child"
+  },
+  {
+   "id": "L04",
+   "speaker": "narrator",
+   "beat": "world",
+   "emotion": "dry, curious",
+   "text": "Nobody knows why it wants one.",
+   "see": "Grandpa closes the book. The finger of water holds on to the cover and does not let go.",
+   "new": "it clings when the book closes (plant)",
+   "wps": 4.2
+  },
+  {
+   "id": "L05",
+   "speaker": "grandpa",
+   "beat": "world",
+   "emotion": "gentle, routine",
+   "do": "promises it, as he does every night",
+   "stress": "tomorrow",
+   "text": "Same time tomorrow.",
+   "see": "Close: the finger lets go of the book, one drop at a time. He winks at the wave.",
+   "new": "his good-night sentence (plant)",
+   "wps": 3.2,
+   "gap_after": 0.2
+  },
+  {
+   "id": "L06",
+   "speaker": "narrator",
+   "beat": "world",
+   "emotion": "cosy",
+   "text": "Then it rolls back three hundred steps, and leaves us one shell.",
+   "see": "The wave slides away over wet sand. A wooden post, STEPS TO THE SEA, flips from 0 to 300. Cut on the flip: sunrise, doorstep, one shell. Behind the door, jars and jars of them.",
+   "new": "step counter and shells",
+   "wps": 4.3
+  },
+  {
+   "id": "L07",
+   "speaker": "narrator",
+   "beat": "hero",
+   "emotion": "worried",
+   "text": "Until Grandpa lost his voice.",
+   "see": "He opens his mouth at the lamp. A squeak. The wave tilts its head.",
+   "new": "the reader is gone",
+   "wps": 3.6,
+   "level": 0.6
+  },
+  {
+   "id": "L08",
+   "speaker": "narrator",
+   "beat": "hero",
+   "emotion": "defiant",
+   "text": "So it was my turn. And I never finish books. I skip to the end.",
+   "see": "Nell, 10, yellow raincoat, in a chair far too big. Shelf behind her: every bookmark sits on a last page.",
+   "new": "Nell and her flaw",
+   "wps": 4.6,
+   "do": "brags to a friend and hears how bad it sounds"
+  },
+  {
+   "id": "L09",
+   "speaker": "grandpa",
+   "beat": "want",
+   "emotion": "hoarse whisper, serious",
+   "text": "Every page, Nell. Never the last one. Because...",
+   "see": "He leaves his pen in the fold of the book, puts it in her hands and taps the last page. She is already looking out of the window. The reason comes out as a squeak. He gives up and goes down the stairs to bed.",
+   "new": "the forbidden page, and no reason",
+   "wps": 3.0,
+   "do": "begs her, and his voice breaks off on the reason",
+   "stress": "never",
+   "gap_after": 0.35
+  },
+  {
+   "id": "L10",
+   "speaker": "nell",
+   "beat": "want",
+   "emotion": "bored, sing-song",
+   "text": "The whale swam. The whale swam... some more.",
+   "see": "Nell on the lighthouse balcony, cheek on her fist. The wave's chin on the railing, half asleep. The post says 0.",
+   "new": "it is a slow whale",
+   "wps": 3.4
+  },
+  {
+   "id": "L11",
+   "speaker": "narrator",
+   "beat": "complication",
+   "emotion": "guilty, quick",
+   "text": "It yawned. I yawned. So I skipped.",
+   "see": "The chin stays on the railing, the eyes nearly closed. Her thumb slides under the last page.",
+   "new": "she breaks the rule",
+   "wps": 4.6
+  },
+  {
+   "id": "L12",
+   "speaker": "nell",
+   "beat": "complication",
+   "emotion": "reading, careless",
+   "text": "And the whale swam away, and was never seen again. The end.",
+   "see": "Insert: the last page, one line of big letters. AND THE WHALE SWAM AWAY, AND WAS NEVER SEEN AGAIN.",
+   "new": "the sentence (plant)",
+   "wps": 4.0,
+   "do": "reads it out loudly without listening to herself",
+   "stress": "never"
+  },
+  {
+   "id": "L13",
+   "speaker": "narrator",
+   "beat": "complication",
+   "emotion": "relieved, quick",
+   "text": "It let go at once. It rolled away.",
+   "see": "No clinging this time: the finger drops off the book. The post clicks 100, 200, 300. She smiles: that was easy.",
+   "new": "it leaves without clinging",
+   "wps": 4.4,
+   "do": "thinks she got away with it"
+  },
+  {
+   "id": "L14",
+   "speaker": "narrator",
+   "beat": "complication",
+   "emotion": "small",
+   "text": "Far out, it sat up.",
+   "see": "All sound stops. On the dark horizon two lamp reflections open like eyes. Then the horizon itself rises.",
+   "new": "it is awake",
+   "pause": 1.0,
+   "wps": 3.0,
+   "action_s": 1.4,
+   "do": "whispers it, as if it could hear"
+  },
+  {
+   "id": "L15",
+   "speaker": "narrator",
+   "beat": "complication",
+   "emotion": "fast, frightened",
+   "text": "Three hundred steps. Two hundred. I read page one again. It had heard that one.",
+   "see": "Low, tracking the water over the post. The number spins down. Nell flips pages.",
+   "new": "first fix fails",
+   "wps": 4.9,
+   "level": 0.75
+  },
+  {
+   "id": "L16",
+   "speaker": "narrator",
+   "beat": "complication",
+   "emotion": "fast, comic panic",
+   "text": "I sang. That made it faster.",
+   "see": "Nell sings with her eyes shut. The wave winces and speeds up.",
+   "new": "second fix makes it worse",
+   "wps": 4.6,
+   "level": 0.75
+  },
+  {
+   "id": "L17",
+   "speaker": "narrator",
+   "beat": "reversal",
+   "emotion": "cold realisation",
+   "text": "And Grandpa was asleep downstairs. And he couldn't even shout.",
+   "see": "Down the spiral stairs: the front door, and a line of water growing under it.",
+   "new": "who she can lose",
+   "wps": 4.4,
+   "level": 0.6
+  },
+  {
+   "id": "L18",
+   "speaker": "narrator",
+   "beat": "crisis",
+   "emotion": "out of breath",
+   "text": "Fifty. Ten. One.",
+   "see": "Three short shots: the post goes under, the doorstep, the bottom stair.",
+   "new": "zero steps left",
+   "wps": 2.4,
+   "action_s": 1.0,
+   "level": 0.7
+  },
+  {
+   "id": "L19",
+   "speaker": "narrator",
+   "beat": "crisis",
+   "emotion": "very quiet",
+   "text": "Then a drop landed on the page. It was warm.",
+   "see": "The wave hangs over Nell and does not fall. One drop hits the paper. The word NEVER starts to run.",
+   "new": "a warm drop",
+   "pause": 0.8,
+   "wps": 2.9,
+   "level": 0.3
+  },
+  {
+   "id": "L20",
+   "speaker": "narrator",
+   "beat": "reversal",
+   "emotion": "understanding",
+   "text": "It wasn't angry. It was crying.",
+   "see": "Slow push to the wave: the lamp eyes shake. Nell lowers the book.",
+   "new": "the threat changes meaning",
+   "wps": 2.5,
+   "action_s": 0.8,
+   "level": 0.35
+  },
+  {
+   "id": "L21",
+   "speaker": "nell",
+   "beat": "reversal",
+   "emotion": "soft",
+   "text": "You thought it was goodbye.",
+   "see": "Nell and the wave in profile, the same height for the first time.",
+   "new": "why Grandpa never read it",
+   "wps": 2.8,
+   "do": "tells the sea softly what she has just understood",
+   "level": 0.35
+  },
+  {
+   "id": "L22",
+   "speaker": "narrator",
+   "beat": "choice",
+   "emotion": "firm",
+   "text": "So I took Grandpa's pen. And I crossed out one word.",
+   "see": "The pen, left in the fold of the book. One line of ink through NEVER.",
+   "new": "the pen pays off",
+   "wps": 3.3
+  },
+  {
+   "id": "L23",
+   "speaker": "nell",
+   "beat": "choice",
+   "emotion": "careful, every word",
+   "text": "And the whale swam away... and was seen again.",
+   "see": "Insert, same framing as before: AND WAS SEEN AGAIN. The wave reads along with its water finger.",
+   "new": "the same sentence, turned round",
+   "wps": 2.6,
+   "stress": "was"
+  },
+  {
+   "id": "L24",
+   "speaker": "sea",
+   "beat": "payoff",
+   "emotion": "tiny, hopeful",
+   "text": "When?",
+   "see": "Extreme close-up of the lamp eyes. The first word it has ever said.",
+   "new": "the sea speaks",
+   "pause": 0.7,
+   "wps": 1.6,
+   "level": 0.3,
+   "do": "asks like a small child who hardly dares"
+  },
+  {
+   "id": "L25",
+   "speaker": "nell",
+   "beat": "payoff",
+   "emotion": "warm, smiling",
+   "text": "Same time tomorrow.",
+   "see": "Nell holds out her little finger. A little finger of water takes it and holds on.",
+   "new": "Grandpa's sentence, now with its real meaning",
+   "wps": 2.4,
+   "action_s": 1.0,
+   "stress": "tomorrow",
+   "do": "promises it, and means it"
+  },
+  {
+   "id": "L26",
+   "speaker": "narrator",
+   "beat": "payoff",
+   "emotion": "proud, tired",
+   "text": "And I read it every page. Even the slow ones.",
+   "see": "Same night: the lamp burns down, the bookmark moves one page at a time, the sky gets light. She closes the book. The finger lets go, one drop at a time, as in the first scene, and the post flips 0, 100, 200, 300.",
+   "new": "she stays to the end",
+   "wps": 4.4
+  },
+  {
+   "id": "L27",
+   "speaker": "narrator",
+   "beat": "button",
+   "emotion": "deadpan",
+   "text": "In the morning, there was no shell. There was a whale.",
+   "see": "Kitchen, sunrise. A giant kind eye fills the whole window. Grandpa's toast drops.",
+   "new": "the whale was seen again",
+   "wps": 4.0,
+   "action_s": 0.6
+  },
+  {
+   "id": "L28",
+   "speaker": "grandpa",
+   "beat": "button",
+   "emotion": "voice back, very calm",
+   "text": "Nell. What did you read it?",
+   "see": "Grandpa, Nell and the eye in one frame. Hard cut to the first picture.",
+   "new": "loops into line one",
+   "wps": 3.6,
+   "do": "asks far too calmly",
+   "level": 0.4
+  }
+ ],
+ "shape": "wrong enemy"
+}

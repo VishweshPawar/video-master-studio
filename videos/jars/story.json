@@ -1,0 +1,621 @@
+{
+ "title": "Forty Jars",
+ "premise": "In a town where children borrow a power every morning, a boy keeps his past the last bell and finds out whose it is.",
+ "target_s": 122,
+ "tone": "adventurous",
+ "rule": "Borrow a power every morning. Give it back before the last bell.",
+ "world": "a steep old town with one tall glass tower full of glowing jars",
+ "world_type": "fantasy kingdom",
+ "why_only_here": "The powers are the sleeping children. Without the tower and its forty jars there is no theft, no chase and no way to wake Posy.",
+ "hero": {
+  "name": "Dax, 11",
+  "want": "to have Posy awake again",
+  "flaw": "takes a power every day and never asks where it comes from",
+  "fear": "that Posy never wakes up",
+  "can_lose": "Posy, asleep since spring"
+ },
+ "twist": "The powers are not made in the tower. Every light is taken from a child, and the child sleeps.",
+ "new_meaning": "Before: a gift that you give back in the evening. After: a stolen child. \"Give it back\" turns from the rule of the Keeper into the right thing to do.",
+ "hook_type": "rule, then someone breaks it",
+ "shape": "broken rule",
+ "twist_type": "helper pays",
+ "ending_type": "the door opens again",
+ "hero_type": "child",
+ "questions": [
+  {
+   "q": "What happens to someone who breaks the rule of this town?",
+   "opens": "L01",
+   "closes": "L38"
+  },
+  {
+   "q": "Where do the powers come from?",
+   "opens": "L05",
+   "closes": "L30"
+  },
+  {
+   "q": "Why did he keep this one?",
+   "opens": "L03",
+   "closes": "L28"
+  },
+  {
+   "q": "What is the Quiet?",
+   "opens": "L09",
+   "closes": "L30"
+  },
+  {
+   "q": "Where does he know the tune from?",
+   "opens": "L16",
+   "closes": "L28"
+  },
+  {
+   "q": "Will the Keeper get the light?",
+   "opens": "L19",
+   "closes": "L36"
+  },
+  {
+   "q": "What about the other thirty-nine?",
+   "opens": "L12",
+   "closes": "L42"
+  }
+ ],
+ "plants": [
+  {
+   "what": "two toothbrushes in one mug",
+   "line": "L11",
+   "payoff": "L28"
+  },
+  {
+   "what": "forty jars",
+   "line": "L05",
+   "payoff": "L29"
+  },
+  {
+   "what": "forty faces in four rows",
+   "line": "L12",
+   "payoff": "L29"
+  },
+  {
+   "what": "the lamps blink when the light goes by",
+   "line": "L17",
+   "payoff": "L24"
+  },
+  {
+   "what": "\"Give it back\"",
+   "line": "L20",
+   "payoff": "L35"
+  },
+  {
+   "what": "the tune up, up, down",
+   "line": "L15",
+   "payoff": "L28"
+  }
+ ],
+ "weaknesses": [
+  "The Collectors are only named in the hook and come back 45 s later: show one step out of a wall in second 4.",
+  "Nothing in the words explains why lamps obey him: lamps blink as the light passes at the bakery and the bridge (L17), so L24 is a payoff.",
+  "Forty and forty can be guessed early: the board in L12 is seen for one second only, in the same four rows as the shelf; the match cut in L29 is the reward."
+ ],
+ "cast": {
+  "narrator": {
+   "name": "Dax telling it",
+   "age": 11,
+   "voice": "Adam",
+   "same_voice_as": "dax"
+  },
+  "dax": {
+   "name": "Dax",
+   "age": 11,
+   "look": "Small and quick, black curls, tomato red and cream striped sweater a size too big, navy trousers, white shoes",
+   "voice": "Adam",
+   "trait": "never asks where things come from"
+  },
+  "posy": {
+   "name": "Posy",
+   "age": 6,
+   "look": "Tiny, the same curls with a pink band, mint pyjamas with dots",
+   "voice": "Adam",
+   "trait": "hums when she brushes her teeth"
+  },
+  "keeper": {
+   "name": "The Keeper",
+   "age": 60,
+   "look": "Very tall, long white coat with a high collar, silver bun, white gloves, a ring of keys",
+   "voice": "Adam",
+   "trait": "never raises her voice"
+  },
+  "collector": {
+   "name": "The big Collector",
+   "age": 45,
+   "look": "A wardrobe of a man, long plum coat, wide hat, two violet jars on the belt",
+   "voice": "Adam",
+   "trait": "walks through walls"
+  },
+  "collector2": {
+   "name": "The thin Collector",
+   "age": 40,
+   "look": "Long and thin, the same plum coat and hat, violet jars",
+   "voice": "Adam",
+   "trait": "jumps from roof to roof"
+  }
+ },
+ "places": [
+  {
+   "id": "lane",
+   "desc": "steep old street with lamps, bakery, bridge over a canal, the glass tower at one end and the house of Dax at the other",
+   "light": "day"
+  },
+  {
+   "id": "tower",
+   "desc": "round hall in the tower with a wall of forty jars",
+   "light": "day"
+  },
+  {
+   "id": "bedroom",
+   "desc": "room of Posy: bed, night table, window with a view of the tower, door to the hall and the stairs",
+   "light": "night"
+  },
+  {
+   "id": "bath",
+   "desc": "tiny room with sink and mirror in warm morning sun",
+   "light": "golden"
+  }
+ ],
+ "lines": [
+  {
+   "id": "L01",
+   "speaker": "narrator",
+   "beat": "hook",
+   "emotion": "matter of fact",
+   "text": "In this town, you borrow a power every morning.",
+   "see": "A small hand takes a jar with a burning red light from a tall woman in white. In the next moment the boy lifts a whole hay cart over his head.",
+   "wps": 4.1,
+   "new": "powers come in jars"
+  },
+  {
+   "id": "L02",
+   "speaker": "narrator",
+   "beat": "hook",
+   "emotion": "quiet warning",
+   "text": "Keep it past the last bell, and the Collectors come for you.",
+   "see": "A huge bell swings. A man in a long dark coat steps out of a brick wall as if it were water.",
+   "wps": 4.1,
+   "new": "men who walk through walls"
+  },
+  {
+   "id": "L03",
+   "speaker": "narrator",
+   "beat": "hook",
+   "emotion": "proud, a little scared",
+   "text": "Tonight, I kept mine.",
+   "see": "Dax under a street lamp, looks at us and opens one hand: a small yellow light.",
+   "wps": 3.6,
+   "hold": true,
+   "new": "one small yellow light"
+  },
+  {
+   "id": "L04",
+   "speaker": "narrator",
+   "beat": "hero",
+   "emotion": "chatty",
+   "text": "My name's Dax.",
+   "see": "Morning. Dax squeezes past the legs of a long queue at the tower door.",
+   "wps": 3.7,
+   "new": "the boy who tells it"
+  },
+  {
+   "id": "L05",
+   "speaker": "narrator",
+   "beat": "world",
+   "emotion": "chatty, quick",
+   "text": "There are forty jars in the tower and a lot more than forty of us, so you have to get up early.",
+   "see": "Inside the tower: a wall with exactly forty glowing jars. The queue of children goes out of the door. One child sleeps standing up.",
+   "wps": 4.4,
+   "new": "exactly forty jars"
+  },
+  {
+   "id": "L06",
+   "speaker": "narrator",
+   "beat": "world",
+   "emotion": "proud",
+   "text": "Monday, I was strong.",
+   "see": "Dax holds the goat hut over his head, the goat is still on the roof.",
+   "wps": 3.6,
+   "new": "a hut in the air"
+  },
+  {
+   "id": "L07",
+   "speaker": "narrator",
+   "beat": "world",
+   "emotion": "amazed",
+   "text": "Tuesday, I jumped over my own house.",
+   "see": "Dax flies in a high curve over the roof of his house.",
+   "wps": 3.8,
+   "new": "a boy over a roof"
+  },
+  {
+   "id": "L08",
+   "speaker": "narrator",
+   "beat": "world",
+   "emotion": "disgusted",
+   "text": "Wednesday, I got super smell, and we live next to a goat.",
+   "see": "Dax with both hands on his face, the goat leans in very close.",
+   "wps": 4.0,
+   "new": "the goat next door"
+  },
+  {
+   "id": "L09",
+   "speaker": "narrator",
+   "beat": "complication",
+   "emotion": "the smile goes",
+   "text": "But some kids never line up.",
+   "see": "The queue again, and one pair of small boots with nobody in them.",
+   "wps": 3.4,
+   "new": "empty boots in the queue"
+  },
+  {
+   "id": "L10",
+   "speaker": "narrator",
+   "beat": "complication",
+   "emotion": "low, careful",
+   "text": "One night they fall asleep, and they don't wake up. We call it the Quiet.",
+   "see": "A girl at a window yawns, the light in her chest goes out like a candle, her eyes close.",
+   "wps": 3.5,
+   "new": "a sleep nobody wakes from"
+  },
+  {
+   "id": "L11",
+   "speaker": "narrator",
+   "beat": "want",
+   "emotion": "soft, sad",
+   "text": "My little sister Posy has had it since spring.",
+   "see": "Posy asleep in her bed. Dax kneels beside her. Two toothbrushes in one mug on the night table.",
+   "wps": 3.4,
+   "new": "his sister has it"
+  },
+  {
+   "id": "L12",
+   "speaker": "narrator",
+   "beat": "complication",
+   "emotion": "flat",
+   "text": "Forty kids have it now.",
+   "see": "A board with forty small portraits, all with closed eyes, four rows of ten.",
+   "wps": 3.3,
+   "new": "forty faces in four rows"
+  },
+  {
+   "id": "L13",
+   "speaker": "narrator",
+   "beat": "complication",
+   "emotion": "curious",
+   "text": "This morning, I got a jar from the very back of the shelf.",
+   "see": "The Keeper reaches far behind the others and hesitates before she lets go of the jar.",
+   "wps": 4.0,
+   "new": "the Keeper does not want to let go"
+  },
+  {
+   "id": "L14",
+   "speaker": "narrator",
+   "beat": "complication",
+   "emotion": "wonder",
+   "text": "Inside was one small yellow light, and it was humming.",
+   "see": "His face close to the jar, yellow light on his nose.",
+   "wps": 3.9,
+   "new": "a power that hums"
+  },
+  {
+   "id": "L15",
+   "speaker": "narrator",
+   "beat": "complication",
+   "emotion": "wonder",
+   "text": "Three notes. Up, up, down.",
+   "see": "The light hops in the jar: up, up, down.",
+   "wps": 3.0,
+   "hold": true,
+   "new": "up, up, down"
+  },
+  {
+   "id": "L16",
+   "speaker": "narrator",
+   "beat": "complication",
+   "emotion": "puzzled",
+   "text": "I knew that tune. I just couldn't remember from where.",
+   "see": "Dax hums along, frowning, his ear on the glass.",
+   "wps": 4.0,
+   "new": "he knows the tune"
+  },
+  {
+   "id": "L17",
+   "speaker": "narrator",
+   "beat": "complication",
+   "emotion": "amused, then not",
+   "text": "All day, it pulled my hand. Left at the bakery. Right at the bridge. Always toward my house.",
+   "see": "The jar drags his arm and him behind it past the bakery and over the bridge. Every dark lamp blinks when the light goes by.",
+   "wps": 4.0,
+   "new": "the light has a direction"
+  },
+  {
+   "id": "L18",
+   "speaker": "narrator",
+   "beat": "complication",
+   "emotion": "heavier",
+   "text": "Then the last bell rang, and everyone lined up to hand their jars back.",
+   "see": "Orange evening. The bell. Children put jars back on the shelf one after the other.",
+   "wps": 3.9,
+   "new": "the bell is ringing"
+  },
+  {
+   "id": "L19",
+   "speaker": "narrator",
+   "beat": "complication",
+   "emotion": "low",
+   "text": "The Keeper held out her hand.",
+   "see": "A white glove, palm up, right in front of us.",
+   "wps": 3.6,
+   "new": "a white glove"
+  },
+  {
+   "id": "L20",
+   "speaker": "keeper",
+   "beat": "complication",
+   "emotion": "friendly, final",
+   "text": "Give it back, Dax.",
+   "see": "The Keeper from below, smiling, calm.",
+   "wps": 2.8,
+   "do": "asks like someone who has never heard no",
+   "stress": "back",
+   "level": 0.35,
+   "new": "she knows his name"
+  },
+  {
+   "id": "L21",
+   "speaker": "narrator",
+   "beat": "complication",
+   "emotion": "breathless",
+   "text": "But the light crawled up my sleeve and hid. So I ran.",
+   "see": "The yellow glow climbs under the wool of his sleeve to the shoulder. Dax looks at her, then he is gone.",
+   "wps": 4.1,
+   "new": "the light hides in his sleeve"
+  },
+  {
+   "id": "L22",
+   "speaker": "narrator",
+   "beat": "complication",
+   "emotion": "breathless",
+   "text": "Collectors never have to give their powers back. One came straight through a wall. One was already on the next roof.",
+   "see": "Dax runs down the lane. The big Collector walks out of a wall beside him. The thin one lands on the roof above.",
+   "wps": 4.2,
+   "new": "a man on the roof"
+  },
+  {
+   "id": "L23",
+   "speaker": "narrator",
+   "beat": "complication",
+   "emotion": "dry",
+   "text": "And I had a night light.",
+   "see": "Dax between the two of them, holds up his tiny light.",
+   "wps": 3.4,
+   "new": "his whole weapon",
+   "hold": true,
+   "action_s": 0.15
+  },
+  {
+   "id": "L24",
+   "speaker": "narrator",
+   "beat": "complication",
+   "emotion": "sly",
+   "text": "So I asked every lamp on the street for a favor. They all went out at once.",
+   "see": "The light hums. All lamps of the lane bow their heads and go dark in the same moment.",
+   "wps": 3.9,
+   "action_s": 0.65,
+   "new": "the lamps listen to it",
+   "hold": true
+  },
+  {
+   "id": "L25",
+   "speaker": "collector",
+   "beat": "complication",
+   "emotion": "hurt",
+   "text": "Ow! That was my foot!",
+   "see": "Dark blue night, the two Collectors stand on each other. Dax tiptoes away behind them.",
+   "wps": 3.6,
+   "do": "complains to his partner",
+   "stress": "foot",
+   "level": 0.75,
+   "new": "Collectors who step on each other"
+  },
+  {
+   "id": "L26",
+   "speaker": "narrator",
+   "beat": "complication",
+   "emotion": "hurried",
+   "text": "I followed the light home, up the stairs, right to Posy's bed.",
+   "see": "The light flies ahead: house door, stairs, bed.",
+   "wps": 4.1,
+   "new": "it goes to her"
+  },
+  {
+   "id": "L27",
+   "speaker": "narrator",
+   "beat": "reversal",
+   "emotion": "hushed",
+   "text": "It hummed again. Up, up, down.",
+   "see": "The light hangs over the sleeping face of Posy and hops: up, up, down.",
+   "wps": 3.0,
+   "hold": true,
+   "new": "it hums to her"
+  },
+  {
+   "id": "L28",
+   "speaker": "narrator",
+   "beat": "reversal",
+   "emotion": "it hits him",
+   "text": "And then I remembered. That's the song Posy hums when she brushes her teeth.",
+   "see": "Close on Dax. Then a warm morning long ago: Posy at the mirror with foam on her chin, the brush goes up, up, down.",
+   "wps": 3.6,
+   "new": "it is her own song"
+  },
+  {
+   "id": "L29",
+   "speaker": "narrator",
+   "beat": "reversal",
+   "emotion": "cold",
+   "text": "Forty jars. Forty sleeping kids.",
+   "see": "The wall of forty jars. The board of forty faces. Same picture, same places.",
+   "wps": 2.9,
+   "hold": true,
+   "new": "the same forty"
+  },
+  {
+   "id": "L30",
+   "speaker": "narrator",
+   "beat": "reversal",
+   "emotion": "cold",
+   "text": "The tower doesn't make powers. It takes them.",
+   "see": "A child asleep at a window: a light leaves the chest and flies to the tower.",
+   "wps": 3.4,
+   "new": "where powers come from",
+   "hold": true,
+   "action_s": 0.45
+  },
+  {
+   "id": "L31",
+   "speaker": "narrator",
+   "beat": "crisis",
+   "emotion": "low",
+   "text": "The door opened. The Keeper wasn't even angry.",
+   "see": "The door swings open. The Keeper stands in it, very tall, quite calm.",
+   "wps": 3.7,
+   "new": "she is in the room"
+  },
+  {
+   "id": "L32",
+   "speaker": "keeper",
+   "beat": "crisis",
+   "emotion": "gentle, certain",
+   "text": "One child sleeps, and a whole town gets to fly. That's a fair price.",
+   "see": "The Keeper, then bright day: people of the town fly over the roofs and laugh.",
+   "wps": 3.4,
+   "do": "explains a sum to a child",
+   "stress": "fair",
+   "level": 0.3,
+   "new": "she thinks it is fair"
+  },
+  {
+   "id": "L33",
+   "speaker": "dax",
+   "beat": "crisis",
+   "emotion": "quiet, firm",
+   "text": "Did you ever ask her?",
+   "see": "Dax stands in front of the bed.",
+   "wps": 3.2,
+   "do": "asks and does not look away",
+   "stress": "ask",
+   "level": 0.4,
+   "new": "the question nobody asked"
+  },
+  {
+   "id": "L34",
+   "speaker": "keeper",
+   "beat": "crisis",
+   "emotion": "patient",
+   "text": "You know the rule. Give it back.",
+   "see": "The white glove again, palm up, above the bed.",
+   "wps": 3.0,
+   "do": "closes the matter",
+   "stress": "rule",
+   "level": 0.35,
+   "new": "the glove above the bed"
+  },
+  {
+   "id": "L35",
+   "speaker": "narrator",
+   "beat": "choice",
+   "emotion": "calm",
+   "text": "So I gave it back. Just not to the Keeper.",
+   "see": "Dax holds the light over the glove. Then he turns round.",
+   "wps": 3.5,
+   "new": "he turns round"
+  },
+  {
+   "id": "L36",
+   "speaker": "narrator",
+   "beat": "payoff",
+   "emotion": "tender",
+   "text": "I put the light in Posy's hand.",
+   "see": "His hand closes her small fingers around the light.",
+   "wps": 3.2,
+   "action_s": 0.1,
+   "new": "the light in her hand",
+   "hold": true
+  },
+  {
+   "id": "L37",
+   "speaker": "narrator",
+   "beat": "payoff",
+   "emotion": "held breath",
+   "text": "For a second, nothing happened.",
+   "see": "All three quite still. The light is out.",
+   "wps": 3.2,
+   "action_s": 0.85,
+   "new": "the light goes out",
+   "hold": true
+  },
+  {
+   "id": "L38",
+   "speaker": "narrator",
+   "beat": "payoff",
+   "emotion": "joy rises",
+   "text": "Then Posy opened her eyes, and every window in our house turned gold.",
+   "see": "Two eyes open. From outside: one window after the other turns gold.",
+   "wps": 3.7,
+   "new": "she is awake",
+   "hold": true,
+   "action_s": 0.55
+  },
+  {
+   "id": "L39",
+   "speaker": "posy",
+   "beat": "payoff",
+   "emotion": "sleepy, puzzled",
+   "text": "Dax? Why is there a lady in my room?",
+   "see": "Posy sits up, hair wild, looks at the Keeper.",
+   "wps": 3.5,
+   "do": "has just woken up and finds this odd",
+   "stress": "lady",
+   "level": 0.45,
+   "new": "what she says first"
+  },
+  {
+   "id": "L40",
+   "speaker": "narrator",
+   "beat": "button",
+   "emotion": "something begins",
+   "text": "Then we heard glass crack, far away. The whole tower was humming.",
+   "see": "All heads turn to the window. Far away the glass top of the tower shakes and glows in every colour.",
+   "wps": 3.6,
+   "new": "the tower answers"
+  },
+  {
+   "id": "L41",
+   "speaker": "narrator",
+   "beat": "button",
+   "emotion": "wonder",
+   "text": "Thirty-nine jars. Thirty-nine different songs.",
+   "see": "The shelf with one gap: every light hops to its own tune, cracks run over the glass.",
+   "wps": 3.1,
+   "new": "every jar has a song"
+  },
+  {
+   "id": "L42",
+   "speaker": "narrator",
+   "beat": "button",
+   "emotion": "big and quiet",
+   "text": "And every one of them wanted to go home.",
+   "see": "Thirty-nine lights burst from the tower and fly over the roofs. Dax and Posy at the window. Far away the first window turns gold.",
+   "wps": 3.2,
+   "action_s": 2.3,
+   "new": "the lights fly home",
+   "hold": true
+  }
+ ]
+}

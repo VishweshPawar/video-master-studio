@@ -1,0 +1,27 @@
+{
+ "narrator": {
+  "engine": "qwen-design",
+  "design": "A sixteen-year-old girl with a bright, slightly husky voice, quick and dry, a little breathless, close to the microphone.",
+  "anchor": "refs/nine_etta_anchor.wav",
+  "seed": 11,
+  "anchor_text": "Okay, listen. I run parcels, I have never been late in my life, and nobody, nobody has ever had to wait for me. I'm not bragging. I have a stopwatch."
+ },
+ "crumb": {
+  "engine": "qwen-design",
+  "design": "A woman of eighty with a low, warm, raspy country voice, unhurried and dry, close to the microphone.",
+  "anchor": "refs/nine_crumb_anchor.wav",
+  "seed": 11,
+  "anchor_text": "Come along then, my loves, mind your feet. There's no hurry, there has never been any hurry. One step, and a rest, and another step. That's how you get everybody home."
+ },
+ "one": {
+  "engine": "file",
+  "file": "refs/nine_one_shhh.wav"
+ },
+ "etta": {
+  "engine": "qwen-design",
+  "design": "A sixteen-year-old girl with a bright, slightly husky voice, quick and dry, a little breathless, close to the microphone.",
+  "anchor": "refs/nine_etta_anchor.wav",
+  "seed": 11,
+  "anchor_text": "Okay, listen. I run parcels, I have never been late in my life, and nobody, nobody has ever had to wait for me. I'm not bragging. I have a stopwatch."
+ }
+}

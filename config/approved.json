@@ -1,0 +1,11 @@
+{
+ "version": "3.0.0",
+ "approved_on": "2026-12-27",
+ "voice": { "provider": "elevenlabs", "normal_wps": 2.5, "pace_factor": 1.25, "pace_min": 1.18, "pace_max": 1.4, "gap_max_s": 0.35, "pause_max_s": 0.45, "tempo_max": 1.12 },
+ "sync": { "voice_s": [0.25, 1.0, 1.5], "mouth_s": [0.25, 1.0, 9], "caption_s": [0.25, 1.0, 9], "effect_s": [0.15, 0.4, 9] },
+ "audio": { "lufs": -14, "lufs_tol": 1, "true_peak": -1.0, "speech_over_bed_must": 3 },
+ "continuity": { "fps": 8, "short_s": 0.3, "long_s": 0.5, "small_share": 0.03, "mid_share": 0.06, "big_share": 0.1, "wide_share": 0.15, "gone_share": 0.02, "jump_min": 2.0, "turned_s": 0.8, "side_face": 0.34, "no_face": 0.1 },
+ "render": { "size": [1080, 1920], "crf": 16, "chunk": 60, "caption_y": 0.66 },
+ "regression": { "ssim_min": 0.985, "time_factor": 1.5 },
+ "review": { "target": 8.0, "weights": { "story_hook_retention": 20, "characters_visuals": 20, "cinematography": 15, "animation_continuity": 15, "voice_audio": 15, "editing_sync": 10, "technical": 5 } }
+}

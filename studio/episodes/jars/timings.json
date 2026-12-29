@@ -1,0 +1,2690 @@
+{
+ "dur": 128.782,
+ "lines": [
+  {
+   "id": "L01",
+   "speaker": "narrator",
+   "text": "In this town, you borrow a power every morning.",
+   "start": 0.0,
+   "end": 2.882
+  },
+  {
+   "id": "L02",
+   "speaker": "narrator",
+   "text": "Keep it past the last bell, and the Collectors come for you.",
+   "start": 2.962,
+   "end": 5.881
+  },
+  {
+   "id": "L03",
+   "speaker": "narrator",
+   "text": "Tonight, I kept mine.",
+   "start": 6.041,
+   "end": 7.771
+  },
+  {
+   "id": "L04",
+   "speaker": "narrator",
+   "text": "My name's Dax.",
+   "start": 8.011,
+   "end": 9.025
+  },
+  {
+   "id": "L05",
+   "speaker": "narrator",
+   "text": "There are forty jars in the tower and a lot more than forty of us, so you have to get up early.",
+   "start": 9.265,
+   "end": 13.91
+  },
+  {
+   "id": "L06",
+   "speaker": "narrator",
+   "text": "Monday, I was strong.",
+   "start": 13.95,
+   "end": 15.59
+  },
+  {
+   "id": "L07",
+   "speaker": "narrator",
+   "text": "Tuesday, I jumped over my own house.",
+   "start": 15.71,
+   "end": 17.965
+  },
+  {
+   "id": "L08",
+   "speaker": "narrator",
+   "text": "Wednesday, I got super smell, and we live next to a goat.",
+   "start": 18.045,
+   "end": 21.429
+  },
+  {
+   "id": "L09",
+   "speaker": "narrator",
+   "text": "But some kids never line up.",
+   "start": 21.669,
+   "end": 23.376
+  },
+  {
+   "id": "L10",
+   "speaker": "narrator",
+   "text": "One night they fall asleep, and they don't wake up. We call it the Quiet.",
+   "start": 23.495,
+   "end": 27.448
+  },
+  {
+   "id": "L11",
+   "speaker": "narrator",
+   "text": "My little sister Posy has had it since spring.",
+   "start": 27.688,
+   "end": 30.134
+  },
+  {
+   "id": "L12",
+   "speaker": "narrator",
+   "text": "Forty kids have it now.",
+   "start": 30.374,
+   "end": 31.871
+  },
+  {
+   "id": "L13",
+   "speaker": "narrator",
+   "text": "This morning, I got a jar from the very back of the shelf.",
+   "start": 31.991,
+   "end": 35.1
+  },
+  {
+   "id": "L14",
+   "speaker": "narrator",
+   "text": "Inside was one small yellow light, and it was humming.",
+   "start": 35.18,
+   "end": 38.583
+  },
+  {
+   "id": "L15",
+   "speaker": "narrator",
+   "text": "Three notes. Up, up, down.",
+   "start": 38.743,
+   "end": 41.293
+  },
+  {
+   "id": "L16",
+   "speaker": "narrator",
+   "text": "I knew that tune. I just couldn't remember from where.",
+   "start": 41.413,
+   "end": 44.209
+  },
+  {
+   "id": "L17",
+   "speaker": "narrator",
+   "text": "All day, it pulled my hand. Left at the bakery. Right at the bridge. Always toward my house.",
+   "start": 44.289,
+   "end": 49.891
+  },
+  {
+   "id": "L18",
+   "speaker": "narrator",
+   "text": "Then the last bell rang, and everyone lined up to hand their jars back.",
+   "start": 50.051,
+   "end": 53.805
+  },
+  {
+   "id": "L19",
+   "speaker": "narrator",
+   "text": "The Keeper held out her hand.",
+   "start": 53.925,
+   "end": 55.403
+  },
+  {
+   "id": "L20",
+   "speaker": "keeper",
+   "text": "Give it back, Dax.",
+   "start": 55.453,
+   "end": 56.572
+  },
+  {
+   "id": "L21",
+   "speaker": "narrator",
+   "text": "But the light crawled up my sleeve and hid. So I ran.",
+   "start": 56.672,
+   "end": 59.895
+  },
+  {
+   "id": "L22",
+   "speaker": "narrator",
+   "text": "Collectors never have to give their powers back. One came straight through a wall. One was already on the next roof.",
+   "start": 60.015,
+   "end": 65.683
+  },
+  {
+   "id": "L23",
+   "speaker": "narrator",
+   "text": "And I had a night light.",
+   "start": 65.763,
+   "end": 66.983
+  },
+  {
+   "id": "L24",
+   "speaker": "narrator",
+   "text": "So I asked every lamp on the street for a favor. They all went out at once.",
+   "start": 67.293,
+   "end": 71.853
+  },
+  {
+   "id": "L25",
+   "speaker": "collector",
+   "text": "Ow! That was my foot!",
+   "start": 72.553,
+   "end": 74.098
+  },
+  {
+   "id": "L26",
+   "speaker": "narrator",
+   "text": "I followed the light home, up the stairs, right to Posy's bed.",
+   "start": 74.198,
+   "end": 77.743
+  },
+  {
+   "id": "L27",
+   "speaker": "narrator",
+   "text": "It hummed again. Up, up, down.",
+   "start": 77.983,
+   "end": 80.673
+  },
+  {
+   "id": "L28",
+   "speaker": "narrator",
+   "text": "And then I remembered. That's the song Posy hums when she brushes her teeth.",
+   "start": 80.793,
+   "end": 84.717
+  },
+  {
+   "id": "L29",
+   "speaker": "narrator",
+   "text": "Forty jars. Forty sleeping kids.",
+   "start": 84.797,
+   "end": 87.807
+  },
+  {
+   "id": "L30",
+   "speaker": "narrator",
+   "text": "The tower doesn't make powers. It takes them.",
+   "start": 87.967,
+   "end": 90.657
+  },
+  {
+   "id": "L31",
+   "speaker": "narrator",
+   "text": "The door opened. The Keeper wasn't even angry.",
+   "start": 91.347,
+   "end": 93.849
+  },
+  {
+   "id": "L32",
+   "speaker": "keeper",
+   "text": "One child sleeps, and a whole town gets to fly. That's a fair price.",
+   "start": 93.899,
+   "end": 98.383
+  },
+  {
+   "id": "L33",
+   "speaker": "dax",
+   "text": "Did you ever ask her?",
+   "start": 98.433,
+   "end": 99.428
+  },
+  {
+   "id": "L34",
+   "speaker": "keeper",
+   "text": "You know the rule. Give it back.",
+   "start": 99.478,
+   "end": 101.228
+  },
+  {
+   "id": "L35",
+   "speaker": "narrator",
+   "text": "So I gave it back. Just not to the Keeper.",
+   "start": 101.328,
+   "end": 103.622
+  },
+  {
+   "id": "L36",
+   "speaker": "narrator",
+   "text": "I put the light in Posy's hand.",
+   "start": 103.862,
+   "end": 105.732
+  },
+  {
+   "id": "L37",
+   "speaker": "narrator",
+   "text": "For a second, nothing happened.",
+   "start": 105.952,
+   "end": 107.742
+  },
+  {
+   "id": "L38",
+   "speaker": "narrator",
+   "text": "Then Posy opened her eyes, and every window in our house turned gold.",
+   "start": 108.672,
+   "end": 113.282
+  },
+  {
+   "id": "L39",
+   "speaker": "posy",
+   "text": "Dax? Why is there a lady in my room?",
+   "start": 113.882,
+   "end": 116.238
+  },
+  {
+   "id": "L40",
+   "speaker": "narrator",
+   "text": "Then we heard glass crack, far away. The whole tower was humming.",
+   "start": 116.338,
+   "end": 120.452
+  },
+  {
+   "id": "L41",
+   "speaker": "narrator",
+   "text": "Thirty-nine jars. Thirty-nine different songs.",
+   "start": 120.532,
+   "end": 123.802
+  },
+  {
+   "id": "L42",
+   "speaker": "narrator",
+   "text": "And every one of them wanted to go home.",
+   "start": 123.962,
+   "end": 126.442
+  }
+ ],
+ "words": [
+  {
+   "w": "In",
+   "start": 0.04,
+   "end": 0.16,
+   "line": "L01"
+  },
+  {
+   "w": "this",
+   "start": 0.16,
+   "end": 0.404,
+   "line": "L01"
+  },
+  {
+   "w": "town,",
+   "start": 0.404,
+   "end": 0.82,
+   "line": "L01"
+  },
+  {
+   "w": "you",
+   "start": 0.979,
+   "end": 1.188,
+   "line": "L01"
+  },
+  {
+   "w": "borrow",
+   "start": 1.188,
+   "end": 1.566,
+   "line": "L01"
+  },
+  {
+   "w": "a",
+   "start": 1.623,
+   "end": 1.673,
+   "line": "L01"
+  },
+  {
+   "w": "power",
+   "start": 1.673,
+   "end": 2.069,
+   "line": "L01"
+  },
+  {
+   "w": "every",
+   "start": 2.114,
+   "end": 2.37,
+   "line": "L01"
+  },
+  {
+   "w": "morning.",
+   "start": 2.37,
+   "end": 2.748,
+   "line": "L01"
+  },
+  {
+   "w": "Keep",
+   "start": 3.013,
+   "end": 3.162,
+   "line": "L02"
+  },
+  {
+   "w": "it",
+   "start": 3.162,
+   "end": 3.297,
+   "line": "L02"
+  },
+  {
+   "w": "past",
+   "start": 3.297,
+   "end": 3.594,
+   "line": "L02"
+  },
+  {
+   "w": "the",
+   "start": 3.594,
+   "end": 3.644,
+   "line": "L02"
+  },
+  {
+   "w": "last",
+   "start": 3.644,
+   "end": 3.957,
+   "line": "L02"
+  },
+  {
+   "w": "bell,",
+   "start": 3.957,
+   "end": 4.353,
+   "line": "L02"
+  },
+  {
+   "w": "and",
+   "start": 4.507,
+   "end": 4.602,
+   "line": "L02"
+  },
+  {
+   "w": "the",
+   "start": 4.602,
+   "end": 4.713,
+   "line": "L02"
+  },
+  {
+   "w": "Collectors",
+   "start": 4.713,
+   "end": 4.972,
+   "line": "L02"
+  },
+  {
+   "w": "come",
+   "start": 5.267,
+   "end": 5.472,
+   "line": "L02"
+  },
+  {
+   "w": "for",
+   "start": 5.472,
+   "end": 5.602,
+   "line": "L02"
+  },
+  {
+   "w": "you.",
+   "start": 5.602,
+   "end": 5.767,
+   "line": "L02"
+  },
+  {
+   "w": "Tonight,",
+   "start": 6.081,
+   "end": 6.555,
+   "line": "L03"
+  },
+  {
+   "w": "I",
+   "start": 6.801,
+   "end": 6.94,
+   "line": "L03"
+  },
+  {
+   "w": "kept",
+   "start": 6.94,
+   "end": 7.181,
+   "line": "L03"
+  },
+  {
+   "w": "mine.",
+   "start": 7.181,
+   "end": 7.605,
+   "line": "L03"
+  },
+  {
+   "w": "My",
+   "start": 8.062,
+   "end": 8.161,
+   "line": "L04"
+  },
+  {
+   "w": "name's",
+   "start": 8.161,
+   "end": 8.474,
+   "line": "L04"
+  },
+  {
+   "w": "Dax.",
+   "start": 8.474,
+   "end": 8.917,
+   "line": "L04"
+  },
+  {
+   "w": "There",
+   "start": 9.305,
+   "end": 9.455,
+   "line": "L05"
+  },
+  {
+   "w": "are",
+   "start": 9.465,
+   "end": 9.515,
+   "line": "L05"
+  },
+  {
+   "w": "forty",
+   "start": 9.515,
+   "end": 9.568,
+   "line": "L05"
+  },
+  {
+   "w": "jars",
+   "start": 9.905,
+   "end": 10.325,
+   "line": "L05"
+  },
+  {
+   "w": "in",
+   "start": 10.325,
+   "end": 10.395,
+   "line": "L05"
+  },
+  {
+   "w": "the",
+   "start": 10.395,
+   "end": 10.533,
+   "line": "L05"
+  },
+  {
+   "w": "tower",
+   "start": 10.533,
+   "end": 10.935,
+   "line": "L05"
+  },
+  {
+   "w": "and",
+   "start": 10.935,
+   "end": 11.045,
+   "line": "L05"
+  },
+  {
+   "w": "a",
+   "start": 11.045,
+   "end": 11.095,
+   "line": "L05"
+  },
+  {
+   "w": "lot",
+   "start": 11.095,
+   "end": 11.415,
+   "line": "L05"
+  },
+  {
+   "w": "more",
+   "start": 11.415,
+   "end": 11.715,
+   "line": "L05"
+  },
+  {
+   "w": "than",
+   "start": 11.715,
+   "end": 11.805,
+   "line": "L05"
+  },
+  {
+   "w": "forty",
+   "start": 11.805,
+   "end": 12.175,
+   "line": "L05"
+  },
+  {
+   "w": "of",
+   "start": 12.185,
+   "end": 12.275,
+   "line": "L05"
+  },
+  {
+   "w": "us,",
+   "start": 12.275,
+   "end": 12.564,
+   "line": "L05"
+  },
+  {
+   "w": "so",
+   "start": 12.723,
+   "end": 12.805,
+   "line": "L05"
+  },
+  {
+   "w": "you",
+   "start": 12.825,
+   "end": 12.965,
+   "line": "L05"
+  },
+  {
+   "w": "have",
+   "start": 12.985,
+   "end": 13.136,
+   "line": "L05"
+  },
+  {
+   "w": "to",
+   "start": 13.145,
+   "end": 13.225,
+   "line": "L05"
+  },
+  {
+   "w": "get",
+   "start": 13.225,
+   "end": 13.335,
+   "line": "L05"
+  },
+  {
+   "w": "up",
+   "start": 13.335,
+   "end": 13.455,
+   "line": "L05"
+  },
+  {
+   "w": "early.",
+   "start": 13.455,
+   "end": 13.771,
+   "line": "L05"
+  },
+  {
+   "w": "Monday,",
+   "start": 13.996,
+   "end": 14.496,
+   "line": "L06"
+  },
+  {
+   "w": "I",
+   "start": 14.654,
+   "end": 14.73,
+   "line": "L06"
+  },
+  {
+   "w": "was",
+   "start": 14.73,
+   "end": 14.88,
+   "line": "L06"
+  },
+  {
+   "w": "strong.",
+   "start": 14.88,
+   "end": 15.441,
+   "line": "L06"
+  },
+  {
+   "w": "Tuesday,",
+   "start": 15.754,
+   "end": 16.269,
+   "line": "L07"
+  },
+  {
+   "w": "I",
+   "start": 16.426,
+   "end": 16.5,
+   "line": "L07"
+  },
+  {
+   "w": "jumped",
+   "start": 16.5,
+   "end": 16.82,
+   "line": "L07"
+  },
+  {
+   "w": "over",
+   "start": 16.82,
+   "end": 17.01,
+   "line": "L07"
+  },
+  {
+   "w": "my",
+   "start": 17.01,
+   "end": 17.2,
+   "line": "L07"
+  },
+  {
+   "w": "own",
+   "start": 17.2,
+   "end": 17.36,
+   "line": "L07"
+  },
+  {
+   "w": "house.",
+   "start": 17.36,
+   "end": 17.862,
+   "line": "L07"
+  },
+  {
+   "w": "Wednesday,",
+   "start": 18.085,
+   "end": 18.633,
+   "line": "L08"
+  },
+  {
+   "w": "I",
+   "start": 18.784,
+   "end": 18.912,
+   "line": "L08"
+  },
+  {
+   "w": "got",
+   "start": 18.912,
+   "end": 19.045,
+   "line": "L08"
+  },
+  {
+   "w": "super",
+   "start": 19.045,
+   "end": 19.515,
+   "line": "L08"
+  },
+  {
+   "w": "smell,",
+   "start": 19.525,
+   "end": 19.904,
+   "line": "L08"
+  },
+  {
+   "w": "and",
+   "start": 20.073,
+   "end": 20.155,
+   "line": "L08"
+  },
+  {
+   "w": "we",
+   "start": 20.165,
+   "end": 20.275,
+   "line": "L08"
+  },
+  {
+   "w": "live",
+   "start": 20.275,
+   "end": 20.435,
+   "line": "L08"
+  },
+  {
+   "w": "next",
+   "start": 20.435,
+   "end": 20.701,
+   "line": "L08"
+  },
+  {
+   "w": "to",
+   "start": 20.701,
+   "end": 20.805,
+   "line": "L08"
+  },
+  {
+   "w": "a",
+   "start": 20.805,
+   "end": 20.855,
+   "line": "L08"
+  },
+  {
+   "w": "goat.",
+   "start": 20.855,
+   "end": 21.315,
+   "line": "L08"
+  },
+  {
+   "w": "But",
+   "start": 21.709,
+   "end": 21.799,
+   "line": "L09"
+  },
+  {
+   "w": "some",
+   "start": 21.799,
+   "end": 22.106,
+   "line": "L09"
+  },
+  {
+   "w": "kids",
+   "start": 22.109,
+   "end": 22.369,
+   "line": "L09"
+  },
+  {
+   "w": "never",
+   "start": 22.369,
+   "end": 22.739,
+   "line": "L09"
+  },
+  {
+   "w": "line",
+   "start": 22.739,
+   "end": 23.059,
+   "line": "L09"
+  },
+  {
+   "w": "up.",
+   "start": 23.069,
+   "end": 23.168,
+   "line": "L09"
+  },
+  {
+   "w": "One",
+   "start": 23.546,
+   "end": 23.695,
+   "line": "L10"
+  },
+  {
+   "w": "night",
+   "start": 23.695,
+   "end": 23.885,
+   "line": "L10"
+  },
+  {
+   "w": "they",
+   "start": 23.936,
+   "end": 24.015,
+   "line": "L10"
+  },
+  {
+   "w": "fall",
+   "start": 24.015,
+   "end": 24.064,
+   "line": "L10"
+  },
+  {
+   "w": "asleep,",
+   "start": 24.295,
+   "end": 24.657,
+   "line": "L10"
+  },
+  {
+   "w": "and",
+   "start": 24.943,
+   "end": 25.025,
+   "line": "L10"
+  },
+  {
+   "w": "they",
+   "start": 25.025,
+   "end": 25.136,
+   "line": "L10"
+  },
+  {
+   "w": "don't",
+   "start": 25.136,
+   "end": 25.295,
+   "line": "L10"
+  },
+  {
+   "w": "wake",
+   "start": 25.295,
+   "end": 25.467,
+   "line": "L10"
+  },
+  {
+   "w": "up.",
+   "start": 25.514,
+   "end": 25.714,
+   "line": "L10"
+  },
+  {
+   "w": "We",
+   "start": 26.015,
+   "end": 26.126,
+   "line": "L10"
+  },
+  {
+   "w": "call",
+   "start": 26.126,
+   "end": 26.335,
+   "line": "L10"
+  },
+  {
+   "w": "it",
+   "start": 26.335,
+   "end": 26.486,
+   "line": "L10"
+  },
+  {
+   "w": "the",
+   "start": 26.692,
+   "end": 26.755,
+   "line": "L10"
+  },
+  {
+   "w": "Quiet.",
+   "start": 26.816,
+   "end": 27.335,
+   "line": "L10"
+  },
+  {
+   "w": "My",
+   "start": 27.736,
+   "end": 27.808,
+   "line": "L11"
+  },
+  {
+   "w": "little",
+   "start": 27.808,
+   "end": 28.048,
+   "line": "L11"
+  },
+  {
+   "w": "sister",
+   "start": 28.048,
+   "end": 28.39,
+   "line": "L11"
+  },
+  {
+   "w": "Posy",
+   "start": 28.443,
+   "end": 28.828,
+   "line": "L11"
+  },
+  {
+   "w": "has",
+   "start": 28.828,
+   "end": 28.958,
+   "line": "L11"
+  },
+  {
+   "w": "had",
+   "start": 28.958,
+   "end": 29.158,
+   "line": "L11"
+  },
+  {
+   "w": "it",
+   "start": 29.168,
+   "end": 29.258,
+   "line": "L11"
+  },
+  {
+   "w": "since",
+   "start": 29.258,
+   "end": 29.538,
+   "line": "L11"
+  },
+  {
+   "w": "spring.",
+   "start": 29.538,
+   "end": 30.011,
+   "line": "L11"
+  },
+  {
+   "w": "Forty",
+   "start": 30.374,
+   "end": 30.865,
+   "line": "L12"
+  },
+  {
+   "w": "kids",
+   "start": 30.865,
+   "end": 31.164,
+   "line": "L12"
+  },
+  {
+   "w": "have",
+   "start": 31.164,
+   "end": 31.354,
+   "line": "L12"
+  },
+  {
+   "w": "it",
+   "start": 31.354,
+   "end": 31.434,
+   "line": "L12"
+  },
+  {
+   "w": "now.",
+   "start": 31.434,
+   "end": 31.72,
+   "line": "L12"
+  },
+  {
+   "w": "This",
+   "start": 32.031,
+   "end": 32.191,
+   "line": "L13"
+  },
+  {
+   "w": "morning,",
+   "start": 32.191,
+   "end": 32.587,
+   "line": "L13"
+  },
+  {
+   "w": "I",
+   "start": 32.727,
+   "end": 32.87,
+   "line": "L13"
+  },
+  {
+   "w": "got",
+   "start": 32.87,
+   "end": 32.961,
+   "line": "L13"
+  },
+  {
+   "w": "a",
+   "start": 32.961,
+   "end": 33.031,
+   "line": "L13"
+  },
+  {
+   "w": "jar",
+   "start": 33.031,
+   "end": 33.371,
+   "line": "L13"
+  },
+  {
+   "w": "from",
+   "start": 33.371,
+   "end": 33.551,
+   "line": "L13"
+  },
+  {
+   "w": "the",
+   "start": 33.551,
+   "end": 33.641,
+   "line": "L13"
+  },
+  {
+   "w": "very",
+   "start": 33.641,
+   "end": 34.173,
+   "line": "L13"
+  },
+  {
+   "w": "back",
+   "start": 34.173,
+   "end": 34.391,
+   "line": "L13"
+  },
+  {
+   "w": "of",
+   "start": 34.391,
+   "end": 34.511,
+   "line": "L13"
+  },
+  {
+   "w": "the",
+   "start": 34.511,
+   "end": 34.57,
+   "line": "L13"
+  },
+  {
+   "w": "shelf.",
+   "start": 34.57,
+   "end": 34.984,
+   "line": "L13"
+  },
+  {
+   "w": "Inside",
+   "start": 35.233,
+   "end": 35.8,
+   "line": "L14"
+  },
+  {
+   "w": "was",
+   "start": 35.8,
+   "end": 36.0,
+   "line": "L14"
+  },
+  {
+   "w": "one",
+   "start": 36.0,
+   "end": 36.38,
+   "line": "L14"
+  },
+  {
+   "w": "small",
+   "start": 36.38,
+   "end": 36.92,
+   "line": "L14"
+  },
+  {
+   "w": "yellow",
+   "start": 36.92,
+   "end": 37.22,
+   "line": "L14"
+  },
+  {
+   "w": "light,",
+   "start": 37.22,
+   "end": 37.522,
+   "line": "L14"
+  },
+  {
+   "w": "and",
+   "start": 37.758,
+   "end": 37.85,
+   "line": "L14"
+  },
+  {
+   "w": "it",
+   "start": 37.85,
+   "end": 37.91,
+   "line": "L14"
+  },
+  {
+   "w": "was",
+   "start": 37.91,
+   "end": 38.06,
+   "line": "L14"
+  },
+  {
+   "w": "humming.",
+   "start": 38.06,
+   "end": 38.446,
+   "line": "L14"
+  },
+  {
+   "w": "Three",
+   "start": 38.783,
+   "end": 39.073,
+   "line": "L15"
+  },
+  {
+   "w": "notes.",
+   "start": 39.073,
+   "end": 39.542,
+   "line": "L15"
+  },
+  {
+   "w": "Up,",
+   "start": 39.78,
+   "end": 39.92,
+   "line": "L15"
+  },
+  {
+   "w": "up,",
+   "start": 40.262,
+   "end": 40.4,
+   "line": "L15"
+  },
+  {
+   "w": "down.",
+   "start": 40.724,
+   "end": 41.172,
+   "line": "L15"
+  },
+  {
+   "w": "I",
+   "start": 41.464,
+   "end": 41.563,
+   "line": "L16"
+  },
+  {
+   "w": "knew",
+   "start": 41.563,
+   "end": 41.878,
+   "line": "L16"
+  },
+  {
+   "w": "that",
+   "start": 41.878,
+   "end": 42.01,
+   "line": "L16"
+  },
+  {
+   "w": "tune.",
+   "start": 42.093,
+   "end": 42.442,
+   "line": "L16"
+  },
+  {
+   "w": "I",
+   "start": 42.601,
+   "end": 42.653,
+   "line": "L16"
+  },
+  {
+   "w": "just",
+   "start": 42.653,
+   "end": 42.881,
+   "line": "L16"
+  },
+  {
+   "w": "couldn't",
+   "start": 42.881,
+   "end": 43.073,
+   "line": "L16"
+  },
+  {
+   "w": "remember",
+   "start": 43.073,
+   "end": 43.453,
+   "line": "L16"
+  },
+  {
+   "w": "from",
+   "start": 43.453,
+   "end": 43.693,
+   "line": "L16"
+  },
+  {
+   "w": "where.",
+   "start": 43.693,
+   "end": 44.11,
+   "line": "L16"
+  },
+  {
+   "w": "All",
+   "start": 44.333,
+   "end": 44.692,
+   "line": "L17"
+  },
+  {
+   "w": "day,",
+   "start": 44.692,
+   "end": 44.919,
+   "line": "L17"
+  },
+  {
+   "w": "it",
+   "start": 44.919,
+   "end": 45.015,
+   "line": "L17"
+  },
+  {
+   "w": "pulled",
+   "start": 45.129,
+   "end": 45.369,
+   "line": "L17"
+  },
+  {
+   "w": "my",
+   "start": 45.369,
+   "end": 45.569,
+   "line": "L17"
+  },
+  {
+   "w": "hand.",
+   "start": 45.569,
+   "end": 46.04,
+   "line": "L17"
+  },
+  {
+   "w": "Left",
+   "start": 46.204,
+   "end": 46.469,
+   "line": "L17"
+  },
+  {
+   "w": "at",
+   "start": 46.469,
+   "end": 46.594,
+   "line": "L17"
+  },
+  {
+   "w": "the",
+   "start": 46.594,
+   "end": 46.725,
+   "line": "L17"
+  },
+  {
+   "w": "bakery.",
+   "start": 46.725,
+   "end": 47.116,
+   "line": "L17"
+  },
+  {
+   "w": "Right",
+   "start": 47.289,
+   "end": 47.609,
+   "line": "L17"
+  },
+  {
+   "w": "at",
+   "start": 47.66,
+   "end": 47.71,
+   "line": "L17"
+  },
+  {
+   "w": "the",
+   "start": 47.71,
+   "end": 47.804,
+   "line": "L17"
+  },
+  {
+   "w": "bridge.",
+   "start": 47.804,
+   "end": 48.217,
+   "line": "L17"
+  },
+  {
+   "w": "Always",
+   "start": 48.376,
+   "end": 48.909,
+   "line": "L17"
+  },
+  {
+   "w": "toward",
+   "start": 48.909,
+   "end": 49.119,
+   "line": "L17"
+  },
+  {
+   "w": "my",
+   "start": 49.119,
+   "end": 49.289,
+   "line": "L17"
+  },
+  {
+   "w": "house.",
+   "start": 49.289,
+   "end": 49.792,
+   "line": "L17"
+  },
+  {
+   "w": "Then",
+   "start": 50.105,
+   "end": 50.221,
+   "line": "L18"
+  },
+  {
+   "w": "the",
+   "start": 50.221,
+   "end": 50.311,
+   "line": "L18"
+  },
+  {
+   "w": "last",
+   "start": 50.311,
+   "end": 50.651,
+   "line": "L18"
+  },
+  {
+   "w": "bell",
+   "start": 50.651,
+   "end": 50.951,
+   "line": "L18"
+  },
+  {
+   "w": "rang,",
+   "start": 50.951,
+   "end": 51.295,
+   "line": "L18"
+  },
+  {
+   "w": "and",
+   "start": 51.451,
+   "end": 51.595,
+   "line": "L18"
+  },
+  {
+   "w": "everyone",
+   "start": 51.644,
+   "end": 52.041,
+   "line": "L18"
+  },
+  {
+   "w": "lined",
+   "start": 52.041,
+   "end": 52.371,
+   "line": "L18"
+  },
+  {
+   "w": "up",
+   "start": 52.371,
+   "end": 52.472,
+   "line": "L18"
+  },
+  {
+   "w": "to",
+   "start": 52.528,
+   "end": 52.591,
+   "line": "L18"
+  },
+  {
+   "w": "hand",
+   "start": 52.591,
+   "end": 52.881,
+   "line": "L18"
+  },
+  {
+   "w": "their",
+   "start": 52.881,
+   "end": 53.001,
+   "line": "L18"
+  },
+  {
+   "w": "jars",
+   "start": 53.001,
+   "end": 53.385,
+   "line": "L18"
+  },
+  {
+   "w": "back.",
+   "start": 53.432,
+   "end": 53.626,
+   "line": "L18"
+  },
+  {
+   "w": "The",
+   "start": 53.972,
+   "end": 54.089,
+   "line": "L19"
+  },
+  {
+   "w": "Keeper",
+   "start": 54.089,
+   "end": 54.405,
+   "line": "L19"
+  },
+  {
+   "w": "held",
+   "start": 54.405,
+   "end": 54.635,
+   "line": "L19"
+  },
+  {
+   "w": "out",
+   "start": 54.635,
+   "end": 54.755,
+   "line": "L19"
+  },
+  {
+   "w": "her",
+   "start": 54.755,
+   "end": 54.885,
+   "line": "L19"
+  },
+  {
+   "w": "hand.",
+   "start": 54.885,
+   "end": 55.291,
+   "line": "L19"
+  },
+  {
+   "w": "Give",
+   "start": 55.506,
+   "end": 55.623,
+   "line": "L20"
+  },
+  {
+   "w": "it",
+   "start": 55.623,
+   "end": 55.773,
+   "line": "L20"
+  },
+  {
+   "w": "back,",
+   "start": 55.773,
+   "end": 55.954,
+   "line": "L20"
+  },
+  {
+   "w": "Dax.",
+   "start": 56.053,
+   "end": 56.466,
+   "line": "L20"
+  },
+  {
+   "w": "But",
+   "start": 56.717,
+   "end": 56.824,
+   "line": "L21"
+  },
+  {
+   "w": "the",
+   "start": 56.824,
+   "end": 56.872,
+   "line": "L21"
+  },
+  {
+   "w": "light",
+   "start": 56.872,
+   "end": 57.168,
+   "line": "L21"
+  },
+  {
+   "w": "crawled",
+   "start": 57.235,
+   "end": 57.602,
+   "line": "L21"
+  },
+  {
+   "w": "up",
+   "start": 57.602,
+   "end": 57.702,
+   "line": "L21"
+  },
+  {
+   "w": "my",
+   "start": 57.702,
+   "end": 57.872,
+   "line": "L21"
+  },
+  {
+   "w": "sleeve",
+   "start": 57.872,
+   "end": 58.362,
+   "line": "L21"
+  },
+  {
+   "w": "and",
+   "start": 58.362,
+   "end": 58.462,
+   "line": "L21"
+  },
+  {
+   "w": "hid.",
+   "start": 58.462,
+   "end": 58.837,
+   "line": "L21"
+  },
+  {
+   "w": "So",
+   "start": 58.999,
+   "end": 59.192,
+   "line": "L21"
+  },
+  {
+   "w": "I",
+   "start": 59.192,
+   "end": 59.262,
+   "line": "L21"
+  },
+  {
+   "w": "ran.",
+   "start": 59.262,
+   "end": 59.792,
+   "line": "L21"
+  },
+  {
+   "w": "Collectors",
+   "start": 60.056,
+   "end": 60.283,
+   "line": "L22"
+  },
+  {
+   "w": "never",
+   "start": 60.505,
+   "end": 60.885,
+   "line": "L22"
+  },
+  {
+   "w": "have",
+   "start": 60.885,
+   "end": 61.09,
+   "line": "L22"
+  },
+  {
+   "w": "to",
+   "start": 61.09,
+   "end": 61.207,
+   "line": "L22"
+  },
+  {
+   "w": "give",
+   "start": 61.207,
+   "end": 61.335,
+   "line": "L22"
+  },
+  {
+   "w": "their",
+   "start": 61.335,
+   "end": 61.47,
+   "line": "L22"
+  },
+  {
+   "w": "powers",
+   "start": 61.515,
+   "end": 61.871,
+   "line": "L22"
+  },
+  {
+   "w": "back.",
+   "start": 61.919,
+   "end": 62.111,
+   "line": "L22"
+  },
+  {
+   "w": "One",
+   "start": 62.355,
+   "end": 62.59,
+   "line": "L22"
+  },
+  {
+   "w": "came",
+   "start": 62.59,
+   "end": 62.765,
+   "line": "L22"
+  },
+  {
+   "w": "straight",
+   "start": 62.765,
+   "end": 63.151,
+   "line": "L22"
+  },
+  {
+   "w": "through",
+   "start": 63.211,
+   "end": 63.415,
+   "line": "L22"
+  },
+  {
+   "w": "a",
+   "start": 63.415,
+   "end": 63.475,
+   "line": "L22"
+  },
+  {
+   "w": "wall.",
+   "start": 63.475,
+   "end": 63.902,
+   "line": "L22"
+  },
+  {
+   "w": "One",
+   "start": 64.083,
+   "end": 64.215,
+   "line": "L22"
+  },
+  {
+   "w": "was",
+   "start": 64.215,
+   "end": 64.375,
+   "line": "L22"
+  },
+  {
+   "w": "already",
+   "start": 64.375,
+   "end": 64.755,
+   "line": "L22"
+  },
+  {
+   "w": "on",
+   "start": 64.755,
+   "end": 64.855,
+   "line": "L22"
+  },
+  {
+   "w": "the",
+   "start": 64.855,
+   "end": 64.915,
+   "line": "L22"
+  },
+  {
+   "w": "next",
+   "start": 64.915,
+   "end": 65.215,
+   "line": "L22"
+  },
+  {
+   "w": "roof.",
+   "start": 65.215,
+   "end": 65.569,
+   "line": "L22"
+  },
+  {
+   "w": "And",
+   "start": 65.819,
+   "end": 65.903,
+   "line": "L23"
+  },
+  {
+   "w": "I",
+   "start": 65.903,
+   "end": 66.003,
+   "line": "L23"
+  },
+  {
+   "w": "had",
+   "start": 66.003,
+   "end": 66.163,
+   "line": "L23"
+  },
+  {
+   "w": "a",
+   "start": 66.163,
+   "end": 66.233,
+   "line": "L23"
+  },
+  {
+   "w": "night",
+   "start": 66.233,
+   "end": 66.533,
+   "line": "L23"
+  },
+  {
+   "w": "light.",
+   "start": 66.533,
+   "end": 66.771,
+   "line": "L23"
+  },
+  {
+   "w": "So",
+   "start": 67.333,
+   "end": 67.513,
+   "line": "L24"
+  },
+  {
+   "w": "I",
+   "start": 67.513,
+   "end": 67.643,
+   "line": "L24"
+  },
+  {
+   "w": "asked",
+   "start": 67.643,
+   "end": 67.906,
+   "line": "L24"
+  },
+  {
+   "w": "every",
+   "start": 68.107,
+   "end": 68.443,
+   "line": "L24"
+  },
+  {
+   "w": "lamp",
+   "start": 68.443,
+   "end": 68.783,
+   "line": "L24"
+  },
+  {
+   "w": "on",
+   "start": 68.783,
+   "end": 68.913,
+   "line": "L24"
+  },
+  {
+   "w": "the",
+   "start": 68.913,
+   "end": 68.973,
+   "line": "L24"
+  },
+  {
+   "w": "street",
+   "start": 68.973,
+   "end": 69.373,
+   "line": "L24"
+  },
+  {
+   "w": "for",
+   "start": 69.373,
+   "end": 69.573,
+   "line": "L24"
+  },
+  {
+   "w": "a",
+   "start": 69.573,
+   "end": 69.623,
+   "line": "L24"
+  },
+  {
+   "w": "favor.",
+   "start": 69.623,
+   "end": 70.097,
+   "line": "L24"
+  },
+  {
+   "w": "They",
+   "start": 70.282,
+   "end": 70.393,
+   "line": "L24"
+  },
+  {
+   "w": "all",
+   "start": 70.393,
+   "end": 70.813,
+   "line": "L24"
+  },
+  {
+   "w": "went",
+   "start": 70.813,
+   "end": 70.993,
+   "line": "L24"
+  },
+  {
+   "w": "out",
+   "start": 70.993,
+   "end": 71.153,
+   "line": "L24"
+  },
+  {
+   "w": "at",
+   "start": 71.153,
+   "end": 71.243,
+   "line": "L24"
+  },
+  {
+   "w": "once.",
+   "start": 71.243,
+   "end": 71.746,
+   "line": "L24"
+  },
+  {
+   "w": "Ow!",
+   "start": 72.593,
+   "end": 72.937,
+   "line": "L25"
+  },
+  {
+   "w": "That",
+   "start": 73.187,
+   "end": 73.283,
+   "line": "L25"
+  },
+  {
+   "w": "was",
+   "start": 73.283,
+   "end": 73.393,
+   "line": "L25"
+  },
+  {
+   "w": "my",
+   "start": 73.393,
+   "end": 73.543,
+   "line": "L25"
+  },
+  {
+   "w": "foot!",
+   "start": 73.543,
+   "end": 73.999,
+   "line": "L25"
+  },
+  {
+   "w": "I",
+   "start": 74.238,
+   "end": 74.308,
+   "line": "L26"
+  },
+  {
+   "w": "followed",
+   "start": 74.308,
+   "end": 74.714,
+   "line": "L26"
+  },
+  {
+   "w": "the",
+   "start": 74.718,
+   "end": 74.764,
+   "line": "L26"
+  },
+  {
+   "w": "light",
+   "start": 74.764,
+   "end": 75.008,
+   "line": "L26"
+  },
+  {
+   "w": "home,",
+   "start": 75.008,
+   "end": 75.378,
+   "line": "L26"
+  },
+  {
+   "w": "up",
+   "start": 75.547,
+   "end": 75.643,
+   "line": "L26"
+  },
+  {
+   "w": "the",
+   "start": 75.734,
+   "end": 75.788,
+   "line": "L26"
+  },
+  {
+   "w": "stairs,",
+   "start": 75.788,
+   "end": 76.305,
+   "line": "L26"
+  },
+  {
+   "w": "right",
+   "start": 76.454,
+   "end": 76.676,
+   "line": "L26"
+  },
+  {
+   "w": "to",
+   "start": 76.746,
+   "end": 76.851,
+   "line": "L26"
+  },
+  {
+   "w": "Posy's",
+   "start": 76.896,
+   "end": 77.302,
+   "line": "L26"
+  },
+  {
+   "w": "bed.",
+   "start": 77.354,
+   "end": 77.628,
+   "line": "L26"
+  },
+  {
+   "w": "It",
+   "start": 78.046,
+   "end": 78.143,
+   "line": "L27"
+  },
+  {
+   "w": "hummed",
+   "start": 78.143,
+   "end": 78.493,
+   "line": "L27"
+  },
+  {
+   "w": "again.",
+   "start": 78.493,
+   "end": 78.884,
+   "line": "L27"
+  },
+  {
+   "w": "Up,",
+   "start": 79.12,
+   "end": 79.269,
+   "line": "L27"
+  },
+  {
+   "w": "up,",
+   "start": 79.623,
+   "end": 79.758,
+   "line": "L27"
+  },
+  {
+   "w": "down.",
+   "start": 80.103,
+   "end": 80.563,
+   "line": "L27"
+  },
+  {
+   "w": "And",
+   "start": 80.843,
+   "end": 80.963,
+   "line": "L28"
+  },
+  {
+   "w": "then",
+   "start": 80.963,
+   "end": 81.073,
+   "line": "L28"
+  },
+  {
+   "w": "I",
+   "start": 81.073,
+   "end": 81.163,
+   "line": "L28"
+  },
+  {
+   "w": "remembered.",
+   "start": 81.163,
+   "end": 81.717,
+   "line": "L28"
+  },
+  {
+   "w": "That's",
+   "start": 81.941,
+   "end": 82.218,
+   "line": "L28"
+  },
+  {
+   "w": "the",
+   "start": 82.218,
+   "end": 82.273,
+   "line": "L28"
+  },
+  {
+   "w": "song",
+   "start": 82.273,
+   "end": 82.641,
+   "line": "L28"
+  },
+  {
+   "w": "Posy",
+   "start": 82.697,
+   "end": 83.053,
+   "line": "L28"
+  },
+  {
+   "w": "hums",
+   "start": 83.073,
+   "end": 83.413,
+   "line": "L28"
+  },
+  {
+   "w": "when",
+   "start": 83.413,
+   "end": 83.543,
+   "line": "L28"
+  },
+  {
+   "w": "she",
+   "start": 83.553,
+   "end": 83.767,
+   "line": "L28"
+  },
+  {
+   "w": "brushes",
+   "start": 83.767,
+   "end": 84.053,
+   "line": "L28"
+  },
+  {
+   "w": "her",
+   "start": 84.053,
+   "end": 84.212,
+   "line": "L28"
+  },
+  {
+   "w": "teeth.",
+   "start": 84.212,
+   "end": 84.538,
+   "line": "L28"
+  },
+  {
+   "w": "Forty",
+   "start": 84.864,
+   "end": 85.297,
+   "line": "L29"
+  },
+  {
+   "w": "jars.",
+   "start": 85.297,
+   "end": 85.931,
+   "line": "L29"
+  },
+  {
+   "w": "Forty",
+   "start": 86.157,
+   "end": 86.647,
+   "line": "L29"
+  },
+  {
+   "w": "sleeping",
+   "start": 86.647,
+   "end": 86.967,
+   "line": "L29"
+  },
+  {
+   "w": "kids.",
+   "start": 87.237,
+   "end": 87.697,
+   "line": "L29"
+  },
+  {
+   "w": "The",
+   "start": 88.007,
+   "end": 88.135,
+   "line": "L30"
+  },
+  {
+   "w": "tower",
+   "start": 88.135,
+   "end": 88.497,
+   "line": "L30"
+  },
+  {
+   "w": "doesn't",
+   "start": 88.497,
+   "end": 88.747,
+   "line": "L30"
+  },
+  {
+   "w": "make",
+   "start": 88.747,
+   "end": 89.018,
+   "line": "L30"
+  },
+  {
+   "w": "powers.",
+   "start": 89.083,
+   "end": 89.579,
+   "line": "L30"
+  },
+  {
+   "w": "It",
+   "start": 89.79,
+   "end": 89.874,
+   "line": "L30"
+  },
+  {
+   "w": "takes",
+   "start": 89.964,
+   "end": 90.351,
+   "line": "L30"
+  },
+  {
+   "w": "them.",
+   "start": 90.351,
+   "end": 90.52,
+   "line": "L30"
+  },
+  {
+   "w": "The",
+   "start": 91.387,
+   "end": 91.526,
+   "line": "L31"
+  },
+  {
+   "w": "door",
+   "start": 91.526,
+   "end": 91.777,
+   "line": "L31"
+  },
+  {
+   "w": "opened.",
+   "start": 91.787,
+   "end": 92.155,
+   "line": "L31"
+  },
+  {
+   "w": "The",
+   "start": 92.388,
+   "end": 92.492,
+   "line": "L31"
+  },
+  {
+   "w": "Keeper",
+   "start": 92.492,
+   "end": 92.767,
+   "line": "L31"
+  },
+  {
+   "w": "wasn't",
+   "start": 92.767,
+   "end": 93.057,
+   "line": "L31"
+  },
+  {
+   "w": "even",
+   "start": 93.057,
+   "end": 93.247,
+   "line": "L31"
+  },
+  {
+   "w": "angry.",
+   "start": 93.247,
+   "end": 93.721,
+   "line": "L31"
+  },
+  {
+   "w": "One",
+   "start": 93.939,
+   "end": 94.227,
+   "line": "L32"
+  },
+  {
+   "w": "child",
+   "start": 94.227,
+   "end": 94.589,
+   "line": "L32"
+  },
+  {
+   "w": "sleeps,",
+   "start": 94.589,
+   "end": 95.101,
+   "line": "L32"
+  },
+  {
+   "w": "and",
+   "start": 95.299,
+   "end": 95.409,
+   "line": "L32"
+  },
+  {
+   "w": "a",
+   "start": 95.409,
+   "end": 95.459,
+   "line": "L32"
+  },
+  {
+   "w": "whole",
+   "start": 95.459,
+   "end": 95.874,
+   "line": "L32"
+  },
+  {
+   "w": "town",
+   "start": 95.874,
+   "end": 96.339,
+   "line": "L32"
+  },
+  {
+   "w": "gets",
+   "start": 96.339,
+   "end": 96.547,
+   "line": "L32"
+  },
+  {
+   "w": "to",
+   "start": 96.547,
+   "end": 96.597,
+   "line": "L32"
+  },
+  {
+   "w": "fly.",
+   "start": 96.597,
+   "end": 97.085,
+   "line": "L32"
+  },
+  {
+   "w": "That's",
+   "start": 97.299,
+   "end": 97.459,
+   "line": "L32"
+  },
+  {
+   "w": "a",
+   "start": 97.459,
+   "end": 97.519,
+   "line": "L32"
+  },
+  {
+   "w": "fair",
+   "start": 97.519,
+   "end": 97.875,
+   "line": "L32"
+  },
+  {
+   "w": "price.",
+   "start": 97.875,
+   "end": 98.28,
+   "line": "L32"
+  },
+  {
+   "w": "Did",
+   "start": 98.484,
+   "end": 98.573,
+   "line": "L33"
+  },
+  {
+   "w": "you",
+   "start": 98.573,
+   "end": 98.713,
+   "line": "L33"
+  },
+  {
+   "w": "ever",
+   "start": 98.713,
+   "end": 98.913,
+   "line": "L33"
+  },
+  {
+   "w": "ask",
+   "start": 98.913,
+   "end": 99.153,
+   "line": "L33"
+  },
+  {
+   "w": "her?",
+   "start": 99.153,
+   "end": 99.327,
+   "line": "L33"
+  },
+  {
+   "w": "You",
+   "start": 99.527,
+   "end": 99.658,
+   "line": "L34"
+  },
+  {
+   "w": "know",
+   "start": 99.678,
+   "end": 99.868,
+   "line": "L34"
+  },
+  {
+   "w": "the",
+   "start": 99.868,
+   "end": 99.948,
+   "line": "L34"
+  },
+  {
+   "w": "rule.",
+   "start": 99.948,
+   "end": 100.327,
+   "line": "L34"
+  },
+  {
+   "w": "Give",
+   "start": 100.551,
+   "end": 100.698,
+   "line": "L34"
+  },
+  {
+   "w": "it",
+   "start": 100.698,
+   "end": 100.8,
+   "line": "L34"
+  },
+  {
+   "w": "back.",
+   "start": 100.857,
+   "end": 101.093,
+   "line": "L34"
+  },
+  {
+   "w": "So",
+   "start": 101.368,
+   "end": 101.528,
+   "line": "L35"
+  },
+  {
+   "w": "I",
+   "start": 101.528,
+   "end": 101.688,
+   "line": "L35"
+  },
+  {
+   "w": "gave",
+   "start": 101.688,
+   "end": 101.848,
+   "line": "L35"
+  },
+  {
+   "w": "it",
+   "start": 101.848,
+   "end": 101.983,
+   "line": "L35"
+  },
+  {
+   "w": "back.",
+   "start": 101.983,
+   "end": 102.21,
+   "line": "L35"
+  },
+  {
+   "w": "Just",
+   "start": 102.488,
+   "end": 102.698,
+   "line": "L35"
+  },
+  {
+   "w": "not",
+   "start": 102.698,
+   "end": 102.926,
+   "line": "L35"
+  },
+  {
+   "w": "to",
+   "start": 102.926,
+   "end": 103.041,
+   "line": "L35"
+  },
+  {
+   "w": "the",
+   "start": 103.048,
+   "end": 103.128,
+   "line": "L35"
+  },
+  {
+   "w": "Keeper.",
+   "start": 103.128,
+   "end": 103.512,
+   "line": "L35"
+  },
+  {
+   "w": "I",
+   "start": 103.919,
+   "end": 104.058,
+   "line": "L36"
+  },
+  {
+   "w": "put",
+   "start": 104.058,
+   "end": 104.166,
+   "line": "L36"
+  },
+  {
+   "w": "the",
+   "start": 104.222,
+   "end": 104.276,
+   "line": "L36"
+  },
+  {
+   "w": "light",
+   "start": 104.276,
+   "end": 104.612,
+   "line": "L36"
+  },
+  {
+   "w": "in",
+   "start": 104.622,
+   "end": 104.753,
+   "line": "L36"
+  },
+  {
+   "w": "Posy's",
+   "start": 104.799,
+   "end": 105.192,
+   "line": "L36"
+  },
+  {
+   "w": "hand.",
+   "start": 105.192,
+   "end": 105.619,
+   "line": "L36"
+  },
+  {
+   "w": "For",
+   "start": 105.992,
+   "end": 106.122,
+   "line": "L37"
+  },
+  {
+   "w": "a",
+   "start": 106.122,
+   "end": 106.172,
+   "line": "L37"
+  },
+  {
+   "w": "second,",
+   "start": 106.172,
+   "end": 106.679,
+   "line": "L37"
+  },
+  {
+   "w": "nothing",
+   "start": 106.865,
+   "end": 107.162,
+   "line": "L37"
+  },
+  {
+   "w": "happened.",
+   "start": 107.162,
+   "end": 107.635,
+   "line": "L37"
+  },
+  {
+   "w": "Then",
+   "start": 108.727,
+   "end": 109.055,
+   "line": "L38"
+  },
+  {
+   "w": "Posy",
+   "start": 109.106,
+   "end": 109.492,
+   "line": "L38"
+  },
+  {
+   "w": "opened",
+   "start": 109.492,
+   "end": 109.802,
+   "line": "L38"
+  },
+  {
+   "w": "her",
+   "start": 109.802,
+   "end": 109.982,
+   "line": "L38"
+  },
+  {
+   "w": "eyes,",
+   "start": 109.982,
+   "end": 110.386,
+   "line": "L38"
+  },
+  {
+   "w": "and",
+   "start": 110.609,
+   "end": 110.755,
+   "line": "L38"
+  },
+  {
+   "w": "every",
+   "start": 110.845,
+   "end": 111.192,
+   "line": "L38"
+  },
+  {
+   "w": "window",
+   "start": 111.192,
+   "end": 111.662,
+   "line": "L38"
+  },
+  {
+   "w": "in",
+   "start": 111.672,
+   "end": 111.732,
+   "line": "L38"
+  },
+  {
+   "w": "our",
+   "start": 111.732,
+   "end": 111.892,
+   "line": "L38"
+  },
+  {
+   "w": "house",
+   "start": 111.892,
+   "end": 112.312,
+   "line": "L38"
+  },
+  {
+   "w": "turned",
+   "start": 112.312,
+   "end": 112.711,
+   "line": "L38"
+  },
+  {
+   "w": "gold.",
+   "start": 112.712,
+   "end": 113.074,
+   "line": "L38"
+  },
+  {
+   "w": "Dax?",
+   "start": 113.922,
+   "end": 114.418,
+   "line": "L39"
+  },
+  {
+   "w": "Why",
+   "start": 114.632,
+   "end": 114.802,
+   "line": "L39"
+  },
+  {
+   "w": "is",
+   "start": 114.802,
+   "end": 114.991,
+   "line": "L39"
+  },
+  {
+   "w": "there",
+   "start": 114.991,
+   "end": 115.122,
+   "line": "L39"
+  },
+  {
+   "w": "a",
+   "start": 115.122,
+   "end": 115.172,
+   "line": "L39"
+  },
+  {
+   "w": "lady",
+   "start": 115.172,
+   "end": 115.542,
+   "line": "L39"
+  },
+  {
+   "w": "in",
+   "start": 115.542,
+   "end": 115.632,
+   "line": "L39"
+  },
+  {
+   "w": "my",
+   "start": 115.632,
+   "end": 115.792,
+   "line": "L39"
+  },
+  {
+   "w": "room?",
+   "start": 115.792,
+   "end": 116.187,
+   "line": "L39"
+  },
+  {
+   "w": "Then",
+   "start": 116.388,
+   "end": 116.538,
+   "line": "L40"
+  },
+  {
+   "w": "we",
+   "start": 116.538,
+   "end": 116.658,
+   "line": "L40"
+  },
+  {
+   "w": "heard",
+   "start": 116.658,
+   "end": 116.922,
+   "line": "L40"
+  },
+  {
+   "w": "glass",
+   "start": 116.922,
+   "end": 117.329,
+   "line": "L40"
+  },
+  {
+   "w": "crack,",
+   "start": 117.374,
+   "end": 117.664,
+   "line": "L40"
+  },
+  {
+   "w": "far",
+   "start": 117.938,
+   "end": 118.258,
+   "line": "L40"
+  },
+  {
+   "w": "away.",
+   "start": 118.258,
+   "end": 118.671,
+   "line": "L40"
+  },
+  {
+   "w": "The",
+   "start": 118.901,
+   "end": 118.958,
+   "line": "L40"
+  },
+  {
+   "w": "whole",
+   "start": 118.958,
+   "end": 119.264,
+   "line": "L40"
+  },
+  {
+   "w": "tower",
+   "start": 119.313,
+   "end": 119.708,
+   "line": "L40"
+  },
+  {
+   "w": "was",
+   "start": 119.708,
+   "end": 119.928,
+   "line": "L40"
+  },
+  {
+   "w": "humming.",
+   "start": 119.928,
+   "end": 120.336,
+   "line": "L40"
+  },
+  {
+   "w": "Thirty-nine",
+   "start": 120.552,
+   "end": 121.242,
+   "line": "L41"
+  },
+  {
+   "w": "jars.",
+   "start": 121.242,
+   "end": 121.815,
+   "line": "L41"
+  },
+  {
+   "w": "Thirty-nine",
+   "start": 121.993,
+   "end": 122.785,
+   "line": "L41"
+  },
+  {
+   "w": "different",
+   "start": 122.785,
+   "end": 123.092,
+   "line": "L41"
+  },
+  {
+   "w": "songs.",
+   "start": 123.092,
+   "end": 123.705,
+   "line": "L41"
+  },
+  {
+   "w": "And",
+   "start": 124.002,
+   "end": 124.175,
+   "line": "L42"
+  },
+  {
+   "w": "every",
+   "start": 124.265,
+   "end": 124.622,
+   "line": "L42"
+  },
+  {
+   "w": "one",
+   "start": 124.642,
+   "end": 124.882,
+   "line": "L42"
+  },
+  {
+   "w": "of",
+   "start": 124.882,
+   "end": 125.04,
+   "line": "L42"
+  },
+  {
+   "w": "them",
+   "start": 125.04,
+   "end": 125.252,
+   "line": "L42"
+  },
+  {
+   "w": "wanted",
+   "start": 125.252,
+   "end": 125.551,
+   "line": "L42"
+  },
+  {
+   "w": "to",
+   "start": 125.551,
+   "end": 125.69,
+   "line": "L42"
+  },
+  {
+   "w": "go",
+   "start": 125.69,
+   "end": 125.832,
+   "line": "L42"
+  },
+  {
+   "w": "home.",
+   "start": 125.832,
+   "end": 126.31,
+   "line": "L42"
+  }
+ ],
+ "words_fixed": "ec8b495a8d3c"
+}

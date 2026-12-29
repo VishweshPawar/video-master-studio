@@ -1,0 +1,674 @@
+{
+ "L01": [
+  {
+   "src": "takes_jars/L01_x1.wav",
+   "wer": 0.0,
+   "dur": 3.04,
+   "wps": 2.9605263157894735,
+   "f0": 117.16451469710408,
+   "sd": 5.161251859892682,
+   "range": 16.25,
+   "at": [
+    0.0,
+    3.37
+   ],
+   "heard": "in this town you borrow a power every morning"
+  }
+ ],
+ "L02": [
+  {
+   "src": "takes_jars/L02_x1.wav",
+   "wer": 0.0,
+   "dur": 3.15,
+   "wps": 3.8095238095238098,
+   "f0": 136.54258532040507,
+   "sd": 2.7935802160736865,
+   "range": 7.824999999999999,
+   "at": [
+    3.35,
+    6.92
+   ],
+   "heard": "keep it past the last bell and the collectors come for you"
+  }
+ ],
+ "L03": [
+  {
+   "src": "takes_jars/L03_x1.wav",
+   "wer": 0.0,
+   "dur": 1.73,
+   "wps": 2.3121387283236996,
+   "f0": 94.61745688474217,
+   "sd": 0.9170716483259447,
+   "range": 2.584999999999999,
+   "at": [
+    6.9,
+    9.32
+   ],
+   "heard": "tonight i kept mine"
+  }
+ ],
+ "L04": [
+  {
+   "src": "takes_jars/L04_x1.wav",
+   "wer": 0.0,
+   "dur": 1.07,
+   "wps": 2.803738317757009,
+   "f0": 176.58892771895768,
+   "sd": 4.022719851046056,
+   "range": 11.165,
+   "at": [
+    9.31,
+    10.76
+   ],
+   "heard": "my name's dax"
+  }
+ ],
+ "L05": [
+  {
+   "src": "takes_jars/L05_x1.wav",
+   "wer": 0.0,
+   "dur": 4.99,
+   "wps": 4.408817635270541,
+   "f0": 121.9969395672486,
+   "sd": 4.1785943956925875,
+   "range": 15.149999999999995,
+   "at": [
+    10.74,
+    16.19
+   ],
+   "heard": "there are forty jars in the tower and a lot more than forty of us so you have to get up early"
+  }
+ ],
+ "L06": [
+  {
+   "src": "takes_jars/L06_x1.wav",
+   "wer": 0.0,
+   "dur": 1.73,
+   "wps": 2.3121387283236996,
+   "f0": 100.2453759613584,
+   "sd": 4.7100291931154725,
+   "range": 15.014999999999997,
+   "at": [
+    16.17,
+    18.21
+   ],
+   "heard": "monday i was strong"
+  }
+ ],
+ "L07": [
+  {
+   "src": "takes_jars/L07_x1.wav",
+   "wer": 0.0,
+   "dur": 2.42,
+   "wps": 2.8925619834710745,
+   "f0": 138.52806521170294,
+   "sd": 3.3432307948347253,
+   "range": 11.290000000000006,
+   "at": [
+    18.18,
+    20.93
+   ],
+   "heard": "tuesday i jumped over my own house"
+  }
+ ],
+ "L08": [
+  {
+   "src": "takes_jars/L08_x1.wav",
+   "wer": 0.0,
+   "dur": 3.69,
+   "wps": 3.252032520325203,
+   "f0": 140.13768379557115,
+   "sd": 4.877458070740733,
+   "range": 14.639999999999997,
+   "at": [
+    20.91,
+    25.16
+   ],
+   "heard": "wednesday i got super smell and we live next to a goat"
+  }
+ ],
+ "L09": [
+  {
+   "src": "takes_jars/L09_x1.wav",
+   "wer": 0.0,
+   "dur": 1.8,
+   "wps": 3.333333333333333,
+   "f0": 123.05906818609381,
+   "sd": 5.094750060071954,
+   "range": 16.200000000000003,
+   "at": [
+    25.14,
+    27.31
+   ],
+   "heard": "but some kids never line up"
+  }
+ ],
+ "L10": [
+  {
+   "src": "takes_jars/L10_x1.wav",
+   "wer": 0.13333333333333333,
+   "dur": 4.57,
+   "wps": 3.282275711159737,
+   "f0": 135.36407982952485,
+   "sd": 1.827909775869233,
+   "range": 6.100000000000001,
+   "at": [
+    27.27,
+    32.29
+   ],
+   "heard": "one night they fall asleep and they don't wake up we call it thequiet"
+  }
+ ],
+ "L11": [
+  {
+   "src": "takes_jars/L11_x1.wav",
+   "wer": 0.1111111111111111,
+   "dur": 2.58,
+   "wps": 3.488372093023256,
+   "f0": 125.93543755509934,
+   "sd": 4.480520218985331,
+   "range": 14.584999999999997,
+   "at": [
+    32.27,
+    35.14
+   ],
+   "heard": "my little sister posey has had it since spring"
+  }
+ ],
+ "L12": [
+  {
+   "src": "takes_jars/L12_x1.wav",
+   "wer": 0.2,
+   "dur": 1.58,
+   "wps": 3.1645569620253164,
+   "f0": 151.9410423129619,
+   "sd": 6.609634783406152,
+   "range": 18.119999999999997,
+   "at": [
+    35.12,
+    37.3
+   ],
+   "heard": "fory kids have it now"
+  }
+ ],
+ "L13": [
+  {
+   "src": "takes_jars/L13_x1.wav",
+   "wer": 0.0,
+   "dur": 3.36,
+   "wps": 3.869047619047619,
+   "f0": 136.93693467412865,
+   "sd": 3.6970412015818503,
+   "range": 12.375000000000002,
+   "at": [
+    37.28,
+    40.97
+   ],
+   "heard": "this morning i got a jar from the very back of the shelf"
+  }
+ ],
+ "L14": [
+  {
+   "src": "takes_jars/L14_x1.wav",
+   "wer": 0.0,
+   "dur": 3.67,
+   "wps": 2.7247956403269757,
+   "f0": 128.5068226458765,
+   "sd": 3.4753080568440833,
+   "range": 11.33999999999999,
+   "at": [
+    40.95,
+    44.93
+   ],
+   "heard": "inside was one small yellow light and it was humming"
+  }
+ ],
+ "L15": [
+  {
+   "src": "takes_jars/L15_x1.wav",
+   "wer": 0.2,
+   "dur": 3.07,
+   "wps": 1.6286644951140066,
+   "f0": 126.29915234996876,
+   "sd": 5.3730151970464695,
+   "range": 16.24,
+   "at": [
+    44.91,
+    48.4
+   ],
+   "heard": "th notes up up down"
+  }
+ ],
+ "L16": [
+  {
+   "src": "takes_jars/L16_x1.wav",
+   "wer": 0.0,
+   "dur": 3.12,
+   "wps": 3.205128205128205,
+   "f0": 164.26414863182578,
+   "sd": 5.138271838707833,
+   "range": 17.975,
+   "at": [
+    48.38,
+    51.87
+   ],
+   "heard": "i knew that tune i just couldn't remember from where"
+  }
+ ],
+ "L17": [
+  {
+   "src": "takes_jars/L17_x1.wav",
+   "wer": 0.05555555555555555,
+   "dur": 6.46,
+   "wps": 2.7863777089783284,
+   "f0": 114.81817052540308,
+   "sd": 4.382012221174165,
+   "range": 14.770000000000001,
+   "at": [
+    51.85,
+    58.83
+   ],
+   "heard": "all day it pulled my hand le at the bakery right at the bridge always toward my house"
+  }
+ ],
+ "L18": [
+  {
+   "src": "takes_jars/L18_x1.wav",
+   "wer": 0.0,
+   "dur": 4.01,
+   "wps": 3.491271820448878,
+   "f0": 126.29915234996876,
+   "sd": 3.3646853311488014,
+   "range": 11.4,
+   "at": [
+    58.79,
+    63.16
+   ],
+   "heard": "then the last bell rang and everyone lined up to hand their jars back"
+  }
+ ],
+ "L19": [
+  {
+   "src": "takes_jars/L19_x1.wav",
+   "wer": 0.0,
+   "dur": 1.56,
+   "wps": 3.846153846153846,
+   "f0": 111.22735333873828,
+   "sd": 3.3226956108631103,
+   "range": 11.125,
+   "at": [
+    63.15,
+    65.09
+   ],
+   "heard": "the keeper held out her hand"
+  }
+ ],
+ "L20": [
+  {
+   "src": "takes_jars/L20_x1.wav",
+   "wer": 0.0,
+   "dur": 1.18,
+   "wps": 3.3898305084745766,
+   "f0": 168.58914210463126,
+   "sd": 3.3915806899339853,
+   "range": 8.839999999999998,
+   "at": [
+    65.07,
+    66.59
+   ],
+   "heard": "give it back dax"
+  }
+ ],
+ "L21": [
+  {
+   "src": "takes_jars/L21_x1.wav",
+   "wer": 0.0,
+   "dur": 3.62,
+   "wps": 3.314917127071823,
+   "f0": 123.41447572356749,
+   "sd": 2.675982137788069,
+   "range": 8.139999999999999,
+   "at": [
+    66.55,
+    70.61
+   ],
+   "heard": "but the light crawled up my sleeve and hid so i ran"
+  }
+ ],
+ "L22": [
+  {
+   "src": "takes_jars/L22_x1.wav",
+   "wer": 0.0,
+   "dur": 6.33,
+   "wps": 3.3175355450236967,
+   "f0": 154.59692495035372,
+   "sd": 2.1442307855325904,
+   "range": 6.285,
+   "at": [
+    70.59,
+    77.16
+   ],
+   "heard": "collectors never have to give their powers back one came straight through a wall one was already on the next roof"
+  }
+ ],
+ "L23": [
+  {
+   "src": "takes_jars/L23_x1.wav",
+   "wer": 0.0,
+   "dur": 1.22,
+   "wps": 4.918032786885246,
+   "f0": 128.87903887107882,
+   "sd": 4.6074387363462215,
+   "range": 15.275000000000002,
+   "at": [
+    77.13,
+    78.69
+   ],
+   "heard": "and i had a night light"
+  }
+ ],
+ "L24": [
+  {
+   "src": "takes_jars/L24_x1.wav",
+   "wer": 0.0,
+   "dur": 4.76,
+   "wps": 3.5714285714285716,
+   "f0": 143.41324688128702,
+   "sd": 2.8641788972131033,
+   "range": 9.749999999999993,
+   "at": [
+    78.67,
+    83.52
+   ],
+   "heard": "so i asked every lamp on the street for a favor they all went out at once"
+  }
+ ],
+ "L25": [
+  {
+   "src": "takes_jars/L25_x1.wav",
+   "wer": 0.0,
+   "dur": 1.65,
+   "wps": 3.0303030303030303,
+   "f0": 243.99387913449723,
+   "sd": 2.0692947998915314,
+   "range": 6.34,
+   "at": [
+    83.5,
+    85.66
+   ],
+   "heard": "ow that was my foot"
+  }
+ ],
+ "L26": [
+  {
+   "src": "takes_jars/L26_x1.wav",
+   "wer": 0.08333333333333333,
+   "dur": 3.88,
+   "wps": 3.0927835051546393,
+   "f0": 124.84848285663055,
+   "sd": 3.837657774807243,
+   "range": 13.02,
+   "at": [
+    85.63,
+    89.84
+   ],
+   "heard": "i followed the light home up the stairs right to posey's bed"
+  }
+ ],
+ "L27": [
+  {
+   "src": "takes_jars/L27_x1.wav",
+   "wer": 0.0,
+   "dur": 3.16,
+   "wps": 1.8987341772151898,
+   "f0": 129.25341132293823,
+   "sd": 4.799896917295897,
+   "range": 15.645000000000001,
+   "at": [
+    89.82,
+    93.25
+   ],
+   "heard": "it hummed again up up down"
+  }
+ ],
+ "L28": [
+  {
+   "src": "takes_jars/L28_x1.wav",
+   "wer": 0.07142857142857142,
+   "dur": 4.33,
+   "wps": 3.233256351039261,
+   "f0": 151.50348430874052,
+   "sd": 3.2089520777817793,
+   "range": 10.734999999999996,
+   "at": [
+    93.21,
+    98.1
+   ],
+   "heard": "and then i remembered that's the song posey hums when she brushes her teeth"
+  }
+ ],
+ "L29": [
+  {
+   "src": "takes_jars/L29_x1.wav",
+   "wer": 0.2,
+   "dur": 3.01,
+   "wps": 1.6611295681063125,
+   "f0": 129.62562754814059,
+   "sd": 4.582263857521626,
+   "range": 15.379999999999994,
+   "at": [
+    98.08,
+    101.33
+   ],
+   "heard": "fortty jars forty sleeping kids"
+  }
+ ],
+ "L30": [
+  {
+   "src": "takes_jars/L30_x1.wav",
+   "wer": 0.0,
+   "dur": 2.69,
+   "wps": 2.9739776951672865,
+   "f0": 138.52806521170294,
+   "sd": 5.123352054084222,
+   "range": 16.419999999999995,
+   "at": [
+    101.31,
+    104.54
+   ],
+   "heard": "the tower doesn't make powers it takes them"
+  }
+ ],
+ "L31": [
+  {
+   "src": "takes_jars/L31_x1.wav",
+   "wer": 0.0,
+   "dur": 2.83,
+   "wps": 2.8268551236749118,
+   "f0": 127.76667781088264,
+   "sd": 4.209800070687524,
+   "range": 16.86,
+   "at": [
+    104.51,
+    107.87
+   ],
+   "heard": "the door opened the keeper wasn't even angry"
+  }
+ ],
+ "L32": [
+  {
+   "src": "takes_jars/L32_x1.wav",
+   "wer": 0.0,
+   "dur": 4.95,
+   "wps": 2.8282828282828283,
+   "f0": 157.29923159850802,
+   "sd": 3.4989301919362967,
+   "range": 12.320000000000004,
+   "at": [
+    107.85,
+    113.03
+   ],
+   "heard": "one child sleeps and a whole town gets to fly that's a fair price"
+  }
+ ],
+ "L33": [
+  {
+   "src": "takes_jars/L33_x1.wav",
+   "wer": 0.0,
+   "dur": 1.05,
+   "wps": 4.761904761904762,
+   "f0": 146.76537262479704,
+   "sd": 3.5268426000496675,
+   "range": 10.800000000000002,
+   "at": [
+    112.99,
+    114.63
+   ],
+   "heard": "did you ever ask her"
+  }
+ ],
+ "L34": [
+  {
+   "src": "takes_jars/L34_x1.wav",
+   "wer": 0.14285714285714285,
+   "dur": 1.97,
+   "wps": 3.553299492385787,
+   "f0": 144.66665658075277,
+   "sd": 4.660613025719922,
+   "range": 13.649999999999999,
+   "at": [
+    114.61,
+    117.07
+   ],
+   "heard": "you know the rule g it back"
+  }
+ ],
+ "L35": [
+  {
+   "src": "takes_jars/L35_x1.wav",
+   "wer": 0.0,
+   "dur": 2.59,
+   "wps": 3.8610038610038613,
+   "f0": 130.75526361962497,
+   "sd": 1.3793067986847458,
+   "range": 4.205000000000005,
+   "at": [
+    117.05,
+    119.95
+   ],
+   "heard": "so i gave it back just not to the keeper"
+  }
+ ],
+ "L36": [
+  {
+   "src": "takes_jars/L36_x1.wav",
+   "wer": 0.14285714285714285,
+   "dur": 1.87,
+   "wps": 3.7433155080213902,
+   "f0": 111.22735333873828,
+   "sd": 4.745382597852358,
+   "range": 16.72,
+   "at": [
+    119.91,
+    122.2
+   ],
+   "heard": "i put the light in posey's hand"
+  }
+ ],
+ "L37": [
+  {
+   "src": "takes_jars/L37_x1.wav",
+   "wer": 0.0,
+   "dur": 1.79,
+   "wps": 2.793296089385475,
+   "f0": 125.21010280843024,
+   "sd": 3.926093764150057,
+   "range": 13.919999999999998,
+   "at": [
+    122.18,
+    124.28
+   ],
+   "heard": "for a second nothing happened"
+  }
+ ],
+ "L38": [
+  {
+   "src": "takes_jars/L38_x1.wav",
+   "wer": 0.07692307692307693,
+   "dur": 4.62,
+   "wps": 2.813852813852814,
+   "f0": 133.03860595958074,
+   "sd": 3.2404920457488524,
+   "range": 11.770000000000005,
+   "at": [
+    124.26,
+    129.4
+   ],
+   "heard": "then posey opened her eyes and every window in our house turned gold"
+  }
+ ],
+ "L39": [
+  {
+   "src": "takes_jars/L39_x1.wav",
+   "wer": 0.0,
+   "dur": 2.79,
+   "wps": 3.225806451612903,
+   "f0": 189.23491376948436,
+   "sd": 7.754036246800551,
+   "range": 22.999999999999993,
+   "at": [
+    129.38,
+    132.63
+   ],
+   "heard": "dax why is there a lady in my room"
+  }
+ ],
+ "L40": [
+  {
+   "src": "takes_jars/L40_x1.wav",
+   "wer": 0.0,
+   "dur": 4.56,
+   "wps": 2.6315789473684212,
+   "f0": 127.03079589645196,
+   "sd": 4.434039835317931,
+   "range": 15.959999999999999,
+   "at": [
+    132.59,
+    137.51
+   ],
+   "heard": "then we heard glass crack far away the whole tower was humming"
+  }
+ ],
+ "L41": [
+  {
+   "src": "takes_jars/L41_x1.wav",
+   "wer": 0.0,
+   "dur": 3.46,
+   "wps": 2.023121387283237,
+   "f0": 140.5435884673778,
+   "sd": 5.005357055983616,
+   "range": 17.035000000000004,
+   "at": [
+    137.49,
+    141.18
+   ],
+   "heard": "thirty nine jars thirty nine different songs"
+  }
+ ],
+ "L42": [
+  {
+   "src": "takes_jars/L42_x1.wav",
+   "wer": 0.0,
+   "dur": 2.48,
+   "wps": 3.629032258064516,
+   "f0": 116.48775344855382,
+   "sd": 4.732776335302567,
+   "range": 16.820000000000004,
+   "at": [
+    141.16,
+    143.73
+   ],
+   "heard": "and every one of them wanted to go home"
+  }
+ ]
+}

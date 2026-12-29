@@ -1,0 +1,301 @@
+{
+ "note": "Checked by tools/assets.py. Never replace a file silently.",
+ "assets": [
+  {
+   "name": "Nine: voice recording",
+   "version": "27 Dec 2026",
+   "purpose": "the acted story for \"Nine Mountains\" as delivered by the owner",
+   "files": [
+    "studio/voice/takes_adam/full.mp3"
+   ],
+   "licence": "ElevenLabs, voice \"Adam - Dominant, Firm\", model v4; plan at the time of recording not known",
+   "needed_by": "videos/nine-mountains",
+   "restore": "git history, or the owner's ElevenLabs history",
+   "warning": "The connected ElevenLabs account was on the FREE plan on 27 Dec 2026. Free-plan speech may not be used in a video that earns money, also not after an upgrade. Clear this before a paid upload, otherwise record again on a paid plan.",
+   "sha256": {
+    "studio/voice/takes_adam/full.mp3": "df35221723631ca4615242aad5a039acd0ed9fac0cb86d6aaab6c2d6605fdd70"
+   },
+   "history": [
+    "2026-12-27: first registration"
+   ]
+  },
+  {
+   "name": "Nine: finished lines",
+   "version": "27 Dec 2026",
+   "purpose": "the 30 lines as heard in the video, lossless backup",
+   "files": [
+    "videos/nine-mountains/voice/*.flac"
+   ],
+   "licence": "as the recording above",
+   "needed_by": "backup only",
+   "restore": "git history",
+   "sha256": {
+    "videos/nine-mountains/voice/L01.flac": "b03cf84e3a52409a61f44b613898df240875782dffc65652b0dd3289897d868f",
+    "videos/nine-mountains/voice/L02.flac": "f7f71caecf8d91c25f1c987fb9b33665c62e22ca7e8cd85556bf19e22bba4d42",
+    "videos/nine-mountains/voice/L03.flac": "1e5bdfad0943571dd6f9144e63234b0db6f3ad0d9b1af367d38349582fbc2e38",
+    "videos/nine-mountains/voice/L04.flac": "750e2e5c3810d4a6cc166dcc47191a5b07fe1491cbd125f8dec8f9b7413f9449",
+    "videos/nine-mountains/voice/L05.flac": "a2a41fc2feab5168040cca962353a837324eda3f7479df2b9ef37e65e721721c",
+    "videos/nine-mountains/voice/L06.flac": "2dde5429d20c9004d812a1d2d5b4a3dd0beeafdd7a55a5d0816ee46e1cac3160",
+    "videos/nine-mountains/voice/L07.flac": "11cebed695b8fca33943e627471ec0e61fcaa60e7b9104dc4e921cd9e40cb885",
+    "videos/nine-mountains/voice/L08.flac": "f72913b370e6fa5c8e9e4d7a94567a239bf575c87d37bbbb8b9fe8e2efe6b27d",
+    "videos/nine-mountains/voice/L09.flac": "c86bad58b45002c92c746734ac9d7085dd6125a008a04658cea80b5d568bd6eb",
+    "videos/nine-mountains/voice/L10.flac": "34ae52043a3835bbfa84d0689332a97c6e2b5de610934f157f2999ec57d40b10",
+    "videos/nine-mountains/voice/L11.flac": "a3c86a8897a556323896e95a45dc1c709bb97e416ba856633f26acb429b675a3",
+    "videos/nine-mountains/voice/L12.flac": "d28e37a4be106b73c1c94d5b426af63ee12984c38b4d6656756ae26bda04f8d6",
+    "videos/nine-mountains/voice/L13.flac": "e5a08f486b787599e0b82e05cde25a9d33d6894f502c9df099daa309266b7f2c",
+    "videos/nine-mountains/voice/L14.flac": "8f241e657df11d1cdacee4cb2c5fece88e5b4f76bcc923e809d4987ac466be5a",
+    "videos/nine-mountains/voice/L15.flac": "b139d99bb3915d8f0ce85e6e64d0e7921261f5d37e3e313cbd1dae0bb126912d",
+    "videos/nine-mountains/voice/L16.flac": "756ebe71d0b5abc94928278f3517f610d8eebfb8669c5b95a27d46c222122b73",
+    "videos/nine-mountains/voice/L17.flac": "bce7f9deb252491fd4ebf3609a25d16b152b3ffa68619c6a993fbc30b9f7d904",
+    "videos/nine-mountains/voice/L18.flac": "b14d404f6c5a71222fa5bf18f2c6df0e2f563479c3a30cdbd9772b070140c85a",
+    "videos/nine-mountains/voice/L19.flac": "d1362b86483fac009cb87de310690bce5fe4b183a574750bbe305967f5f9b87e",
+    "videos/nine-mountains/voice/L20.flac": "42e277b8394fa9d925cabcf1da5c0d4a430b24d0aa88fb71414720b138e5c28a",
+    "videos/nine-mountains/voice/L21.flac": "ff36e09ed50aa82e90d0580ae90904ec2b84b4742aca700537f2f705b4b0316f",
+    "videos/nine-mountains/voice/L22.flac": "77b6ae161f23e4b2df4cd8fd21739bf56955009af7bd9918b80464593b4c704b",
+    "videos/nine-mountains/voice/L23.flac": "b5444d24a06e4ec2ce83c0c91baef6779ba1d869b40372f7b43a5136255efedd",
+    "videos/nine-mountains/voice/L24.flac": "3c577a0d38948d676faf3da6851c7624b3333fe131252b52de954c14932e87f2",
+    "videos/nine-mountains/voice/L25.flac": "7c30b0990e619cadd742e1ad3ee5b317782fd81fe96de3f59741d698ad88aa64",
+    "videos/nine-mountains/voice/L26.flac": "0b0f7e3559035282d435be970261b7de18c91b0668137eab9124e15ddd67711f",
+    "videos/nine-mountains/voice/L27.flac": "cf2432515acfb39764099afa0e6fc5832b6b910b44f5c64b7d2892ed0576399a",
+    "videos/nine-mountains/voice/L28.flac": "d65de1ec66a2f072c943ca574f8685e10ea42ec788c438efdbfb737e5f5df144",
+    "videos/nine-mountains/voice/L29.flac": "d3f546d9840057e5c2433cb5386df1a4b81f1b04d15b19d5536f39d06f331686",
+    "videos/nine-mountains/voice/L30.flac": "1d88dac813d652e9707860005c7f09eee34a9ea990b90792a9e5d068f757caf4"
+   },
+   "history": [
+    "2026-12-27: first registration"
+   ]
+  },
+  {
+   "name": "Voice samples of our own characters",
+   "version": "26-27 Dec 2026",
+   "purpose": "designed voices (benchmark, Shorter, first Nine test)",
+   "files": [
+    "studio/voice/refs/*.wav"
+   ],
+   "licence": "made here with Qwen3-TTS (Apache 2.0) from text descriptions; no real person",
+   "needed_by": "benchmark, tests, Shorter",
+   "restore": "git history; new ones: studio/voice/setup_local_voices.sh",
+   "sha256": {
+    "studio/voice/refs/dad_anchor.wav": "6af65a6a5c012e1c451e08a288ebb5564df2c031ab3ed27edc88637ee11428b5",
+    "studio/voice/refs/fastC.wav": "033809cdc6d5827ec182c6f538975de23532af296735859fb35773c7c33477b9",
+    "studio/voice/refs/fastE.wav": "c56d9480695f8c03883c13ac162cadb02c03c2f1fcbde1c27b94e47abd2ff5c6",
+    "studio/voice/refs/girl_anchor.wav": "d25d19c6a955ec0f6ec1cfb8af3759cc02e2f89386713a2c6e3d636b88d661c7",
+    "studio/voice/refs/grandma_anchor.wav": "7185b0364853704c296f58d9a27913b56fad14dbd0c79619d7ca41e87464ee15",
+    "studio/voice/refs/mayor_anchor.wav": "7b51c0adb6dd727d041b32bd4e0a417d187995103ade577bb0016b3bbd3f9ec3",
+    "studio/voice/refs/milo_anchor.wav": "600300c6b5bb40e637ae0764186bbc37a90ddd7534023e83826c07df061e41e2",
+    "studio/voice/refs/nine_L29_line.wav": "13452af3e86a100425349a8e50f0284751a89c87283bfcbd12c7c342825421a3",
+    "studio/voice/refs/nine_crumb_anchor.wav": "1aba4346547815a0a6fc9bc5502bb0533a2f807d904a38f1e131670fafad0c62",
+    "studio/voice/refs/nine_etta_anchor.wav": "7f851e0897c8fe6ee3909335e88d423de835f40a2d3580d9cc74c954b4511cac",
+    "studio/voice/refs/nine_one_shhh.wav": "a674d6e3396bae9e8534830daaf7c69ecbfdcd1203ea08d9f22642f7568db49c",
+    "studio/voice/refs/pizza_anchor.wav": "a202bdc8f34f736636b0b2746ae402e1d6da1c6587b2cbab76a1a829b28efd82"
+   },
+   "history": [
+    "2026-12-27: first registration"
+   ]
+  },
+  {
+   "name": "Instrument notes and crowd",
+   "version": "MuseScore_General 0.2",
+   "purpose": "score and layers of effects",
+   "files": [
+    "studio/sound/assets/**/*.ogg",
+    "studio/sound/assets/**/*.flac"
+   ],
+   "licence": "MIT (MuseScore_General), crowd: Kokoro-82M (Apache 2.0). studio/sound/SOURCES.md",
+   "needed_by": "every soundtrack",
+   "restore": "git history",
+   "sha256": {
+    "studio/sound/assets/applause.ogg": "b10ea1038f6de2f31fc3769e148b6d49fd72d0c2ac9e70b71c754ef7b18f85c4",
+    "studio/sound/assets/bassoon.ogg": "3ed1386b16f4d782d0fb13b8e02fa7a0ffeac0ab0392f0bb66a655305024500f",
+    "studio/sound/assets/brush.ogg": "c6762159f6f5b471e9eaf45f68573a5b20aa5e6a92a8a4cfcc3b90773fdb4992",
+    "studio/sound/assets/celesta.ogg": "a8d37648652ff9b9fc68994562edf64aa61fe795a68f30d4075bedfff225b3aa",
+    "studio/sound/assets/choir.ogg": "4ea8bbb17916d4b8f71e565207c815a35afd78b30288bcd46c121f22e79b1550",
+    "studio/sound/assets/clarinet.ogg": "798122c64e44e6b490ace1f68ff706fed2c342e65cc61b2d073657942603901a",
+    "studio/sound/assets/contrabass.ogg": "c41dde07a4d0ccf86c4f78e81ac4c31f4b9445aa40e3f8642d52803e1171aad1",
+    "studio/sound/assets/crowdsrc/cheer_00.ogg": "2593038eba214d351cc7a7bbb8cac7efa41a0e11aa8b1971e835d59c4e9dc789",
+    "studio/sound/assets/crowdsrc/cheer_01.ogg": "c6732d6d85714867a9d057a2e85eb3d6da682c1be3160793783c30c98aa61c41",
+    "studio/sound/assets/crowdsrc/cheer_02.ogg": "5a078f59e68db294b9b10c6743cb60e66fb57a3b56a8aedddc98668cf8130491",
+    "studio/sound/assets/crowdsrc/cheer_03.ogg": "22c3e93bd3373365bc0cf83ac17fad31399c48645b4261cccdcb44e57e0aedb0",
+    "studio/sound/assets/crowdsrc/cheer_04.ogg": "1c6e1d98d55ec17633692c2f6fb5c0e172cd2e1cede9626d28df6da237ff3fbd",
+    "studio/sound/assets/crowdsrc/cheer_05.ogg": "a07700a27f4fd600fe880be27fe5861f57d547518ad612804a46d63bb88b31be",
+    "studio/sound/assets/crowdsrc/cheer_06.ogg": "1f25d452c2df1761b0dcb3e2d86d9dab3fd79360a9cedca32e53be80faf1cb9d",
+    "studio/sound/assets/crowdsrc/cheer_07.ogg": "087f754b36a6969d848db5fc465235c7985ad82bd384220071d9a400e04e99e2",
+    "studio/sound/assets/crowdsrc/cheer_08.ogg": "b3f742a7b462b936d96d0fa51d5ce6b242efc9f5b51fee299d64f1d7a641f22f",
+    "studio/sound/assets/crowdsrc/cheer_09.ogg": "a5817bffe841381b53a04d456a2c9e8075553266861682ce1772693aa189b9fb",
+    "studio/sound/assets/crowdsrc/cheer_10.ogg": "42163f0378e1191e5162470cbfe019a3d973868fb3f593f77afc72e40572e447",
+    "studio/sound/assets/crowdsrc/cheer_11.ogg": "882c63f72c228fda551232f1f343647ed7a32fad37d26b9b502c20b8d3feeec0",
+    "studio/sound/assets/crowdsrc/cheer_12.ogg": "e6bcf1f25fb0257788422d69b6e4d01457fae632fd2184b045113a6f6d2d5299",
+    "studio/sound/assets/crowdsrc/cheer_13.ogg": "a1001403842882194bfd25dac0a390e5b032409834d6ae54cbf29b104ebf776b",
+    "studio/sound/assets/crowdsrc/cheer_14.ogg": "2375473268cb694a3b4d6a693b692cc5d72fe6cd3db18dd55bacad65206294c5",
+    "studio/sound/assets/crowdsrc/cheer_15.ogg": "fe006424df885f8a13924b8101891633787ec7e8d8b83a0d4c6344f8b4ee63a2",
+    "studio/sound/assets/crowdsrc/cheer_16.ogg": "852a34af410c93be24c8ee8cdd1bed37f3a3dbebd40ea4195d191700687e2849",
+    "studio/sound/assets/crowdsrc/cheer_17.ogg": "9d900b9ab520ebe0a9661d69e82b7dba9cfc33b4c55743427f6ed37e81c1f800",
+    "studio/sound/assets/crowdsrc/gasp_00.ogg": "2687251ca4356bf2afa884cff9cd7c1755b55a5097280a544150c3ecf3f0b300",
+    "studio/sound/assets/crowdsrc/gasp_01.ogg": "48bcca79388413164f7e9f4341184f13790111ea538ff86ff173cff3de4350f2",
+    "studio/sound/assets/crowdsrc/gasp_02.ogg": "9a2bc2040c581e2562b3d14bdca981f22caa61a327a53023f339a91378414107",
+    "studio/sound/assets/crowdsrc/gasp_03.ogg": "784f03d232852070859b779b27748bdbad83cad2fdc4ce1e5ce6de259a24934e",
+    "studio/sound/assets/crowdsrc/gasp_04.ogg": "1eb7303d17aa5e0b2dfff76dc9aedafba84bd750b1b34fa08023e56993897ddd",
+    "studio/sound/assets/crowdsrc/gasp_05.ogg": "f4673f663e6c8956418f3d7a7ddd15c0e23125eb5d59cb916b2f93343e5cc6d0",
+    "studio/sound/assets/crowdsrc/gasp_06.ogg": "8aad64cc54c207cc83d4f62c5d8e53ed9da042cad9e08b048e62b2a5e3b72b33",
+    "studio/sound/assets/crowdsrc/gasp_07.ogg": "44ae21fc99dcaf317cb1e263f6f4b2af45726c334d439143b2a41a1bca0ffbba",
+    "studio/sound/assets/crowdsrc/gasp_08.ogg": "fea23a6cc629744a43a897202b7892adc946cb5c5ac8aca16a16b5b78514b239",
+    "studio/sound/assets/crowdsrc/gasp_09.ogg": "14014df1f29a18567af0fc269d88a53eff5565b006ade72437e3648939fad2fc",
+    "studio/sound/assets/crowdsrc/gasp_10.ogg": "bd8bd785aa31339944e39956b7c8b075f55c808deb9fb99ef32076c35c622a8a",
+    "studio/sound/assets/crowdsrc/gasp_11.ogg": "271a9d4fc040a6f1ca79072250ff6cd76826e6f6678f59bd19bab37ebeb0d3d0",
+    "studio/sound/assets/crowdsrc/gasp_12.ogg": "b37136f919876a51f8c467bcd0f05ce41bff9fba21aad3c5393c37b39a0857dc",
+    "studio/sound/assets/crowdsrc/gasp_13.ogg": "336bdccf4b27691a1a2952b13466d874133ecd4ff92f9ab4ded2666de03e921b",
+    "studio/sound/assets/crowdsrc/gasp_14.ogg": "a37cd6c93f5c65d66b72371c38634e099bba9e0fe4a03e7f9a3d2d806c92b418",
+    "studio/sound/assets/crowdsrc/gasp_15.ogg": "7dc11856093fdf87d98ff41bfe30747a1d013277e32e1420d7f33cd4be1347f1",
+    "studio/sound/assets/crowdsrc/walla_00.ogg": "6fc31c6ec00027745dbdc56f0cfbe5ff72321db41c27e0592f3285de40a7e28e",
+    "studio/sound/assets/crowdsrc/walla_01.ogg": "8734d28a6eb5b842ed38144b38f533e398b67ee43c4034c3d41909ee63188fb2",
+    "studio/sound/assets/crowdsrc/walla_02.ogg": "1b5309e20bedda0a1d1baf4a85b1fbea3e07ddbaf231c1ff2dc5cd4701f7d986",
+    "studio/sound/assets/crowdsrc/walla_03.ogg": "27ede473156e775226167b513ef0f72fb58a421a5bfc0960a3b3ee7fcd607d3c",
+    "studio/sound/assets/crowdsrc/walla_04.ogg": "2b17656d15a9f2c6a9c760aa29d0c0135b8c9f7129cd06f0fde9b3738a0ae197",
+    "studio/sound/assets/crowdsrc/walla_05.ogg": "e729772fcfd50ae9345b32256174a4d392220089ea2b5d3667ffd772574243c1",
+    "studio/sound/assets/crowdsrc/walla_06.ogg": "07f1c835d6473f439686215d3e98343f95d495b8a019421978b5b0cd61034d8f",
+    "studio/sound/assets/crowdsrc/walla_07.ogg": "379d62960ddf7a5d53f61db7a5ea4a8cbe837c31cfa272d6813e16cae5dd49b5",
+    "studio/sound/assets/crowdsrc/walla_08.ogg": "16898f186ee7d251096fd71218486d9455b55a072fdfb6605c3c20aae3236f0d",
+    "studio/sound/assets/crowdsrc/walla_09.ogg": "21df270bef4ade16ca68ea16f5be51abb06a0fb648de1e0c8cdbaf3709b844ec",
+    "studio/sound/assets/crowdsrc/walla_10.ogg": "8dea558445ed75f1af5585a019b96bbc9e1ac07473493c201382719705f808e4",
+    "studio/sound/assets/crowdsrc/walla_11.ogg": "3b650ba3714faee975dbed0fcbf7e00d8a4ba097b85191fab2ce4bce36301562",
+    "studio/sound/assets/crowdsrc/walla_12.ogg": "775cc938d0f8dcea7ed7187e16334e93eb1d2fcc5ef0e5de01224e57b4754e88",
+    "studio/sound/assets/crowdsrc/walla_13.ogg": "df9c3de6171f14d3a632d8701c03ac4a89906e1b08276507732bfa6d5eafcdb4",
+    "studio/sound/assets/flute.ogg": "35599d564f0811cf39e92a11ffb23f86f3af6d03cff5522e7f24c826513e7b2b",
+    "studio/sound/assets/glock.ogg": "7d49b56978aef1ba0ee7e8ce88bf8487d7fb0fb96ff1c4846043b355f9b9b549",
+    "studio/sound/assets/harp.ogg": "2f073305c8269fa577fd5fe5c0427dc65631037a902398c1a144d1f89b1ec8e7",
+    "studio/sound/assets/horns.ogg": "be169f2df6d43d011206cf07ceef3ffafc55c114eef962c4cfbb5a9afa2356ab",
+    "studio/sound/assets/kit.ogg": "b81724edb9d7b2921d7b7c9acac4cbb8620a8ac3e628566bbbb8afa97ba05d80",
+    "studio/sound/assets/marimba.ogg": "8f864e56e46d9a018ed05b3f0caf7743f86b1563c5116cdc2dd45beb1b6ed3bd",
+    "studio/sound/assets/orchkit.ogg": "ee8797b3736b05d88ec2fd1bee0a7eeae4f08f7329c409d03a8c42b96e841f2d",
+    "studio/sound/assets/piano.ogg": "1e4bc156d1383381b3b8c5c7d4fb0d24b83b22cffd9b0325dac9153747cae35a",
+    "studio/sound/assets/pizz.ogg": "5a41173683fa3b2e1cb77fad3deb915a91800acc5e02d85468b12fc8539c21c9",
+    "studio/sound/assets/revcym.ogg": "8dcf64509b3226f770a6f3e06312b3acd43115d7d4122de8b8275b03f4f790a4",
+    "studio/sound/assets/spicc.ogg": "519ca31b02d8ecfc3c8e463b18a24fca8b811b4b39d06fe159453e9eb2598a0a",
+    "studio/sound/assets/strings.ogg": "55591a63b11986adb161c6e1defefef70dc84bda20702dddb82dd67ebc7ccb7b",
+    "studio/sound/assets/taiko.ogg": "92a6a324e6cba77ebefd456d8b83dc07a4b306205ac2c6cb3d0cc87b2215a4f3",
+    "studio/sound/assets/temple.ogg": "0438b4c036c65a2eaa28aa02318e130b8c811364a8f2d7502864880a9aa6efd9",
+    "studio/sound/assets/timp.ogg": "e76487875bc62ccd8a703c0837b62fef4ebeab1d2d6ee6f6f5a48cc922ed5cd3",
+    "studio/sound/assets/trem.ogg": "db538036a3054fd00437bd20122c3e820605e3705c7ffe9656a34cd42f2af71d",
+    "studio/sound/assets/uke.ogg": "880785a6e08d2ae11ae2bbd872ca76e39cf871a804f3847f301192ca177aa66a",
+    "studio/sound/assets/woodblock.ogg": "caf7f3f16ad620a10a95df74716afb92db69f19095a0f8e3908053e3f602e92c",
+    "studio/sound/assets/xylo.ogg": "299d6fe17832e541a335802c9efc088c6fb38ceb75c0b443b11a10416791c505"
+   },
+   "history": [
+    "2026-12-27: first registration"
+   ]
+  },
+  {
+   "name": "Fonts",
+   "version": "2025",
+   "purpose": "captions and signs",
+   "files": [
+    "studio/engine/fonts/*.ttf"
+   ],
+   "licence": "SIL OFL 1.1 (texts beside the files)",
+   "needed_by": "every picture",
+   "restore": "git history, fonts.google.com",
+   "sha256": {
+    "studio/engine/fonts/Baloo2.ttf": "d47a6852548059b1db49a1319d06d499d546c3fa2237cf9eee9c43c8abb025c2",
+    "studio/engine/fonts/Fredoka.ttf": "2ba02e68b152868aef9ba28e24b3648c7d457fe6f25c761f2c2c53fb61a73fc8",
+    "studio/engine/fonts/Nunito.ttf": "bb55a5ca5c2042335b3991af27c4d0705d0ef41cac6164ac737fd8f2a1e85207"
+   },
+   "history": [
+    "2026-12-27: first registration"
+   ]
+  },
+  {
+   "name": "three.js",
+   "version": "r170",
+   "purpose": "3D library",
+   "files": [
+    "studio/engine/vendor/*"
+   ],
+   "licence": "MIT",
+   "needed_by": "every picture",
+   "restore": "git history, npm three@0.170",
+   "sha256": {
+    "studio/engine/vendor/LICENSE-claude-animation-skills.txt": "657b29541a91fe86079cfab018559d1c0bf6595ec30a5383f877f034928b21f7",
+    "studio/engine/vendor/LICENSE-three.txt": "4c40a1ef62450b857c3b2aaf294936304cd552d965fbcd9d32d4c5bcf4ba4454",
+    "studio/engine/vendor/three.module.min.js": "08fd7545d13d2c7fb65ab691530a802dafefd638596501854f267d0fb13c39e7"
+   },
+   "history": [
+    "2026-12-27: first registration"
+   ]
+  },
+  {
+   "name": "Approved pictures of the regression test",
+   "version": "3.0.0",
+   "purpose": "what the engine must still draw",
+   "files": [
+    "tests/baseline/**/*"
+   ],
+   "licence": "own work",
+   "needed_by": "tests",
+   "restore": "git history; new: tests/regress.py --accept",
+   "sha256": {
+    "tests/baseline/bench/B01_0.50.jpg": "1b9e9d761af839d4a844e9e4e41855bf04e1a9afca1f0224a6bb8fc8744df34d",
+    "tests/baseline/bench/B02_1.40.jpg": "77b21222d764b85632f7886883afc4d9d1b193c6c2e61d787b9c616835920b01",
+    "tests/baseline/bench/B02_2.60.jpg": "553a2e984c21c40b68b89dfcec520cc2a9c0bcd046f3da0cebd9578540fda19a",
+    "tests/baseline/bench/B03_4.20.jpg": "f5e7477cee5fe90af438f91cfb273d0c465be542e791bfd0bd6614c1f7a031d4",
+    "tests/baseline/bench/B03_6.70.jpg": "2e149b0c4ff0a6193b9b3efab0d1280f9e27912705410812118b24636ff44ad4",
+    "tests/baseline/bench/B04_7.40.jpg": "a9e3da21d64d9f2147cda8ec7107d9898aec6d2925a31957f6d476b062dd4146",
+    "tests/baseline/bench/B04_8.80.jpg": "e2396b180a14641f8c126c3713a4046f56e4fbae75db1ab5b59290471dec7424",
+    "tests/baseline/bench/B05_10.40.jpg": "043edab5a99d0a7b3c64dbfc159b132f2c01b33054ef2bcf328382c6474cf436",
+    "tests/baseline/bench/B06_11.90.jpg": "68ce59790e93e57b6cbd154d345d74345910917dfe1866131e32eb7a30194710",
+    "tests/baseline/bench/B06_12.50.jpg": "329c456b9fe97152a80ecb7f228296d45196d0145e544ed91380917910260ec9",
+    "tests/baseline/bench/B07_13.20.jpg": "329e6d09e8a731fbd5c2396a0c240c2b32d8e6d0d67506de2370af2899ee88d8",
+    "tests/baseline/bench/B07_14.20.jpg": "5c07b24740d35912efe7aa3a9532672acb68f59d44f6d99f8da02ecc605b2600",
+    "tests/baseline/continuity_nine.json": "d14e438ec558c35c9b3c4860eeb24a004dc4da8e996fc8d4930b1aa99348159f",
+    "tests/baseline/continuity_shorter.json": "ca781bc589bccfd6ec3a9f786e4374ff410f9830308ab92e379a02a23cd3d7b4",
+    "tests/baseline/history/2026-12-27_0.json": "459e4e50554a63432a2a5585613eca67c1ae0a63b5f37b01c289ff1f38ddbc54",
+    "tests/baseline/metrics.json": "8a4c23d5fb4ae50ae61f832a60862da20ac927626165265f67a4dc6071e8dfbb",
+    "tests/baseline/nine/S02_2.20.jpg": "5e750da023f29023fa50ba6205c98331502b45331b6039e44bede2f6001494f6",
+    "tests/baseline/nine/S14_24.40.jpg": "aeb827de1b34432b9426df8e51742b2eac6b3ced391819beb1f88022072e9f2f",
+    "tests/baseline/nine/S32_50.50.jpg": "0a33512f416a651acef4a72d231ceb9da140ab19dc75569fa597ffbc82e2f021",
+    "tests/baseline/nine/S48_73.50.jpg": "fc726871df3c406b565f3a96cc54a81cf9182d4d0b735b9148ee220b2b667ae4",
+    "tests/baseline/nine/S64_98.00.jpg": "140d1dfd4fa3db7130ee70d562965876137a5cf6a8bd521fcbe08b1ef88e79da",
+    "tests/baseline/shorter/S01_0.90.jpg": "130c7fe7ca328c9107a1fe94f026c7005b55be90b230ce59c9a02dd81c24457e",
+    "tests/baseline/shorter/S10_11.60.jpg": "88b8c0723177ee717e7946b6b0ab2b3cac93a3e6de0a9da3621c66ee9c229ff7",
+    "tests/baseline/shorter/S22_26.30.jpg": "00901da3859d1f9c6555e896c1c45f4719f142a98b004bb7ebd63c3fb6269986",
+    "tests/baseline/shorter/S34_44.00.jpg": "751804f493ce439e66868e8f8eaf21e0de5d1c6a1016e35aad6c1a368f290ba0",
+    "tests/baseline/shorter/S44_60.50.jpg": "d30a922c0aff3835859ec8b9c9980fee97156e0edda9663cb4a3bcde7333dcd7"
+   },
+   "history": [
+    "2026-12-27: first registration",
+    "2026-12-27: baseline with sound numbers",
+    "2026-12-27: baseline of nine now lists S11 (speaker with her back to us, wanted)"
+   ]
+  },
+  {
+   "name": "Speech model (not in git)",
+   "version": "sherpa-onnx Parakeet CTC 110M int8",
+   "purpose": "reads recordings and the final mix",
+   "files": [],
+   "licence": "CC-BY-4.0, NVIDIA",
+   "needed_by": "setup, cut_lines, sync_check",
+   "restore": "bash studio/setup.sh (downloads from GitHub, checks the checksum)",
+   "sha256": {},
+   "history": [
+    "2026-12-27: first registration"
+   ]
+  },
+  {
+   "name": "Jars: voice recording",
+   "version": "28 Dec 2026",
+   "purpose": "all speakers of \"Forty Jars\" in one file, as delivered by the owner",
+   "files": [
+    "studio/voice/takes_jars/full.mp3"
+   ],
+   "licence": "ElevenLabs, voice \"Adam - Dominant, Firm\", model v4, made on the FREE plan (owner, 28 Dec 2026)",
+   "needed_by": "videos/jars",
+   "restore": "git history, or the owner's ElevenLabs history",
+   "warning": "Free-plan speech: not for a video that earns money, also not after an upgrade; a non-commercial upload needs elevenlabs.io in the title. For a paid upload record again on a paid plan.",
+   "sha256": {
+    "studio/voice/takes_jars/full.mp3": "56beef8ce413b63da862d19cb07c618330bca32d9b5a737329f7d6950e523a8d"
+   },
+   "history": [
+    "2026-12-28: Forty Jars recording registered"
+   ]
+  }
+ ]
+}

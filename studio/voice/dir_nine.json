@@ -1,0 +1,261 @@
+{
+ "L01": {
+  "inst": "Talks fast, in one go, with no pauses. States two flat facts as if this were completely normal, then leans a little on the very last word, ten, like bait.",
+  "wps": 4.0,
+  "gap": 0.22,
+  "takes": 4,
+  "max_stretch": 1.15,
+  "temp": 0.9
+ },
+ "L02": {
+  "inst": "Ticks off numbers at a steady working rhythm, bored with the first two, then very pleased with the last one, then calls to a dog without looking up.",
+  "wps": 3.4,
+  "gap": 0.24,
+  "takes": 4,
+  "db": 0.5,
+  "max_stretch": 1.15,
+  "temp": 0.9
+ },
+ "L03": {
+  "inst": "Talks fast, in one go, with no pauses. Offended, correcting somebody for the hundredth time, with a sharp stress on Etta.",
+  "wps": 4.6,
+  "gap": 0.12,
+  "takes": 4,
+  "max_stretch": 1.15,
+  "temp": 0.9
+ },
+ "L04": {
+  "inst": "Talks fast, in one go, with no pauses. First a low warning, then a chirpy bright punchline about something awful, hiding a grin.",
+  "wps": 4.3,
+  "gap": 0.2,
+  "takes": 4,
+  "max_stretch": 1.15,
+  "temp": 0.9
+ },
+ "L05": {
+  "inst": "Teases a big shy animal she loves, chuckling in her throat, flirting a little, voice going up on the question.",
+  "wps": 3.5,
+  "gap": 0.2,
+  "takes": 4,
+  "max_stretch": 1.15,
+  "temp": 0.9
+ },
+ "L06": {
+  "inst": "Talks fast, in one go, with no pauses. Groans with impatience, stretching the word two.",
+  "wps": 4.2,
+  "gap": 0.1,
+  "takes": 3,
+  "max_stretch": 1.15,
+  "temp": 0.9
+ },
+ "L07": {
+  "inst": "Talks fast, in one go, with no pauses. Shows off, chest out, racing through the first sentence, then proud and final on nobody.",
+  "wps": 4.7,
+  "gap": 0.14,
+  "takes": 4,
+  "max_stretch": 1.15,
+  "temp": 0.9
+ },
+ "L08": {
+  "inst": "Quick and conspiring, has a brilliant idea, hopeful and a bit shy on the last words, my name.",
+  "wps": 4.3,
+  "gap": 0.12,
+  "takes": 3,
+  "max_stretch": 1.15,
+  "temp": 0.9
+ },
+ "L09": {
+  "inst": "Shouts at a whole herd over her shoulder while running, bossy, thrilled, out of breath.",
+  "wps": 3.8,
+  "gap": 0.15,
+  "takes": 4,
+  "db": 3,
+  "max_stretch": 1.15,
+  "temp": 0.9
+ },
+ "L10": {
+  "inst": "Yells in triumph, breathless, almost laughing, very high.",
+  "wps": 3.0,
+  "gap": 0.15,
+  "takes": 4,
+  "db": 3,
+  "max_stretch": 1.15,
+  "temp": 0.9
+ },
+ "L11": {
+  "inst": "Talks fast, in one go, with no pauses. Annoyed, dropping flat on the last words.",
+  "wps": 4.4,
+  "gap": 0.1,
+  "takes": 3,
+  "max_stretch": 1.15,
+  "temp": 0.9
+ },
+ "L12": {
+  "inst": "Snaps, pushing something heavy, strained and loud, each word a shove.",
+  "wps": 3.4,
+  "gap": 0.22,
+  "takes": 4,
+  "db": 2.5,
+  "max_stretch": 1.15,
+  "temp": 0.9
+ },
+ "L13": {
+  "inst": "Talks fast, in one go, with no pauses. Smug, that settles it, clicking the last word shut.",
+  "wps": 4.2,
+  "gap": 0.12,
+  "takes": 3,
+  "max_stretch": 1.15,
+  "temp": 0.9
+ },
+ "L14": {
+  "inst": "Talks fast, in one go, with no pauses. Leans in and whispers gossip behind a hand, dry, suppressing a laugh.",
+  "wps": 4.5,
+  "gap": 0.12,
+  "takes": 4,
+  "db": -1,
+  "max_stretch": 1.15,
+  "temp": 0.9
+ },
+ "L15": {
+  "inst": "Starts bright and proud, waits for praise, and gets slower and smaller until the last words are almost flat with worry.",
+  "wps": 3.7,
+  "gap": 0.25,
+  "takes": 4,
+  "db": -0.5,
+  "max_stretch": 1.15,
+  "temp": 0.9
+ },
+ "L16": {
+  "inst": "Cold shock, quiet and exact, three short sentences like three drops of water, the last one the smallest.",
+  "wps": 2.7,
+  "gap": 0.45,
+  "takes": 4,
+  "db": -2,
+  "max_stretch": 1.15,
+  "temp": 0.9
+ },
+ "L17": {
+  "inst": "Talks fast, in one go, with no pauses. Frantic, gasping between the sentences, panic rising on the second one.",
+  "wps": 4.6,
+  "gap": 0.18,
+  "takes": 4,
+  "db": 1,
+  "max_stretch": 1.15,
+  "temp": 0.9
+ },
+ "L18": {
+  "inst": "Screams across a storm to somebody far away, voice cracking, desperate, pulling the vowels long.",
+  "wps": 2.6,
+  "gap": 0.3,
+  "takes": 5,
+  "db": 4,
+  "max_stretch": 1.15,
+  "temp": 0.9
+ },
+ "L19": {
+  "inst": "Hushed with wonder, almost no voice, holding her breath, then a small amazed stop on the word stopped.",
+  "wps": 3.2,
+  "gap": 0.3,
+  "takes": 4,
+  "db": -3,
+  "max_stretch": 1.15,
+  "temp": 0.9
+ },
+ "L20": {
+  "inst": "Works it out while speaking, quiet and amazed, the second sentence soft and ashamed that she had laughed about it.",
+  "wps": 3.4,
+  "gap": 0.35,
+  "takes": 4,
+  "db": -2,
+  "max_stretch": 1.15,
+  "temp": 0.9
+ },
+ "L21": {
+  "inst": "Holds herself back with effort, calm and careful, one phrase like one step, then patient on wait.",
+  "wps": 3.1,
+  "gap": 0.32,
+  "takes": 4,
+  "db": -1.5,
+  "max_stretch": 1.15,
+  "temp": 0.9
+ },
+ "L22": {
+  "inst": "Listens into the dark, soft, curious, lifting on the last word.",
+  "wps": 3.4,
+  "gap": 0.15,
+  "takes": 3,
+  "db": -2,
+  "max_stretch": 1.15,
+  "temp": 0.9
+ },
+ "L23": {
+  "inst": "Counts hoarsely with a tired, stubborn, frozen voice, breaks off, refuses, shakes her head, and starts again from one.",
+  "wps": 2.3,
+  "gap": 0.5,
+  "takes": 5,
+  "db": -1,
+  "say": "Eight... nine... no. Once more. One... two...",
+  "max_stretch": 1.15,
+  "temp": 0.9
+ },
+ "L24": {
+  "inst": "Very small and warm, a lump in the throat, the word waiting nearly breaks.",
+  "wps": 2.5,
+  "gap": 0.4,
+  "takes": 4,
+  "db": -3,
+  "max_stretch": 1.15,
+  "temp": 0.9
+ },
+ "L25": {
+  "inst": "A tiny shy voice, answering the register at school, barely daring to say it.",
+  "wps": 1.6,
+  "gap": 0.4,
+  "takes": 5,
+  "db": -4,
+  "max_stretch": 1.15,
+  "temp": 0.9
+ },
+ "L26": {
+  "inst": "Hides great relief behind a dry grumble, tender on the name Etta, then scolding with a smile.",
+  "wps": 2.9,
+  "gap": 0.3,
+  "takes": 5,
+  "db": -1,
+  "max_stretch": 1.15,
+  "temp": 0.9
+ },
+ "L27": {
+  "inst": "Happy and trying to hide it, dry on the first part, a grin breaking through on worst time ever.",
+  "wps": 3.5,
+  "gap": 0.25,
+  "takes": 4,
+  "max_stretch": 1.15,
+  "temp": 0.9
+ },
+ "L28": {
+  "inst": "Playful and very sure of herself, teasing somebody, pitying poor helpless giants with a wink in the voice.",
+  "wps": 3.6,
+  "gap": 0.2,
+  "takes": 4,
+  "max_stretch": 1.15,
+  "temp": 0.9
+ },
+ "L30": {
+  "inst": "Shares a secret with a friend, quiet, a smile in every word, then proud and warm on all ten of us.",
+  "wps": 3.2,
+  "gap": 0.3,
+  "takes": 5,
+  "db": -1,
+  "max_stretch": 1.15,
+  "temp": 0.9
+ },
+ "L29": {
+  "takes": 1,
+  "wps": 1,
+  "gap": 0.5,
+  "inst": "",
+  "max_stretch": 1.15,
+  "temp": 0.9
+ }
+}

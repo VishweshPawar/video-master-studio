@@ -1,0 +1,466 @@
+{
+ "L01": [
+  {
+   "src": "takes_adam/L01_x1.wav",
+   "wer": 0.0,
+   "dur": 3.84,
+   "wps": 2.604166666666667,
+   "f0": 145.07962854192903,
+   "sd": 2.6599821702368107,
+   "range": 9.52,
+   "at": [
+    0.5,
+    4.74
+   ],
+   "heard": "we have nine mountains every night mrs crumb counts ten"
+  }
+ ],
+ "L02": [
+  {
+   "src": "takes_adam/L02_x1.wav",
+   "wer": 0.14285714285714285,
+   "dur": 4.95,
+   "wps": 1.4141414141414141,
+   "f0": 117.16256013940793,
+   "sd": 2.0930237216333047,
+   "range": 7.0,
+   "at": [
+    5.82,
+    11.14
+   ],
+   "heard": "eight nine nine ten shut the gate biscuit"
+  }
+ ],
+ "L03": [
+  {
+   "src": "takes_adam/L03_x1.wav",
+   "wer": 0.1111111111111111,
+   "dur": 3.18,
+   "wps": 2.830188679245283,
+   "f0": 282.7249311558725,
+   "sd": 8.826918118521004,
+   "range": 21.585000000000004,
+   "at": [
+    11.9,
+    15.31
+   ],
+   "heard": "i'm not biscuit i'm edda biscuit was her dog"
+  }
+ ],
+ "L04": [
+  {
+   "src": "takes_adam/L04_x1.wav",
+   "wer": 0.0,
+   "dur": 4.78,
+   "wps": 2.510460251046025,
+   "f0": 133.42394836161736,
+   "sd": 6.177706360018694,
+   "range": 19.53,
+   "at": [
+    15.31,
+    20.36
+   ],
+   "heard": "when the sun goes the wind comes our barn still sends postcards"
+  }
+ ],
+ "L05": [
+  {
+   "src": "takes_adam/L05_x1.wav",
+   "wer": 0.0,
+   "dur": 4.29,
+   "wps": 2.331002331002331,
+   "f0": 163.7897364863335,
+   "sd": 4.725251891928818,
+   "range": 14.680000000000005,
+   "at": [
+    21.48,
+    26.02
+   ],
+   "heard": "always on my left eh showing me your pretty side"
+  }
+ ],
+ "L06": [
+  {
+   "src": "takes_adam/L06_x1.wav",
+   "wer": 0.0,
+   "dur": 2.1,
+   "wps": 2.857142857142857,
+   "f0": 140.9494931391844,
+   "sd": 3.9700970918061116,
+   "range": 11.869999999999997,
+   "at": [
+    26.73,
+    28.98
+   ],
+   "heard": "that walk takes her two hours"
+  }
+ ],
+ "L07": [
+  {
+   "src": "takes_adam/L07_x1.wav",
+   "wer": 0.0,
+   "dur": 4.96,
+   "wps": 2.8225806451612905,
+   "f0": 166.65273064969477,
+   "sd": 6.838344004985171,
+   "range": 21.700000000000003,
+   "at": [
+    28.92,
+    33.97
+   ],
+   "heard": "i'm the fastest runner in three valleys nobody ever has to wait for me"
+  }
+ ],
+ "L08": [
+  {
+   "src": "takes_adam/L08_x1.wav",
+   "wer": 0.0,
+   "dur": 2.86,
+   "wps": 3.8461538461538463,
+   "f0": 149.33078614961454,
+   "sd": 3.541626599851296,
+   "range": 11.939999999999992,
+   "at": [
+    33.97,
+    36.99
+   ],
+   "heard": "if i beat her time she'd have to learn my name"
+  }
+ ],
+ "L09": [
+  {
+   "src": "takes_adam/L09_x1.wav",
+   "wer": 0.0,
+   "dur": 1.68,
+   "wps": 2.380952380952381,
+   "f0": 232.97939349765204,
+   "sd": 2.8314861349919354,
+   "range": 8.900000000000002,
+   "at": [
+    36.99,
+    38.76
+   ],
+   "heard": "run you lazy lumps"
+  }
+ ],
+ "L10": [
+  {
+   "src": "takes_adam/L10_x1.wav",
+   "wer": 0.0,
+   "dur": 1.27,
+   "wps": 1.574803149606299,
+   "f0": 351.09098600372937,
+   "sd": 0.7880530327820673,
+   "range": 2.3900000000000006,
+   "at": [
+    38.76,
+    40.22
+   ],
+   "heard": "eleven minutes"
+  }
+ ],
+ "L11": [
+  {
+   "src": "takes_adam/L11_x1.wav",
+   "wer": 0.0,
+   "dur": 1.7,
+   "wps": 3.5294117647058822,
+   "f0": 200.48740730303228,
+   "sd": 2.532062395796091,
+   "range": 7.884999999999998,
+   "at": [
+    40.22,
+    42.12
+   ],
+   "heard": "but number one wouldn't go in"
+  }
+ ],
+ "L12": [
+  {
+   "src": "takes_adam/L12_x1.wav",
+   "wer": 0.0,
+   "dur": 2.08,
+   "wps": 1.923076923076923,
+   "f0": 299.52663674301004,
+   "sd": 4.460125867154989,
+   "range": 15.504999999999995,
+   "at": [
+    42.12,
+    44.36
+   ],
+   "heard": "i counted nine move"
+  }
+ ],
+ "L13": [
+  {
+   "src": "takes_adam/L13_x1.wav",
+   "wer": 0.0,
+   "dur": 2.34,
+   "wps": 3.418803418803419,
+   "f0": 176.66846574388688,
+   "sd": 7.476850198371563,
+   "range": 19.255,
+   "at": [
+    44.36,
+    46.93
+   ],
+   "heard": "so he moved and i shut the gate"
+  }
+ ],
+ "L14": [
+  {
+   "src": "takes_adam/L14_x1.wav",
+   "wer": 0.0,
+   "dur": 3.14,
+   "wps": 3.503184713375796,
+   "f0": 105.28872660515805,
+   "sd": 2.0434117327879107,
+   "range": 6.574999999999999,
+   "at": [
+    46.93,
+    50.36
+   ],
+   "heard": "the fence only reaches their ankles but we don't mention it"
+  }
+ ],
+ "L15": [
+  {
+   "src": "takes_adam/L15_x1.wav",
+   "wer": 0.0,
+   "dur": 4.14,
+   "wps": 3.381642512077295,
+   "f0": 122.70366064862014,
+   "sd": 3.07192790451355,
+   "range": 10.519999999999998,
+   "at": [
+    50.36,
+    54.68
+   ],
+   "heard": "i waited for mrs crumb to say well done until the sun was gone"
+  }
+ ],
+ "L16": [
+  {
+   "src": "takes_adam/L16_x1.wav",
+   "wer": 0.0,
+   "dur": 4.74,
+   "wps": 1.4767932489451476,
+   "f0": 115.14977748330686,
+   "sd": 2.148104620963299,
+   "range": 7.510000000000002,
+   "at": [
+    54.66,
+    59.59
+   ],
+   "heard": "one lamp far out hers not moving"
+  }
+ ],
+ "L17": [
+  {
+   "src": "takes_adam/L17_x1.wav",
+   "wer": 0.0,
+   "dur": 4.85,
+   "wps": 3.2989690721649487,
+   "f0": 166.65273064969477,
+   "sd": 3.9219985631974743,
+   "range": 13.900000000000004,
+   "at": [
+    59.59,
+    64.75
+   ],
+   "heard": "i ran and the wind threw me back i ran faster and it took my stopwatch"
+  }
+ ],
+ "L18": [
+  {
+   "src": "takes_adam/L18_x1.wav",
+   "wer": 0.0,
+   "dur": 1.91,
+   "wps": 2.094240837696335,
+   "f0": 341.0961071537367,
+   "sd": 5.8663271108613,
+   "range": 18.479999999999997,
+   "at": [
+    64.75,
+    66.95
+   ],
+   "heard": "mrs crumb come in"
+  }
+ ],
+ "L19": [
+  {
+   "src": "takes_adam/L19_x1.wav",
+   "wer": 0.0,
+   "dur": 3.48,
+   "wps": 2.8735632183908044,
+   "f0": 119.9011051661721,
+   "sd": 2.921306752990072,
+   "range": 9.524999999999995,
+   "at": [
+    66.94,
+    70.8
+   ],
+   "heard": "then something stepped over the fence and the wind stopped"
+  }
+ ],
+ "L20": [
+  {
+   "src": "takes_adam/L20_x1.wav",
+   "wer": 0.07142857142857142,
+   "dur": 4.61,
+   "wps": 3.036876355748373,
+   "f0": 117.16256013940793,
+   "sd": 2.2203661231950496,
+   "range": 7.005000000000001,
+   "at": [
+    70.8,
+    75.82
+   ],
+   "heard": "they always walked between her and the wind that was never their pretty side"
+  }
+ ],
+ "L21": [
+  {
+   "src": "takes_adam/L21_x1.wav",
+   "wer": 0.0,
+   "dur": 4.43,
+   "wps": 3.160270880361174,
+   "f0": 107.43854136004751,
+   "sd": 2.711130791719974,
+   "range": 8.719999999999999,
+   "at": [
+    75.8,
+    80.64
+   ],
+   "heard": "but you can't run behind a mountain you take a step and you wait"
+  }
+ ],
+ "L22": [
+  {
+   "src": "takes_adam/L22_x1.wav",
+   "wer": 0.0,
+   "dur": 2.42,
+   "wps": 3.71900826446281,
+   "f0": 105.59281152631061,
+   "sd": 2.111097329132948,
+   "range": 7.480000000000001,
+   "at": [
+    80.64,
+    83.31
+   ],
+   "heard": "and in the quiet i could hear her counting"
+  }
+ ],
+ "L23": [
+  {
+   "src": "takes_adam/L23_x1.wav",
+   "wer": 0.0,
+   "dur": 4.94,
+   "wps": 1.4170040485829958,
+   "f0": 125.57172276022992,
+   "sd": 2.523383871425608,
+   "range": 8.76,
+   "at": [
+    84.86,
+    90.15
+   ],
+   "heard": "eight nine no once more one two"
+  }
+ ],
+ "L24": [
+  {
+   "src": "takes_adam/L24_x1.wav",
+   "wer": 0.0,
+   "dur": 2.51,
+   "wps": 2.3904382470119523,
+   "f0": 116.48775344855382,
+   "sd": 3.4037902940179747,
+   "range": 11.130000000000003,
+   "at": [
+    91.0,
+    93.9
+   ],
+   "heard": "she wasn't lost she was waiting"
+  }
+ ],
+ "L25": [
+  {
+   "src": "takes_adam/L25_x1.wav",
+   "wer": 0.0,
+   "dur": 0.63,
+   "wps": 1.5873015873015872,
+   "f0": 163.7897364863335,
+   "sd": 2.5333316751229935,
+   "range": 6.549999999999997,
+   "at": [
+    93.9,
+    94.94
+   ],
+   "heard": "ten"
+  }
+ ],
+ "L26": [
+  {
+   "src": "takes_adam/L26_x1.wav",
+   "wer": 0.125,
+   "dur": 2.68,
+   "wps": 2.9850746268656714,
+   "f0": 126.29915234996876,
+   "sd": 3.341270316896528,
+   "range": 12.699999999999996,
+   "at": [
+    96.11,
+    99.09
+   ],
+   "heard": "there you are edda you took your time"
+  }
+ ],
+ "L27": [
+  {
+   "src": "takes_adam/L27_x1.wav",
+   "wer": 0.0,
+   "dur": 2.8,
+   "wps": 2.5,
+   "f0": 217.37383415501245,
+   "sd": 4.321727852856253,
+   "range": 16.4,
+   "at": [
+    99.87,
+    102.98
+   ],
+   "heard": "two hours home my worst time ever"
+  }
+ ],
+ "L28": [
+  {
+   "src": "takes_adam/L28_x1.wav",
+   "wer": 0.0,
+   "dur": 4.12,
+   "wps": 2.6699029126213594,
+   "f0": 110.58673092361124,
+   "sd": 2.5162906933057383,
+   "range": 8.24,
+   "at": [
+    104.1,
+    108.52
+   ],
+   "heard": "shut the gate biscuit poor things they'd be lost without me"
+  }
+ ],
+ "L30": [
+  {
+   "src": "takes_adam/L30_x1.wav",
+   "wer": 0.0,
+   "dur": 4.02,
+   "wps": 3.2338308457711444,
+   "f0": 121.9969395672486,
+   "sd": 3.3448726267062683,
+   "range": 9.754999999999995,
+   "at": [
+    109.31,
+    113.55
+   ],
+   "heard": "so we never told her who looks after who all ten of us"
+  }
+ ]
+}

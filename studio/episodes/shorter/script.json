@@ -1,0 +1,534 @@
+{
+ "title": "In This Town, Every Lie Makes You SHORTER",
+ "rule": "Every lie makes you shorter. Bigger lie, smaller you. (Shown, not said: if the lie comes true, you get that height back.)",
+ "hook": "Dad, cake all over his face, shakes his head 'no' and drops below the table in frame one.",
+ "logline": "The biggest liar in a town where lies shrink you hides on stilts, until his little sister tells one huge lie for him, shrinks to mouse size and is washed down a drain. He must lie to get in, and make her lie come true to get out.",
+ "loop_note": "Max drops behind the kitchen table on a fake 'yeah'; frame one is Dad dropping behind the same table, same angle. The shrink_slide sound runs across the cut, so L01 sounds like the explanation of the last joke.",
+ "production_notes": [
+  "speaker 'narrator' and 'max' are the same person and the same voice; 'max' lines are on screen with lip sync, 'narrator' lines are voice-over (Max's mouth closed).",
+  "Scales: Dad 1 to 0.5. Grandma 0.35. Pizza guy 1 to 0.35 to 1. Max 0.72 real, plus stilts; fibs 0.72 > 0.55 > 0.42 > 0.3; L23 0.3 > 0.08; L29 back to 0.3 (NOT full size: three fibs are still lies). Dot 0.6 > 0.15 > 0.6.",
+  "In the drain set use giant scale: Dot 0.6, Max 1.2 then 0.32, pencil about 12 studs.",
+  "Clothes shrink with the person, objects in the hand do not (pizza box, pencil, stilts).",
+  "Must be readable: pizza guy's pop on the doormat (L06), head hits hydrant (L10), pencil falls beside Dot (L14), one missing bar (L15)."
+ ],
+ "characters": [
+  {
+   "id": "max",
+   "name": "Max",
+   "age": 11,
+   "look": "Short kid (true scale about 0.7 of adult), bright orange hoodie nobody else wears, messy brown hair, long trousers pulled over wooden stilts in the first half. Default face: smug.",
+   "voice": "Same voice as the narrator: lively, dry, honest boy. On screen louder and more breathy.",
+   "trait": "Hides everything. Secret: he lies so much that he needs stilts. Goal: never be found out."
+  },
+  {
+   "id": "dot",
+   "name": "Dot",
+   "age": 6,
+   "look": "Small girl, yellow raincoat, two dark pigtails, always carries a big yellow pencil (she draws the height marks). Default face: deadpan.",
+   "voice": "Small, clear, higher girl voice; quick, sometimes stops mid-sentence.",
+   "trait": "Believes in Max more than he does."
+  },
+  {
+   "id": "mayor",
+   "name": "The Mayor",
+   "age": 55,
+   "look": "Tallest man in town, purple suit, top hat, gold sash, moustache.",
+   "voice": "Deep, big, theatrical, slightly silly when panicking.",
+   "trait": "Vain, but really tries to help."
+  },
+  {
+   "id": "pizza",
+   "name": "Pizza Guy",
+   "age": 19,
+   "look": "Red cap, red shirt, flat pizza box.",
+   "voice": "Fast, bright teenager, guilty.",
+   "trait": "Always 'at your door'. Carries the clue."
+  }
+ ],
+ "places": [
+  {
+   "id": "kitchen",
+   "desc": "Family kitchen: table with plate, wall height chart with many pencil marks, fridge, rug, vacuum cleaner. Opening gags and last scene, same camera angle for the loop.",
+   "light": "golden"
+  },
+  {
+   "id": "square",
+   "desc": "Town square: golden mayor statue, fire hydrant, one house door with doormat, houses, trees, curb gutter leading to a street drain with a metal grate, one bar missing (gap fits doll size, not a kid).",
+   "light": "day; clouds and darker after the shrink; golden after the rescue"
+  },
+  {
+   "id": "drain",
+   "desc": "Inside the drain, built big so actors can stay at normal scale: brick walls, grate overhead with one light shaft, running water, black round pipe, yellow pencil jammed across it.",
+   "light": "night (dark, one shaft of light from above)"
+  }
+ ],
+ "lines": [
+  {
+   "id": "L01",
+   "speaker": "narrator",
+   "text": "In this town, every lie makes you shorter.",
+   "emotion": "deadpan",
+   "intensity": 0.45,
+   "pause_before": 0,
+   "pause_after": 0.06,
+   "see": "KITCHEN. Frame one: Dad beside the wall height chart, chocolate cake all over his face, empty cake plate in his hand, shaking his head NO at Max and Dot. He is ALREADY dropping in the first frame, from adult height to below the table top. Same table and angle as the last shot.",
+   "beat": "hook",
+   "sfx": [
+    "shrink_slide",
+    "pop"
+   ]
+  },
+  {
+   "id": "L02",
+   "speaker": "narrator",
+   "text": "Bigger lie, smaller you.",
+   "emotion": "deadpan",
+   "intensity": 0.4,
+   "pause_before": 0,
+   "pause_after": 0.08,
+   "see": "Same kitchen: Dad's chin is now level with the table. Dot (yellow pencil in hand) calmly draws a new, much lower line on the height chart. Older, lower lines for Dad are under it.",
+   "beat": "rule",
+   "sfx": [
+    "boing"
+   ]
+  },
+  {
+   "id": "L03",
+   "speaker": "narrator",
+   "text": "We lost my uncle in the carpet.",
+   "emotion": "deadpan",
+   "intensity": 0.6,
+   "pause_before": 0,
+   "pause_after": 0.18,
+   "see": "Mom on hands and knees on the rug with a magnifying glass; a vacuum cleaner stands next to it with a paper sign: DO NOT USE. Tiny hat lies on the rug.",
+   "beat": "joke",
+   "sfx": [
+    "crickets"
+   ]
+  },
+  {
+   "id": "L04",
+   "speaker": "narrator",
+   "text": "Grandma says she's twenty-nine. She drives a toy car.",
+   "emotion": "laughing",
+   "intensity": 0.5,
+   "pause_before": 0,
+   "pause_after": 0.08,
+   "see": "SQUARE. Doll-size grandma (scale about 0.35, grey bun) drives a pink toy car past people's ankles, very serious, honks at a shoe.",
+   "beat": "joke",
+   "sfx": [
+    "pop",
+    "whoosh"
+   ]
+  },
+  {
+   "id": "L05",
+   "speaker": "pizza",
+   "text": "I'm at your door!",
+   "emotion": "nervous",
+   "intensity": 0.7,
+   "pause_before": 0,
+   "pause_after": 0.06,
+   "see": "Far end of the square: pizza guy in red cap with a big flat PIZZA box, nowhere near the house door. He says it into the phone with a guilty grin and instantly drops to knee height; the pizza box is now wider than he is.",
+   "beat": "plant",
+   "sfx": [
+    "shrink_slide"
+   ]
+  },
+  {
+   "id": "L06",
+   "speaker": "narrator",
+   "text": "He wasn't. Then he got there. Pop. Tall again.",
+   "emotion": "neutral",
+   "intensity": 0.5,
+   "pause_before": 0,
+   "pause_after": 0.12,
+   "see": "CLUE, hold it clearly: tiny pizza guy sprints under the giant box, his foot touches the doormat, and POP he is full size again exactly on the word 'Pop'. Smooths his cap as if nothing happened.",
+   "beat": "plant",
+   "sfx": [
+    "footsteps_run",
+    "grow_rise",
+    "pop"
+   ]
+  },
+  {
+   "id": "L07",
+   "speaker": "narrator",
+   "text": "Me? I never lie.",
+   "emotion": "deadpan",
+   "intensity": 0.6,
+   "pause_before": 0,
+   "pause_after": 0.28,
+   "see": "Max, orange hoodie, chest-up in the square, head level with the grown-ups beside him. Smug, arms crossed. On 'lie' his head drops a few centimetres and he wobbles.",
+   "beat": "hero",
+   "sfx": [
+    "shrink_slide"
+   ]
+  },
+  {
+   "id": "L08",
+   "speaker": "narrator",
+   "text": "Okay. These are stilts.",
+   "emotion": "nervous",
+   "intensity": 0.5,
+   "pause_before": 0,
+   "pause_after": 0.15,
+   "see": "Wide: he is standing on two long wooden stilts, trouser legs pulled over them. Dot stands next to them, looks at the stilts, then at us, deadpan. She holds her yellow pencil.",
+   "beat": "hero",
+   "sfx": [
+    "boing"
+   ]
+  },
+  {
+   "id": "L09",
+   "speaker": "narrator",
+   "text": "Then my ball knocked the mayor's head off.",
+   "emotion": "scared",
+   "intensity": 0.6,
+   "pause_before": 0,
+   "pause_after": 0.3,
+   "see": "Ball leaves Max's stilt, clang off-screen, a shocked crowd face, shadow of a head rolling past feet. We do not see yet that it is a statue.",
+   "beat": "crisis",
+   "sfx": [
+    "whoosh",
+    "hit",
+    "gasp_crowd"
+   ]
+  },
+  {
+   "id": "L10",
+   "speaker": "narrator",
+   "text": "The statue's. Not his.",
+   "emotion": "relieved",
+   "intensity": 0.4,
+   "pause_before": 0,
+   "pause_after": 0.1,
+   "see": "Golden mayor statue with no head. The golden head rolls on, smashes the fire hydrant, water jets up and runs along the curb toward a drain (cause of the crisis, must be seen).",
+   "beat": "joke",
+   "sfx": [
+    "thud",
+    "splat"
+   ]
+  },
+  {
+   "id": "L11",
+   "speaker": "mayor",
+   "text": "Who broke my HEAD?!",
+   "emotion": "angry",
+   "intensity": 1,
+   "pause_before": 0,
+   "pause_after": 0.2,
+   "see": "Tall mayor, top hat, sash, holds his golden head under one arm. Low angle. Crowd steps back and leaves Max alone in the gap.",
+   "beat": "crisis",
+   "sfx": [
+    "hit",
+    "crowd_murmur"
+   ]
+  },
+  {
+   "id": "L12",
+   "speaker": "narrator",
+   "text": "I froze. My little sister didn't.",
+   "emotion": "nervous",
+   "intensity": 0.5,
+   "pause_before": 0,
+   "pause_after": 0.1,
+   "see": "Max with open mouth, no sound, sweat. Little Dot walks in front of him, arms out, pencil in one hand.",
+   "beat": "crisis",
+   "sfx": [
+    "clock_tick",
+    "footsteps_run"
+   ]
+  },
+  {
+   "id": "L13",
+   "speaker": "dot",
+   "text": "Max is... he's gonna tell you the TRUTH!",
+   "emotion": "nervous",
+   "intensity": 0.75,
+   "pause_before": 0,
+   "pause_after": 0.25,
+   "see": "Dot looks up at the huge mayor, then back at Max: please. Max looks away.",
+   "beat": "plant",
+   "sfx": []
+  },
+  {
+   "id": "L14",
+   "speaker": "narrator",
+   "text": "She knew I never do.",
+   "emotion": "sad",
+   "intensity": 0.6,
+   "pause_before": 0.1,
+   "pause_after": 0.45,
+   "see": "MIDPOINT. Dot drops, and keeps dropping, to mouse size (0.15). Her pencil does not shrink; it falls beside her, longer than she is. Max looks down at her between his stilts.",
+   "beat": "turn",
+   "sfx": [
+    "shrink_slide",
+    "shrink_slide",
+    "pop"
+   ]
+  },
+  {
+   "id": "L15",
+   "speaker": "dot",
+   "text": "Max? Maaax!",
+   "emotion": "scared",
+   "intensity": 0.95,
+   "pause_before": 0,
+   "pause_after": 0.1,
+   "see": "The hydrant water catches Dot; she grabs the floating pencil and slides along the curb past giant shoes, and drops through the gap of the street drain (one bar is missing). Max reaches, too late.",
+   "beat": "crisis",
+   "sfx": [
+    "whoosh",
+    "splat",
+    "gasp_crowd"
+   ]
+  },
+  {
+   "id": "L16",
+   "speaker": "mayor",
+   "text": "It won't open! It goes to the sea!",
+   "emotion": "shocked",
+   "intensity": 0.9,
+   "pause_before": 0,
+   "pause_after": 0.08,
+   "see": "Mayor on his knees, hat off, pulling the grate with both hands. It does not move. Through the bars: tiny Dot clings to the pencil, which has jammed across the black mouth of a pipe.",
+   "beat": "crisis",
+   "sfx": [
+    "hit",
+    "riser"
+   ]
+  },
+  {
+   "id": "L17",
+   "speaker": "narrator",
+   "text": "Too big. So I did what I do best.",
+   "emotion": "excited",
+   "intensity": 0.6,
+   "pause_before": 0,
+   "pause_after": 0.12,
+   "see": "Max kicks off the stilts in front of the whole town (gasps: he is really short), tries the gap: shoulders do not fit. Stands up. Decides.",
+   "beat": "turn",
+   "sfx": [
+    "thud",
+    "gasp_crowd",
+    "riser"
+   ]
+  },
+  {
+   "id": "L18",
+   "speaker": "max",
+   "text": "I floss every day!",
+   "emotion": "excited",
+   "intensity": 0.85,
+   "pause_before": 0,
+   "pause_after": 0.05,
+   "see": "Max yells it to the sky and drops a step. Crowd confused.",
+   "beat": "joke",
+   "sfx": [
+    "shrink_slide"
+   ]
+  },
+  {
+   "id": "L19",
+   "speaker": "max",
+   "text": "I never pick my nose!",
+   "emotion": "excited",
+   "intensity": 0.95,
+   "pause_before": 0,
+   "pause_after": 0.05,
+   "see": "Drops another step. One kid in the crowd slowly shakes his head: not true.",
+   "beat": "joke",
+   "sfx": [
+    "shrink_slide"
+   ]
+  },
+  {
+   "id": "L20",
+   "speaker": "max",
+   "text": "My sister's a GREAT cook!",
+   "emotion": "laughing",
+   "intensity": 1,
+   "pause_before": 0,
+   "pause_after": 0.25,
+   "see": "Drops to doll size (0.3), grins, jumps feet first through the gap in the grate.",
+   "beat": "joke",
+   "sfx": [
+    "shrink_slide",
+    "whoosh",
+    "splat"
+   ]
+  },
+  {
+   "id": "L21",
+   "speaker": "dot",
+   "text": "Are we... gonna get out?",
+   "emotion": "whisper",
+   "intensity": 0.6,
+   "pause_before": 0.15,
+   "pause_after": 0.3,
+   "see": "DRAIN. Dark, one shaft of light through the bars. Max, twice as big as mouse-size Dot, holds the pencil with one arm and her with the other. Fast water, black pipe behind them.",
+   "beat": "crisis",
+   "sfx": []
+  },
+  {
+   "id": "L22",
+   "speaker": "max",
+   "text": "Yeah. Of course we are.",
+   "emotion": "warm",
+   "intensity": 0.45,
+   "pause_before": 0,
+   "pause_after": 0.5,
+   "see": "Max smiles at her. The smile stays. He starts to sink.",
+   "beat": "crisis",
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "id": "L23",
+   "speaker": "narrator",
+   "text": "And she watched me shrink.",
+   "emotion": "sad",
+   "intensity": 0.75,
+   "pause_before": 0.1,
+   "pause_after": 0.7,
+   "see": "THE QUIET SHOT. He slides down past her eyes until he is smaller than she is. Now she holds him. Neither says a word. Music out, only water.",
+   "beat": "crisis",
+   "sfx": [
+    "shrink_slide",
+    "heartbeat"
+   ]
+  },
+  {
+   "id": "L24",
+   "speaker": "narrator",
+   "text": "Crack. And I thought... pizza guy.",
+   "emotion": "shocked",
+   "intensity": 0.7,
+   "pause_before": 0,
+   "pause_after": 0.25,
+   "see": "Insert: yellow pencil splits, one half goes into the pipe. Max's eyes jump up. Half-second flash of the pizza guy's foot on the doormat.",
+   "beat": "turn",
+   "sfx": [
+    "hit",
+    "pop"
+   ]
+  },
+  {
+   "id": "L25",
+   "speaker": "max",
+   "text": "You said I'd tell the truth.",
+   "emotion": "whisper",
+   "intensity": 0.7,
+   "pause_before": 0,
+   "pause_after": 0.12,
+   "see": "Tiny Max in Dot's hands, face to face. She does not get it yet. He turns to the light.",
+   "beat": "turn",
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "id": "L26",
+   "speaker": "max",
+   "text": "Mayor! It was ME! I broke your HEAD!",
+   "emotion": "scared",
+   "intensity": 1,
+   "pause_before": 0,
+   "pause_after": 0.12,
+   "see": "He screams up at the bars with everything he has. Cut up: the mayor's ear against the grate, his eyes open wide. Whole town silent.",
+   "beat": "payoff",
+   "sfx": [
+    "hit"
+   ]
+  },
+  {
+   "id": "L27",
+   "speaker": "dot",
+   "text": "Whooooa!",
+   "emotion": "shocked",
+   "intensity": 0.95,
+   "pause_before": 0,
+   "pause_after": 0.05,
+   "see": "Dot shoots up. The stuck grate rips out of the street on her head like a hat. Tiny Max stands on her palm. Water sprays, crowd falls backward.",
+   "beat": "payoff",
+   "sfx": [
+    "grow_rise",
+    "door_slam",
+    "gasp_crowd"
+   ]
+  },
+  {
+   "id": "L28",
+   "speaker": "narrator",
+   "text": "Her lie came true.",
+   "emotion": "relieved",
+   "intensity": 0.7,
+   "pause_before": 0.05,
+   "pause_after": 0.2,
+   "see": "Dot, normal size, grate on her head, looks at her own hands. Big smile.",
+   "beat": "payoff",
+   "sfx": [
+    "sparkle"
+   ]
+  },
+  {
+   "id": "L29",
+   "speaker": "narrator",
+   "text": "We got out. So mine did too.",
+   "emotion": "warm",
+   "intensity": 0.65,
+   "pause_before": 0,
+   "pause_after": 0.45,
+   "see": "POP: Max grows on her palm from thumb size back to doll size, too heavy, they fall over and hug on the wet street. Hold the hug. Behind them the mayor tries his golden head on the statue backwards.",
+   "beat": "payoff",
+   "sfx": [
+    "grow_rise",
+    "pop",
+    "cheer"
+   ]
+  },
+  {
+   "id": "L30",
+   "speaker": "narrator",
+   "text": "But I'm still three lies short.",
+   "emotion": "deadpan",
+   "intensity": 0.5,
+   "pause_before": 0,
+   "pause_after": 0.1,
+   "see": "KITCHEN, same angle as frame one. Doll-size Max on a pile of books, chin at the table, a big bowl of bubbling green soup in front of him. Dot next to him is far taller. Stilts lie in the trash.",
+   "beat": "loop",
+   "sfx": []
+  },
+  {
+   "id": "L31",
+   "speaker": "dot",
+   "text": "Little brother... how's my soup?",
+   "emotion": "laughing",
+   "intensity": 0.5,
+   "pause_before": 0,
+   "pause_after": 0.2,
+   "see": "Dot, in a chef's hat too big for her, leans down to him with a ladle, smug, half a pencil behind her ear.",
+   "beat": "loop",
+   "sfx": [
+    "clock_tick"
+   ]
+  },
+  {
+   "id": "L32",
+   "speaker": "max",
+   "text": "Mm... yummy.",
+   "emotion": "nervous",
+   "intensity": 0.6,
+   "pause_before": 0,
+   "pause_after": 0.3,
+   "see": "Max swallows green soup with a terrible fake smile, and drops below the table edge. Only the spoon is left. The drop continues straight into Dad's drop in frame one.",
+   "beat": "loop",
+   "sfx": [
+    "shrink_slide",
+    "pop"
+   ]
+  }
+ ]
+}

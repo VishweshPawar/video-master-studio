@@ -1,0 +1,8 @@
+"""The pace step may only make a voice quicker. Two lines of the benchmark with short planned pauses: after pace.py nothing is longer.  python tests/test_pace.py"""
+import json, os, shutil, subprocess, sys
+R = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); B = R + '/studio/episodes/bench'; T = R + '/studio/episodes/pace_run'; V = R + '/studio/voice'; J = lambda f: json.load(open(f, encoding='utf8')); W = lambda n, d: json.dump(d, open(f'{T}/{n}.json', 'w'))
+shutil.rmtree(T, ignore_errors=True); os.makedirs(T + '/voice'); S = J(B + '/script.json'); S['lines'] = sorted(S['lines'], key=lambda l: -len(l['text']))[:2]; ids = [l['id'] for l in S['lines']]
+W('script', S); shutil.copy(B + '/cast.json', T); D = J(B + '/direction.json'); [D.setdefault(i, {}).update(gap=.12) for i in ids]; W('direction', D); K = J(B + '/picks.json'); [K[i].pop('gap', 0) for i in ids]; W('picks', {i: K[i] for i in ids})
+def build(p): subprocess.run([sys.executable, 'assemble.py', '--ep', T, '--cast', T + '/cast.json', '--direction', T + '/direction.json', '--picks', f'{T}/{p}.json'], cwd=V, check=True, capture_output=True); return {l['id']: l['end'] - l['start'] for l in J(T + '/timings.json')['lines']}
+a = build('picks'); subprocess.run([sys.executable, 'pace.py', '--ep', T, '--picks', T + '/picks.json', '--out', T + '/fast.json'], cwd=V, capture_output=True); b = build('fast'); bad = [i for i in ids if b[i] > a[i] + .02]
+print('FAIL' if bad else 'PASS', 'pace step never makes a line longer:', ', '.join(f'{i} {a[i]:.2f} -> {b[i]:.2f} s' for i in ids)); shutil.rmtree(T); sys.exit(1 if bad else 0)

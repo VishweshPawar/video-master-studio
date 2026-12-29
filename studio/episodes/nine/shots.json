@@ -1,0 +1,8437 @@
+{
+ "heights": {
+  "etta": 4.6,
+  "crumb": 4.95,
+  "man": 5.7
+ },
+ "captions": {
+  "keywords": [
+   "nine",
+   "mountains",
+   "ten",
+   "etta",
+   "biscuit",
+   "wind",
+   "barn",
+   "left",
+   "fastest",
+   "wait",
+   "name",
+   "lumps",
+   "eleven",
+   "number",
+   "one",
+   "ankles",
+   "lamp",
+   "moving",
+   "stopwatch",
+   "stopped",
+   "never",
+   "behind",
+   "counting",
+   "waiting",
+   "worst",
+   "lost",
+   "shhh",
+   "gate"
+  ]
+ },
+ "shots": [
+  {
+   "id": "S01",
+   "at": 0,
+   "set": "alp",
+   "light": "snowgold",
+   "size": "WS",
+   "why": "The impossible picture: a mountain comes home through a gate like a cow",
+   "cam": {
+    "pos": [
+     -2.5,
+     3.2,
+     66
+    ],
+    "look": [
+     -1.2,
+     22.5,
+     0
+    ],
+    "fov": 60
+   },
+   "mountains": [
+    {
+     "id": 1,
+     "pos": [
+      [
+       0,
+       [
+        0,
+        0,
+        -21
+       ],
+       "linear"
+      ],
+      [
+       "L01.w8",
+       [
+        0,
+        0,
+        0
+       ],
+       "linear"
+      ]
+     ],
+     "look": "crumb",
+     "smile": 0.55,
+     "phase": 0.12
+    },
+    {
+     "id": 9,
+     "pos": [
+      [
+       0,
+       [
+        -25.5,
+        0,
+        -40
+       ],
+       "linear"
+      ],
+      [
+       "L01.w8",
+       [
+        -23.5,
+        0,
+        -26
+       ],
+       "linear"
+      ]
+     ],
+     "smile": 0.5,
+     "look": "crumb"
+    },
+    {
+     "id": 2,
+     "pos": [
+      [
+       0,
+       [
+        31,
+        0,
+        -62
+       ],
+       "linear"
+      ],
+      [
+       "L01.w8",
+       [
+        30,
+        0,
+        -46
+       ],
+       "linear"
+      ]
+     ],
+     "look": "crumb"
+    },
+    {
+     "id": 8,
+     "pos": [
+      [
+       0,
+       [
+        -37,
+        0,
+        -128
+       ],
+       "linear"
+      ],
+      [
+       "L01.w8",
+       [
+        -36,
+        0,
+        -114
+       ],
+       "linear"
+      ]
+     ]
+    }
+   ],
+   "actors": [
+    {
+     "id": "crumb",
+     "pos": [
+      -8.4,
+      0,
+      31
+     ],
+     "yaw": 30,
+     "acts": [
+      {
+       "at": 0,
+       "pose": "crookstand",
+       "face": "happy",
+       "look": "m1"
+      }
+     ],
+     "hold": "crook"
+    }
+   ],
+   "props": [
+    {
+     "type": "gate",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "id": "gate",
+     "params": {
+      "open": 1
+     }
+    },
+    {
+     "type": "board",
+     "pos": [
+      -19.5,
+      4.9,
+      1.16
+     ],
+     "id": "board",
+     "params": {
+      "n": 7,
+      "small": 0,
+      "ghost": 0
+     }
+    }
+   ],
+   "wind": 0.12,
+   "plume": 0.5,
+   "noBlink": true,
+   "sfx": [
+    {
+     "at": 0.05,
+     "cue": "bell_herd",
+     "gain": 0.9
+    }
+   ]
+  },
+  {
+   "id": "S02",
+   "at": "L01.w4-0.1",
+   "set": "alp",
+   "light": "snowgold",
+   "size": "MS",
+   "why": "She is no higher than its toe, and pats it",
+   "cam": {
+    "pos": [
+     -3.526,
+     2.6,
+     32.146
+    ],
+    "look": [
+     0.5,
+     4.0,
+     16.0
+    ],
+    "fov": 38
+   },
+   "mountains": [
+    {
+     "id": 1,
+     "pos": [
+      14.6,
+      0,
+      6
+     ],
+     "look": "crumb",
+     "feet": {
+      "R": [
+       [
+        "L01.w4-0.1",
+        [
+         0,
+         5.5,
+         -7,
+         -8
+        ]
+       ],
+       [
+        "L01.w5+0.05",
+        [
+         0,
+         0,
+         0,
+         0
+        ],
+        "in"
+       ]
+      ]
+     }
+    }
+   ],
+   "actors": [
+    {
+     "id": "crumb",
+     "pos": [
+      -0.6,
+      0,
+      15.5
+     ],
+     "yaw": 12,
+     "acts": [
+      {
+       "at": "L01.w4-0.1",
+       "pose": "crookstand",
+       "face": "happy",
+       "look": [
+        8,
+        2,
+        14
+       ]
+      },
+      {
+       "at": "L01.w5+0.12",
+       "pose": "patside",
+       "face": "happy",
+       "look": "cam"
+      }
+     ],
+     "hold": "crook"
+    }
+   ],
+   "props": [
+    {
+     "type": "gate",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "id": "gate",
+     "params": {
+      "open": 1
+     }
+    }
+   ],
+   "wind": 0.12,
+   "dust": [
+    {
+     "at": "L01.w5+0.05",
+     "pos": [
+      8,
+      0,
+      15
+     ],
+     "k": 0.8
+    }
+   ],
+   "sfx": [
+    {
+     "at": "L01.w5+0.05",
+     "cue": "giant_step",
+     "gain": 0.9
+    },
+    {
+     "at": "L01.w6+0.1",
+     "cue": "pat"
+    },
+    {
+     "at": "L01.w7+0.1",
+     "cue": "pat"
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "at": "L02-0.12",
+   "set": "alp",
+   "light": "snowgold",
+   "size": "MS",
+   "why": "The count: the picture shows nine, her chalk makes ten. A red shoulder at the edge",
+   "cam": {
+    "pos": [
+     -23.14,
+     4.6,
+     24.481
+    ],
+    "look": [
+     -17.958,
+     2.701,
+     2.035
+    ],
+    "fov": 36
+   },
+   "actors": [
+    {
+     "id": "crumb",
+     "pos": [
+      -15.7,
+      0,
+      2.75
+     ],
+     "yaw": -8,
+     "acts": [
+      {
+       "at": "L02-0.12",
+       "pose": "chalkside",
+       "face": "neutral",
+       "look": [
+        -19.2,
+        5,
+        1
+       ]
+      },
+      {
+       "at": "L02.w2-0.32",
+       "pose": "chalkside",
+       "face": "smug",
+       "look": [
+        -12.6,
+        3.6,
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "id": "etta",
+     "pos": [
+      -14.5,
+      0,
+      5.6
+     ],
+     "yaw": 72,
+     "acts": [
+      {
+       "at": "L02-0.12",
+       "pose": "arms_crossed",
+       "face": "deadpan",
+       "look": [
+        -6,
+        4,
+        14
+       ]
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "type": "gate",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "id": "gate",
+     "params": {
+      "open": 1
+     }
+    },
+    {
+     "type": "board",
+     "pos": [
+      -19.5,
+      4.9,
+      1.16
+     ],
+     "id": "board",
+     "params": {
+      "n": [
+       [
+        "L02",
+        7.0
+       ],
+       [
+        "L02.w0+0.22",
+        8
+       ],
+       [
+        "L02.w1",
+        8
+       ],
+       [
+        "L02.w1+0.22",
+        9
+       ]
+      ],
+      "small": [
+       [
+        "L02.w2-0.05",
+        0
+       ],
+       [
+        "L02.w2+0.1",
+        1
+       ]
+      ]
+     }
+    }
+   ],
+   "wind": 0.12,
+   "sfx": [
+    {
+     "at": "L02",
+     "cue": "chalk_long"
+    },
+    {
+     "at": "L02.w1",
+     "cue": "chalk_long"
+    },
+    {
+     "at": "L02.w2-0.05",
+     "cue": "chalk_short"
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "at": "L02.w4",
+   "set": "alp",
+   "light": "snowgold",
+   "size": "MCU",
+   "why": "She calls somebody by the wrong name",
+   "cam": {
+    "pos": [
+     -18.204,
+     4.0,
+     12.358
+    ],
+    "look": [
+     -16.301,
+     3.564,
+     3.404
+    ],
+    "fov": 34
+   },
+   "actors": [
+    {
+     "id": "crumb",
+     "pos": [
+      -16.4,
+      0,
+      3.2
+     ],
+     "yaw": 10,
+     "acts": [
+      {
+       "at": "L02.w4",
+       "pose": "crookstand",
+       "face": "happy",
+       "look": [
+        -11,
+        4,
+        8
+       ]
+      },
+      {
+       "at": "L02.w6-0.1",
+       "pose": "crookstand",
+       "face": "smug",
+       "look": [
+        -11,
+        3.6,
+        8
+       ]
+      }
+     ],
+     "hold": "crook"
+    }
+   ],
+   "props": [
+    {
+     "type": "gate",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "id": "gate",
+     "params": {
+      "open": 1
+     }
+    },
+    {
+     "type": "board",
+     "pos": [
+      -19.5,
+      4.9,
+      1.16
+     ],
+     "id": "board",
+     "params": {
+      "n": 9,
+      "small": 1,
+      "ghost": 0
+     }
+    }
+   ],
+   "wind": 0.12
+  },
+  {
+   "id": "S05",
+   "at": "L03-0.1",
+   "set": "alp",
+   "light": "snowgold",
+   "size": "MCU",
+   "why": "The hero introduces herself: offended",
+   "cam": {
+    "pos": [
+     -11.129,
+     3.5,
+     13.343
+    ],
+    "look": [
+     -9.899,
+     3.43,
+     4.594
+    ],
+    "fov": 34
+   },
+   "actors": [
+    {
+     "id": "etta",
+     "pos": [
+      -9.8,
+      0,
+      4.6
+     ],
+     "yaw": -6,
+     "acts": [
+      {
+       "at": "L03-0.1",
+       "pose": "hips",
+       "face": "angry",
+       "look": "cam"
+      },
+      {
+       "at": "L03.w3-0.05",
+       "pose": "hips",
+       "face": "smug",
+       "look": "cam"
+      }
+     ]
+    }
+   ],
+   "mountains": [
+    {
+     "id": 2,
+     "pos": [
+      -10,
+      0,
+      -46
+     ],
+     "look": "etta",
+     "smile": 0.5
+    }
+   ],
+   "props": [
+    {
+     "type": "gate",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "id": "gate",
+     "params": {
+      "open": 0,
+      "bolt": 1
+     }
+    }
+   ],
+   "wind": 0.14,
+   "captionY": 0.775
+  },
+  {
+   "id": "S06",
+   "at": "L03.w5-0.1",
+   "set": "alp",
+   "light": "snowgold",
+   "size": "MS",
+   "why": "She is treated like the dog: pat and bone",
+   "cam": {
+    "pos": [
+     -10.795,
+     3.5,
+     19.053
+    ],
+    "look": [
+     -11.3,
+     2.636,
+     4.612
+    ],
+    "fov": 36
+   },
+   "actors": [
+    {
+     "id": "crumb",
+     "pos": [
+      -13.0,
+      0,
+      4.2
+     ],
+     "yaw": 58,
+     "acts": [
+      {
+       "at": "L03.w5-0.1",
+       "pose": "pat",
+       "face": "happy",
+       "look": "etta"
+      }
+     ]
+    },
+    {
+     "id": "etta",
+     "pos": [
+      -9.9,
+      0,
+      4.8
+     ],
+     "yaw": -14,
+     "acts": [
+      {
+       "at": "L03.w5-0.1",
+       "pose": "letterhold",
+       "face": "deadpan",
+       "look": "crumb"
+      },
+      {
+       "at": "L03.w7",
+       "pose": "letterhold",
+       "face": "deadpan",
+       "look": "cam"
+      }
+     ],
+     "hold": "bone"
+    }
+   ],
+   "mountains": [
+    {
+     "id": 2,
+     "pos": [
+      -10,
+      0,
+      -46
+     ],
+     "look": "etta",
+     "smile": 0.5
+    }
+   ],
+   "props": [
+    {
+     "type": "gate",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "id": "gate",
+     "params": {
+      "open": 0,
+      "bolt": 1
+     }
+    }
+   ],
+   "wind": 0.14,
+   "sfx": [
+    {
+     "at": "L03.w5+0.05",
+     "cue": "pat"
+    },
+    {
+     "at": "L03.w7+0.05",
+     "cue": "pat"
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "at": "L04-0.1",
+   "set": "alp",
+   "light": "snowlast",
+   "size": "WS",
+   "why": "The clock of the story: the last slice of sun",
+   "cam": {
+    "pos": [
+     4,
+     4.2,
+     27
+    ],
+    "look": [
+     -6.4,
+     8.6,
+     -13
+    ],
+    "fov": 46
+   },
+   "actors": [
+    {
+     "id": "etta",
+     "pos": [
+      1.4,
+      0,
+      9.5
+     ],
+     "yaw": 196,
+     "acts": [
+      {
+       "at": "L04-0.1",
+       "pose": "hips",
+       "face": "neutral",
+       "look": [
+        -20,
+        6,
+        -80
+       ]
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "type": "gate",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "id": "gate",
+     "params": {
+      "open": 0,
+      "bolt": 1
+     }
+    }
+   ],
+   "wind": 0.12,
+   "plume": 0.3,
+   "mountains": []
+  },
+  {
+   "id": "S08",
+   "at": "L04.w4-0.12",
+   "set": "alp",
+   "light": "storm",
+   "size": "WS",
+   "why": "Same frame, sun gone: the wind arrives from the right",
+   "cam": {
+    "pos": [
+     4,
+     4.2,
+     27
+    ],
+    "look": [
+     -6.4,
+     8.6,
+     -13
+    ],
+    "fov": 46
+   },
+   "actors": [
+    {
+     "id": "etta",
+     "pos": [
+      1.4,
+      0,
+      9.5
+     ],
+     "yaw": 120,
+     "acts": [
+      {
+       "at": "L04.w4-0.12",
+       "pose": "brace",
+       "face": "scared",
+       "look": [
+        20,
+        5,
+        10
+       ]
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "type": "gate",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "id": "gate",
+     "params": {
+      "open": 0,
+      "bolt": 1,
+      "rattle": 1
+     }
+    }
+   ],
+   "wind": [
+    [
+     "L04.w4-0.12",
+     0.25
+    ],
+    [
+     "L04.w4+0.18",
+     1
+    ]
+   ],
+   "sfx": [
+    {
+     "at": "L04.w4-0.05",
+     "cue": "gust",
+     "gain": 1
+    },
+    {
+     "at": "L04.w5+0.1",
+     "cue": "gate_rattle"
+    }
+   ]
+  },
+  {
+   "id": "S09",
+   "at": "L04.w7-0.12",
+   "set": "postcard",
+   "light": "snowgold",
+   "size": "INSERT",
+   "why": "The joke: where the barn landed",
+   "cam": {
+    "pos": [
+     0.0,
+     2.7,
+     19.094
+    ],
+    "look": [
+     0.0,
+     1.916,
+     0.454
+    ],
+    "fov": 34
+   },
+   "expK": 0.6,
+   "fogK": 0,
+   "actors": [],
+   "sfx": [
+    {
+     "at": "L04.w7-0.1",
+     "cue": "postcard"
+    }
+   ]
+  },
+  {
+   "id": "S10",
+   "at": "L05-0.12",
+   "set": "alp",
+   "light": "snowgold",
+   "size": "WS",
+   "why": "The walk: the row of giants always on the same side of her",
+   "cam": {
+    "pos": [
+     -0.5,
+     2.2,
+     -19.5
+    ],
+    "look": [
+     10.0,
+     25,
+     -124
+    ],
+    "fov": 60
+   },
+   "wind": 0.5,
+   "plume": 1.1,
+   "lee": {
+    "x": [
+     -160,
+     29.5
+    ],
+    "z": [
+     -330,
+     20
+    ],
+    "y": 62,
+    "soft": 1.6,
+    "k": 1
+   },
+   "lampI": 0,
+   "sfx": [
+    {
+     "at": "L05+0.35",
+     "cue": "giant_step",
+     "gain": 0.7
+    }
+   ],
+   "mountains": [
+    {
+     "id": 1,
+     "pos": [
+      [
+       "L05-0.12",
+       [
+        15,
+        0,
+        -126
+       ],
+       "linear"
+      ],
+      [
+       "L05.w5",
+       [
+        15,
+        0,
+        -120
+       ],
+       "linear"
+      ]
+     ],
+     "look": "crumb",
+     "smile": 0.5,
+     "phase": 0.4288,
+     "frost": null
+    },
+    {
+     "id": 2,
+     "pos": [
+      [
+       "L05-0.12",
+       [
+        -6,
+        0,
+        -205
+       ],
+       "linear"
+      ],
+      [
+       "L05.w5",
+       [
+        -6,
+        0,
+        -200
+       ],
+       "linear"
+      ]
+     ],
+     "frost": null
+    },
+    {
+     "id": 8,
+     "pos": [
+      [
+       "L05-0.12",
+       [
+        -14,
+        0,
+        -270
+       ],
+       "linear"
+      ],
+      [
+       "L05.w5",
+       [
+        -14,
+        0,
+        -265
+       ],
+       "linear"
+      ]
+     ],
+     "frost": null
+    }
+   ],
+   "actors": [
+    {
+     "id": "crumb",
+     "pos": [
+      -1.7,
+      0,
+      -35
+     ],
+     "yaw": 0,
+     "acts": [
+      {
+       "at": "L05-0.12",
+       "pose": "crookwalk",
+       "face": "happy",
+       "look": "m1",
+       "to": [
+        -1.7,
+        0,
+        -31.4
+       ],
+       "dur": 4.2
+      }
+     ],
+     "hold": "crook"
+    }
+   ]
+  },
+  {
+   "id": "S11",
+   "at": "L05.w5-0.12",
+   "set": "alp",
+   "light": "snowgold",
+   "size": "WS",
+   "why": "He shows his profile like a film star",
+   "cam": {
+    "pos": [
+     -10,
+     4,
+     -10
+    ],
+    "look": [
+     10.3,
+     17,
+     -55.7
+    ],
+    "fov": 52
+   },
+   "wind": 0.4,
+   "plume": 0.9,
+   "mountains": [
+    {
+     "id": 1,
+     "pos": [
+      16,
+      0,
+      -62
+     ],
+     "turn": [
+      [
+       "L05.w5-0.12",
+       -24
+      ],
+      [
+       "L05.w8",
+       26
+      ]
+     ],
+     "pitch": [
+      [
+       "L05.w5-0.12",
+       4
+      ],
+      [
+       "L05.w8",
+       -7
+      ]
+     ],
+     "lid": [
+      [
+       "L05.w5-0.12",
+       0.1
+      ],
+      [
+       "L05.w8",
+       0.45
+      ]
+     ],
+     "smile": [
+      [
+       "L05.w5-0.12",
+       0.5
+      ],
+      [
+       "L05.w8",
+       0.95
+      ]
+     ],
+     "brow": [
+      [
+       "L05.w5-0.12",
+       0
+      ],
+      [
+       "L05.w8",
+       0.7
+      ]
+     ],
+     "gaze": [
+      [
+       "L05.w5-0.12",
+       [
+        -0.4,
+        -0.3
+       ]
+      ],
+      [
+       "L05.w8+0.1",
+       [
+        -0.9,
+        -0.35
+       ]
+      ]
+     ]
+    }
+   ],
+   "actors": [
+    {
+     "id": "crumb",
+     "pos": [
+      -4.3,
+      0,
+      -30
+     ],
+     "yaw": 52,
+     "acts": [
+      {
+       "at": "L05.w5-0.12",
+       "pose": "crookstand",
+       "face": "laugh",
+       "look": "m1"
+      }
+     ],
+     "hold": "crook"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "L05.w8-0.1",
+     "cue": "creak_giant"
+    }
+   ]
+  },
+  {
+   "id": "S12",
+   "at": "L06-0.1",
+   "set": "alp",
+   "light": "snowgold",
+   "size": "WS",
+   "why": "One step, rest, one step, while Etta runs a whole lap, comes back white and shakes it off",
+   "cam": {
+    "pos": [
+     -0.4,
+     1.7,
+     4
+    ],
+    "look": [
+     1.6,
+     8.6,
+     -30
+    ],
+    "fov": 48
+   },
+   "wind": 0.7,
+   "lee": {
+    "x": [
+     -160,
+     30
+    ],
+    "z": [
+     -120,
+     10
+    ],
+    "y": 62,
+    "soft": 1.6,
+    "k": 1
+   },
+   "mountains": [
+    {
+     "id": 1,
+     "pos": [
+      [
+       "L06-0.1",
+       [
+        14.6,
+        0,
+        -36
+       ],
+       "linear"
+      ],
+      [
+       "L06.e+0.2",
+       [
+        14.6,
+        0,
+        -31.5
+       ],
+       "linear"
+      ]
+     ],
+     "look": "crumb",
+     "phase": 0.4096
+    }
+   ],
+   "actors": [
+    {
+     "id": "crumb",
+     "pos": [
+      -2.6,
+      0,
+      -24
+     ],
+     "yaw": 0,
+     "acts": [
+      {
+       "at": "L06-0.1",
+       "pose": "crookwalk",
+       "face": "neutral",
+       "look": null,
+       "to": [
+        -2.6,
+        0,
+        -21.6
+       ],
+       "dur": 2.0
+      }
+     ],
+     "hold": "crook"
+    },
+    {
+     "id": "etta",
+     "pos": [
+      -4.2,
+      0,
+      -19
+     ],
+     "yaw": 150,
+     "acts": [
+      {
+       "at": "L06-0.1",
+       "pose": "run",
+       "face": "grin",
+       "look": null,
+       "to": [
+        4.0,
+        0,
+        -52
+       ],
+       "dur": 0.4
+      },
+      {
+       "at": "L06+0.3",
+       "pose": "run",
+       "face": "grin",
+       "look": null,
+       "to": [
+        17,
+        0,
+        -54
+       ],
+       "dur": 0.08
+      },
+      {
+       "at": "L06+0.38",
+       "pose": "run",
+       "face": "grin",
+       "look": null,
+       "to": [
+        7.5,
+        0,
+        -15
+       ],
+       "dur": 0.06
+      },
+      {
+       "at": "L06+0.44",
+       "pose": "run",
+       "face": "yell",
+       "look": null,
+       "to": [
+        1.4,
+        0,
+        -13.4
+       ],
+       "dur": 0.34
+      },
+      {
+       "at": "L06+0.78",
+       "pose": "stand",
+       "face": "deadpan",
+       "look": "cam",
+       "yaw": 4
+      },
+      {
+       "at": "L06+1.02",
+       "pose": "stand",
+       "face": "deadpan",
+       "look": "cam",
+       "yaw": 50
+      },
+      {
+       "at": "L06+1.15",
+       "pose": "stand",
+       "face": "deadpan",
+       "look": "cam",
+       "yaw": -46
+      },
+      {
+       "at": "L06+1.28",
+       "pose": "stand",
+       "face": "grin",
+       "look": "cam",
+       "yaw": 6
+      }
+     ],
+     "wear": {
+      "snow": [
+       [
+        "L06-0.1",
+        false
+       ],
+       [
+        "L06+0.38",
+        true
+       ],
+       [
+        "L06+1.18",
+        false
+       ]
+      ]
+     }
+    }
+   ],
+   "dust": [
+    {
+     "at": "L06+0.76",
+     "pos": [
+      2.6,
+      0,
+      -13.6
+     ],
+     "k": 0.22
+    },
+    {
+     "at": "L06+1.08",
+     "pos": [
+      1.4,
+      3.6,
+      -15.2
+     ],
+     "k": 0.36
+    }
+   ],
+   "sfx": [
+    {
+     "at": "L06-0.05",
+     "cue": "footsteps_run",
+     "gain": 0.8
+    },
+    {
+     "at": "L06+0.75",
+     "cue": "whip_snow",
+     "gain": 0.8
+    }
+   ]
+  },
+  {
+   "id": "S13",
+   "at": "L07-0.1",
+   "set": "alp",
+   "light": "snowday",
+   "size": "MLS",
+   "why": "Speed: she outruns the camera",
+   "cam": {
+    "pos": [
+     -22.854,
+     2.4,
+     -7.574
+    ],
+    "look": [
+     -31.0,
+     2.7,
+     -18.0
+    ],
+    "fov": 36,
+    "move": {
+     "type": "follow",
+     "to": {
+      "pos": [
+       25.146,
+       2.4,
+       -7.574
+      ],
+      "look": [
+       18.2,
+       2.7,
+       -18.0
+      ]
+     },
+     "from_t": "L07-0.1",
+     "dur": 1.9,
+     "ease": "linear",
+     "why": "the camera has to run to keep her"
+    }
+   },
+   "wind": 0.1,
+   "actors": [
+    {
+     "id": "etta",
+     "pos": [
+      -31,
+      0,
+      -18
+     ],
+     "yaw": 90,
+     "acts": [
+      {
+       "at": "L07-0.1",
+       "pose": "run",
+       "face": "smug",
+       "look": null,
+       "to": [
+        17,
+        0,
+        -18
+       ],
+       "dur": 1.9
+      }
+     ]
+    }
+   ],
+   "mountains": [
+    {
+     "id": 4,
+     "pos": [
+      -78,
+      0,
+      -92
+     ],
+     "look": "etta"
+    },
+    {
+     "id": 6,
+     "pos": [
+      -40,
+      0,
+      -104
+     ],
+     "look": "etta"
+    },
+    {
+     "id": 2,
+     "pos": [
+      -112,
+      0,
+      -96
+     ],
+     "look": "etta"
+    }
+   ],
+   "dust": [
+    {
+     "at": "L07+0.10",
+     "pos": [
+      -27.44,
+      0,
+      -18
+     ],
+     "k": 0.6
+    },
+    {
+     "at": "L07+0.30",
+     "pos": [
+      -22.38,
+      0,
+      -18
+     ],
+     "k": 0.6
+    },
+    {
+     "at": "L07+0.50",
+     "pos": [
+      -17.32,
+      0,
+      -18
+     ],
+     "k": 0.6
+    },
+    {
+     "at": "L07+0.70",
+     "pos": [
+      -12.26,
+      0,
+      -18
+     ],
+     "k": 0.6
+    },
+    {
+     "at": "L07+0.90",
+     "pos": [
+      -7.2,
+      0,
+      -18
+     ],
+     "k": 0.6
+    },
+    {
+     "at": "L07+1.10",
+     "pos": [
+      -2.14,
+      0,
+      -18
+     ],
+     "k": 0.6
+    },
+    {
+     "at": "L07+1.30",
+     "pos": [
+      2.92,
+      0,
+      -18
+     ],
+     "k": 0.6
+    },
+    {
+     "at": "L07+1.50",
+     "pos": [
+      7.98,
+      0,
+      -18
+     ],
+     "k": 0.6
+    },
+    {
+     "at": "L07+1.70",
+     "pos": [
+      13.04,
+      0,
+      -18
+     ],
+     "k": 0.6
+    }
+   ],
+   "sfx": [
+    {
+     "at": "L07-0.05",
+     "cue": "footsteps_run",
+     "gain": 1
+    }
+   ]
+  },
+  {
+   "id": "S14",
+   "at": "L07.w7-0.12",
+   "set": "letterbox",
+   "light": "day",
+   "size": "MS",
+   "why": "He is still licking the stamp, she is back with the answer",
+   "cam": {
+    "pos": [
+     -1.566,
+     3.6,
+     16.364
+    ],
+    "look": [
+     -0.451,
+     2.776,
+     0.408
+    ],
+    "fov": 36
+   },
+   "wind": 0,
+   "actors": [
+    {
+     "id": "man",
+     "pos": [
+      1.25,
+      0,
+      0
+     ],
+     "yaw": -24,
+     "acts": [
+      {
+       "at": "L07.w7-0.12",
+       "pose": "lick",
+       "face": "blank",
+       "look": null
+      },
+      {
+       "at": "L07.w8+0.15",
+       "pose": "lick",
+       "face": "shocked",
+       "look": "etta"
+      }
+     ]
+    },
+    {
+     "id": "etta",
+     "pos": [
+      -9,
+      0,
+      1.3
+     ],
+     "yaw": 90,
+     "acts": [
+      {
+       "at": "L07.w7-0.12",
+       "pose": "run",
+       "face": "grin",
+       "look": "man",
+       "to": [
+        -2.3,
+        0,
+        1.2
+       ],
+       "dur": 0.34
+      },
+      {
+       "at": "L07.w8",
+       "pose": "giveL",
+       "face": "smug",
+       "look": "man",
+       "yaw": 30
+      },
+      {
+       "at": "L07.w11",
+       "pose": "giveL",
+       "face": "grin",
+       "look": "cam",
+       "yaw": 14
+      }
+     ],
+     "hold": {
+      "L": "letter"
+     }
+    }
+   ],
+   "dust": [
+    {
+     "at": "L07.w7+0.12",
+     "pos": [
+      -3.4,
+      0,
+      0.4
+     ],
+     "k": 0.35
+    }
+   ],
+   "sfx": [
+    {
+     "at": "L07.w7+0.1",
+     "cue": "snow_slide",
+     "gain": 0.7
+    },
+    {
+     "at": "L07.w11+0.05",
+     "cue": "watch_click"
+    }
+   ]
+  },
+  {
+   "id": "S15",
+   "at": "L08-0.1",
+   "set": "alp",
+   "light": "snowday",
+   "size": "MS",
+   "why": "Stopwatch, crook, idea",
+   "cam": {
+    "pos": [
+     -0.062,
+     3.0,
+     -12.478
+    ],
+    "look": [
+     0.551,
+     3.03,
+     -30.019
+    ],
+    "fov": 36
+   },
+   "wind": 0.12,
+   "mountains": [
+    {
+     "id": 1,
+     "pos": [
+      14.4,
+      0,
+      -45
+     ],
+     "look": "etta"
+    }
+   ],
+   "props": [
+    {
+     "type": "crook",
+     "pos": [
+      3.0,
+      3.2,
+      -33.4
+     ],
+     "id": "toe",
+     "rot": [
+      -10,
+      0,
+      -14
+     ]
+    }
+   ],
+   "actors": [
+    {
+     "id": "etta",
+     "pos": [
+      -0.9,
+      0,
+      -29.6
+     ],
+     "yaw": 16,
+     "acts": [
+      {
+       "at": "L08-0.1",
+       "pose": "watchlook",
+       "face": "deadpan",
+       "look": null
+      },
+      {
+       "at": "L08.w3-0.1",
+       "pose": "timid",
+       "face": "grin",
+       "look": [
+        5,
+        6.5,
+        -23
+       ]
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "at": "L08.w3-0.05",
+     "cue": "watch_click",
+     "gain": 0.8
+    }
+   ]
+  },
+  {
+   "id": "S16",
+   "at": "L08.w5-0.12",
+   "set": "alp",
+   "light": "snowday",
+   "size": "MS",
+   "why": "What she really wants: somebody bowing to her name",
+   "cam": {
+    "pos": [
+     -4.416,
+     2.7,
+     -18.68
+    ],
+    "look": [
+     -0.897,
+     2.978,
+     -29.509
+    ],
+    "fov": 36
+   },
+   "wind": 0.12,
+   "mountains": [
+    {
+     "id": 1,
+     "pos": [
+      14.4,
+      0,
+      -45
+     ],
+     "look": "etta"
+    }
+   ],
+   "actors": [
+    {
+     "id": "etta",
+     "pos": [
+      -1.1,
+      0,
+      -29.4
+     ],
+     "yaw": 14,
+     "acts": [
+      {
+       "at": "L08.w5-0.12",
+       "pose": "bow",
+       "face": "happy",
+       "look": "cam"
+      }
+     ]
+    },
+    {
+     "id": "crumb",
+     "pos": [
+      -6.4,
+      0,
+      -46
+     ],
+     "yaw": 64,
+     "acts": [
+      {
+       "at": "L08.w5-0.12",
+       "pose": "tieboot",
+       "face": "neutral",
+       "look": null
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "type": "crook",
+     "pos": [
+      3.0,
+      3.2,
+      -33.4
+     ],
+     "id": "toe",
+     "rot": [
+      -10,
+      0,
+      -14
+     ]
+    }
+   ],
+   "captionY": 0.775
+  },
+  {
+   "id": "S17",
+   "at": "L09-0.3",
+   "set": "alp",
+   "light": "snowday",
+   "size": "WS",
+   "why": "Mountains can run, and do not want to",
+   "cam": {
+    "pos": [
+     -2.6,
+     2.0,
+     -6
+    ],
+    "look": [
+     5.4,
+     14.6,
+     -56
+    ],
+    "fov": 56
+   },
+   "wind": 0.12,
+   "footDust": 0.9,
+   "mountains": [
+    {
+     "id": 1,
+     "pos": [
+      [
+       "L09-0.3",
+       [
+        13,
+        0,
+        -92
+       ],
+       "linear"
+      ],
+      [
+       "L09.e+0.1",
+       [
+        13,
+        0,
+        -62
+       ],
+       "linear"
+      ]
+     ],
+     "jog": 1,
+     "browA": -0.7,
+     "smile": -0.6,
+     "lid": 0,
+     "turn": 22,
+     "gaze": [
+      1,
+      0.1
+     ],
+     "phase": 0.0
+    },
+    {
+     "id": 9,
+     "pos": [
+      [
+       "L09-0.3",
+       [
+        -6,
+        0,
+        -66
+       ],
+       "linear"
+      ],
+      [
+       "L09.e+0.1",
+       [
+        -6,
+        0,
+        -38
+       ],
+       "linear"
+      ]
+     ],
+     "jog": 1,
+     "browA": -0.7,
+     "smile": -0.6,
+     "lid": 0,
+     "turn": 18,
+     "gaze": [
+      1,
+      0.3
+     ],
+     "phase": 0.3
+    },
+    {
+     "id": 8,
+     "pos": [
+      [
+       "L09-0.3",
+       [
+        -14,
+        0,
+        -150
+       ],
+       "linear"
+      ],
+      [
+       "L09.e+0.1",
+       [
+        -14,
+        0,
+        -118
+       ],
+       "linear"
+      ]
+     ],
+     "jog": 1,
+     "browA": -0.7,
+     "smile": -0.6,
+     "lid": 0,
+     "turn": 30,
+     "gaze": [
+      1,
+      0.1
+     ]
+    },
+    {
+     "id": 2,
+     "pos": [
+      [
+       "L09-0.3",
+       [
+        -32,
+        0,
+        -210
+       ],
+       "linear"
+      ],
+      [
+       "L09.e+0.1",
+       [
+        -32,
+        0,
+        -178
+       ],
+       "linear"
+      ]
+     ],
+     "jog": 1,
+     "browA": -0.7,
+     "smile": -0.6,
+     "lid": 0,
+     "turn": 30,
+     "gaze": [
+      1,
+      0.1
+     ]
+    }
+   ],
+   "actors": [
+    {
+     "id": "etta",
+     "pos": [
+      -0.4,
+      0,
+      -46
+     ],
+     "yaw": 0,
+     "acts": [
+      {
+       "at": "L09-0.3",
+       "pose": "run",
+       "face": "yell",
+       "look": [
+        6,
+        14,
+        -40
+       ],
+       "to": [
+        -1.0,
+        0,
+        -18
+       ],
+       "dur": 1.75
+      }
+     ],
+     "hold": "crook"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "L09-0.28",
+     "cue": "footsteps_run",
+     "gain": 0.8
+    },
+    {
+     "at": "L09-0.02",
+     "cue": "giant_step",
+     "gain": 0.7
+    },
+    {
+     "at": "L09+0.38",
+     "cue": "giant_step",
+     "gain": 0.8
+    },
+    {
+     "at": "L09+0.78",
+     "cue": "giant_step",
+     "gain": 0.7
+    },
+    {
+     "at": "L09-0.2",
+     "cue": "bell_herd",
+     "gain": 1
+    }
+   ]
+  },
+  {
+   "id": "S18",
+   "at": "L09.e+0.05",
+   "set": "alp",
+   "light": "snowday",
+   "size": "MLS",
+   "why": "What it costs: a foot catches her cape",
+   "cam": {
+    "pos": [
+     -5.4,
+     2.4,
+     -10
+    ],
+    "look": [
+     1.6,
+     4.2,
+     -29
+    ],
+    "fov": 44
+   },
+   "wind": 0.12,
+   "mountains": [
+    {
+     "id": 1,
+     "pos": [
+      11.6,
+      0,
+      -38
+     ],
+     "feet": {
+      "R": [
+       [
+        "L09.e+0.1",
+        [
+         0,
+         9,
+         -9,
+         -10
+        ]
+       ],
+       [
+        "L09.e+0.28",
+        [
+         0,
+         0,
+         0,
+         0
+        ],
+        "in"
+       ]
+      ],
+      "L": [
+       0,
+       0,
+       -10
+      ]
+     }
+    }
+   ],
+   "dust": [
+    {
+     "at": "L09.e+0.28",
+     "pos": [
+      4.5,
+      0,
+      -31
+     ],
+     "k": 1.1
+    }
+   ],
+   "actors": [
+    {
+     "id": "etta",
+     "pos": [
+      1.0,
+      0,
+      -28
+     ],
+     "yaw": -8,
+     "acts": [
+      {
+       "at": "L09.e+0.1",
+       "pose": "run",
+       "face": "yell",
+       "look": null,
+       "to": [
+        -0.2,
+        0,
+        -24.6
+       ],
+       "dur": 0.22
+      },
+      {
+       "at": "L09.e+0.32",
+       "pose": "blown",
+       "face": "shocked",
+       "look": "cam",
+       "yaw": -8
+      },
+      {
+       "at": "L09.e+0.55",
+       "pose": "run",
+       "face": "shocked",
+       "look": null,
+       "to": [
+        -4.6,
+        0,
+        -13
+       ],
+       "dur": 0.4
+      }
+     ],
+     "wear": {
+      "cape": [
+       [
+        "L09.e+0.1",
+        true
+       ],
+       [
+        "L09.e+0.36",
+        false
+       ]
+      ]
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "capefly",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "id": "cf",
+     "on": [
+      "L09.e+0.36",
+      "L09.e+0.85"
+     ],
+     "path": [
+      [
+       "L09.e+0.36",
+       [
+        1.4,
+        2.8,
+        -26.0
+       ],
+       0
+      ],
+      [
+       "L09.e+0.6",
+       [
+        2.4,
+        2.6,
+        -26.0
+       ],
+       40
+      ],
+      [
+       "L09.e+0.85",
+       [
+        3.0,
+        1.0,
+        -26.2
+       ],
+       70
+      ]
+     ],
+     "params": {
+      "dir": [
+       0.6,
+       0.1,
+       -0.4
+      ]
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "at": "L09.e+0.28",
+     "cue": "giant_step",
+     "gain": 1.1
+    },
+    {
+     "at": "L09.e+0.36",
+     "cue": "cloth_rip",
+     "gain": 1
+    }
+   ]
+  },
+  {
+   "id": "S19",
+   "at": "L09.e+0.7",
+   "set": "alp",
+   "light": "snowday",
+   "size": "WS",
+   "why": "The herd is gone, and she is left behind alone with the cape",
+   "cam": {
+    "pos": [
+     -1.0,
+     3.0,
+     -156.5
+    ],
+    "look": [
+     0.5,
+     4.5,
+     -138
+    ],
+    "fov": 48
+   },
+   "wind": 0.1,
+   "mountains": [
+    {
+     "id": 1,
+     "pos": [
+      [
+       "L09.e+0.7",
+       [
+        9,
+        0,
+        -18
+       ],
+       "linear"
+      ],
+      [
+       "L10",
+       [
+        9,
+        0,
+        -2
+       ],
+       "linear"
+      ]
+     ],
+     "jog": 1,
+     "browA": -0.7,
+     "smile": -0.6,
+     "lid": 0
+    },
+    {
+     "id": 8,
+     "pos": [
+      [
+       "L09.e+0.7",
+       [
+        -27,
+        0,
+        -6
+       ],
+       "linear"
+      ],
+      [
+       "L10",
+       [
+        -27,
+        0,
+        10
+       ],
+       "linear"
+      ]
+     ],
+     "jog": 1,
+     "browA": -0.7,
+     "smile": -0.6,
+     "lid": 0
+    },
+    {
+     "id": 9,
+     "pos": [
+      [
+       "L09.e+0.7",
+       [
+        -17,
+        0,
+        -62
+       ],
+       "linear"
+      ],
+      [
+       "L10",
+       [
+        -17,
+        0,
+        -46
+       ],
+       "linear"
+      ]
+     ],
+     "jog": 1,
+     "browA": -0.7,
+     "smile": -0.6,
+     "lid": 0
+    }
+   ],
+   "actors": [
+    {
+     "id": "crumb",
+     "pos": [
+      5.4,
+      0,
+      -137.6
+     ],
+     "yaw": -96,
+     "acts": [
+      {
+       "at": "L09.e+0.7",
+       "pose": "walk",
+       "face": "neutral",
+       "look": [
+        -3,
+        14,
+        -40
+       ],
+       "to": [
+        2.3,
+        0,
+        -138.6
+       ],
+       "dur": 0.75
+      },
+      {
+       "at": "L09.e+1.35",
+       "pose": "lean_in",
+       "face": "worried",
+       "look": [
+        -1.5,
+        0,
+        -141.5
+       ]
+      }
+     ]
+    },
+    {
+     "id": "etta",
+     "pos": [
+      -5.6,
+      0,
+      -112
+     ],
+     "yaw": 0,
+     "acts": [
+      {
+       "at": "L09.e+0.7",
+       "pose": "run",
+       "face": "yell",
+       "look": null,
+       "to": [
+        -6.4,
+        0,
+        -86
+       ],
+       "dur": 1.1
+      }
+     ],
+     "wear": {
+      "cape": false
+     },
+     "hold": "crook"
+    }
+   ],
+   "props": [
+    {
+     "type": "capelying",
+     "pos": [
+      -1.7,
+      0,
+      -142.2
+     ],
+     "id": "capelying",
+     "yaw": 20
+    }
+   ],
+   "sfx": [
+    {
+     "at": "L09.e+1.2",
+     "cue": "snow_step",
+     "gain": 1
+    }
+   ]
+  },
+  {
+   "id": "S20",
+   "at": "L10-0.4",
+   "set": "alp",
+   "light": "snowday",
+   "size": "MS",
+   "why": "The record: nine strokes, one stopwatch",
+   "cam": {
+    "pos": [
+     -15.962,
+     3.6,
+     24.569
+    ],
+    "look": [
+     -17.4,
+     3.13,
+     3.994
+    ],
+    "fov": 36
+   },
+   "wind": 0.1,
+   "actors": [
+    {
+     "id": "etta",
+     "pos": [
+      -7,
+      0,
+      1.6
+     ],
+     "yaw": -80,
+     "acts": [
+      {
+       "at": "L10-0.4",
+       "pose": "run",
+       "face": "grin",
+       "look": null,
+       "to": [
+        -15.4,
+        0,
+        3.3
+       ],
+       "dur": 0.34
+      },
+      {
+       "at": "L10-0.06",
+       "pose": "watchup",
+       "face": "laugh",
+       "look": "cam",
+       "yaw": 2
+      }
+     ],
+     "wear": {
+      "cape": false,
+      "watch": false
+     },
+     "hold": "stopwatch"
+    }
+   ],
+   "props": [
+    {
+     "type": "gate",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "id": "gate",
+     "params": {
+      "open": 1
+     }
+    },
+    {
+     "type": "board",
+     "pos": [
+      -19.5,
+      4.9,
+      1.16
+     ],
+     "id": "board",
+     "params": {
+      "n": 9,
+      "small": 0,
+      "ghost": 0
+     }
+    },
+    {
+     "type": "crook",
+     "pos": [
+      -13.8,
+      3.4,
+      2.3
+     ],
+     "id": "lean",
+     "rot": [
+      -9,
+      0,
+      5
+     ]
+    }
+   ],
+   "mountains": [
+    {
+     "id": 3,
+     "pos": [
+      -38,
+      0,
+      -44
+     ],
+     "look": "etta",
+     "browA": -0.5
+    }
+   ],
+   "dust": [
+    {
+     "at": "L10-0.05",
+     "pos": [
+      -13.6,
+      0,
+      3.4
+     ],
+     "k": 0.4
+    }
+   ],
+   "sfx": [
+    {
+     "at": "L10-0.38",
+     "cue": "snow_slide",
+     "gain": 0.9
+    },
+    {
+     "at": "L10-0.02",
+     "cue": "watch_click",
+     "gain": 1
+    }
+   ]
+  },
+  {
+   "id": "S21",
+   "at": "L11-0.1",
+   "set": "alp",
+   "light": "snowday",
+   "size": "WS",
+   "why": "A mountain says no: his foot fills the gate, his eyes are out on the plain",
+   "cam": {
+    "pos": [
+     -5.5,
+     2.8,
+     48
+    ],
+    "look": [
+     0.5,
+     18.5,
+     -6
+    ],
+    "fov": 54
+   },
+   "wind": 0.12,
+   "mountains": [
+    {
+     "id": 1,
+     "pos": [
+      0,
+      0,
+      -8
+     ],
+     "turn": [
+      [
+       "L11-0.1",
+       4
+      ],
+      [
+       "L11.w3",
+       34
+      ]
+     ],
+     "gaze": [
+      [
+       "L11-0.1",
+       [
+        0,
+        -0.3
+       ]
+      ],
+      [
+       "L11.w3",
+       [
+        1,
+        0.1
+       ]
+      ]
+     ],
+     "browA": -0.75,
+     "brow": 0.4,
+     "smile": -0.5,
+     "lid": 0
+    }
+   ],
+   "actors": [
+    {
+     "id": "etta",
+     "pos": [
+      -4.4,
+      0,
+      17
+     ],
+     "yaw": 150,
+     "acts": [
+      {
+       "at": "L11-0.1",
+       "pose": "both_up",
+       "face": "angry",
+       "look": "m1"
+      },
+      {
+       "at": "L11.w3",
+       "pose": "hips",
+       "face": "angry",
+       "look": "m1"
+      }
+     ],
+     "wear": {
+      "cape": false
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "gate",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "id": "gate",
+     "params": {
+      "open": 1
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "at": "L11.w2",
+     "cue": "creak_giant",
+     "gain": 1
+    }
+   ]
+  },
+  {
+   "id": "S22",
+   "at": "L12-0.1",
+   "set": "alp",
+   "light": "snowday",
+   "size": "MS",
+   "why": "She is sure of her number, so she pushes",
+   "cam": {
+    "pos": [
+     -4.771,
+     2.6,
+     9.414
+    ],
+    "look": [
+     -1.698,
+     3.07,
+     -8.009
+    ],
+    "fov": 36
+   },
+   "wind": 0.12,
+   "mountains": [
+    {
+     "id": 1,
+     "pos": [
+      8,
+      0,
+      -20.5
+     ],
+     "yaw": 75,
+     "look": [
+      210,
+      20,
+      -150
+     ],
+     "browA": -0.7,
+     "smile": -0.5
+    }
+   ],
+   "actors": [
+    {
+     "id": "etta",
+     "pos": [
+      -3.3,
+      0,
+      -7.8
+     ],
+     "yaw": 75,
+     "acts": [
+      {
+       "at": "L12-0.1",
+       "pose": "push",
+       "face": "angry",
+       "look": "cam",
+       "to": [
+        -2.8,
+        0,
+        -7.93
+       ],
+       "dur": 0.4,
+       "glide": true,
+       "yaw": 75
+      },
+      {
+       "at": "L12+0.45",
+       "pose": "push",
+       "face": "angry",
+       "look": "cam",
+       "to": [
+        -3.3,
+        0,
+        -7.8
+       ],
+       "dur": 0.12,
+       "glide": true,
+       "yaw": 75
+      },
+      {
+       "at": "L12+0.6",
+       "pose": "push",
+       "face": "angry",
+       "look": "cam",
+       "to": [
+        -2.7,
+        0,
+        -7.96
+       ],
+       "dur": 0.4,
+       "glide": true,
+       "yaw": 75
+      },
+      {
+       "at": "L12.w3-0.1",
+       "pose": "push",
+       "face": "yell",
+       "look": "cam",
+       "to": [
+        -2.4,
+        0,
+        -8.04
+       ],
+       "dur": 0.5,
+       "glide": true,
+       "yaw": 75
+      }
+     ],
+     "wear": {
+      "cape": false
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "gate",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "id": "gate",
+     "params": {
+      "open": 1
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "at": "L12+0.05",
+     "cue": "snow_slide",
+     "gain": 0.6
+    },
+    {
+     "at": "L12+0.65",
+     "cue": "snow_slide",
+     "gain": 0.6
+    }
+   ]
+  },
+  {
+   "id": "S23",
+   "at": "L13-0.08",
+   "set": "alp",
+   "light": "snowday",
+   "size": "WS",
+   "why": "He gives in, and she lands on her nose",
+   "cam": {
+    "pos": [
+     -5.73,
+     3.4,
+     14.275
+    ],
+    "look": [
+     -2.597,
+     3.58,
+     -8.022
+    ],
+    "fov": 38
+   },
+   "wind": 0.12,
+   "mountains": [
+    {
+     "id": 1,
+     "pos": [
+      [
+       "L13-0.08",
+       [
+        8,
+        0,
+        -20.5
+       ],
+       "linear"
+      ],
+      [
+       "L13.w3",
+       [
+        17,
+        0,
+        -17.5
+       ],
+       "linear"
+      ]
+     ],
+     "phase": 0.42,
+     "yaw": 75,
+     "look": [
+      210,
+      20,
+      -150
+     ],
+     "browA": -0.7,
+     "smile": -0.5
+    }
+   ],
+   "actors": [
+    {
+     "id": "etta",
+     "pos": [
+      -3.0,
+      0,
+      -7.9
+     ],
+     "yaw": 75,
+     "acts": [
+      {
+       "at": "L13-0.08",
+       "pose": "push",
+       "face": "shocked",
+       "look": null
+      },
+      {
+       "at": "L13+0.12",
+       "pose": "fall",
+       "face": "shocked",
+       "look": null,
+       "to": [
+        -1.2,
+        0,
+        -7.4
+       ],
+       "dur": 0.4
+      }
+     ],
+     "wear": {
+      "cape": false
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "gate",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "id": "gate",
+     "params": {
+      "open": 1
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "at": "L13.w2+0.1",
+     "cue": "giant_step",
+     "gain": 1
+    },
+    {
+     "at": "L13+0.5",
+     "cue": "tumble",
+     "gain": 0.8
+    }
+   ]
+  },
+  {
+   "id": "S24",
+   "at": "L13.w3-0.12",
+   "set": "alp",
+   "light": "snowday",
+   "size": "MCU",
+   "why": "The gate is shut at nine",
+   "cam": {
+    "pos": [
+     -0.399,
+     3.4,
+     13.518
+    ],
+    "look": [
+     -2.5,
+     3.004,
+     1.602
+    ],
+    "fov": 34
+   },
+   "wind": 0.12,
+   "actors": [
+    {
+     "id": "etta",
+     "pos": [
+      -3.3,
+      0,
+      2.6
+     ],
+     "yaw": 50,
+     "acts": [
+      {
+       "at": "L13.w3-0.12",
+       "pose": "slam",
+       "face": "smug",
+       "look": [
+        1.5,
+        3.2,
+        8
+       ]
+      },
+      {
+       "at": "L13.w5+0.18",
+       "pose": "hips",
+       "face": "smug",
+       "look": "cam"
+      }
+     ],
+     "wear": {
+      "cape": false
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "gate",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "id": "gate",
+     "params": {
+      "open": [
+       [
+        "L13.w3-0.4",
+        0.6
+       ],
+       [
+        "L13.w4+0.02",
+        0
+       ]
+      ],
+      "bolt": [
+       [
+        "L13.w5-0.02",
+        0
+       ],
+       [
+        "L13.w5+0.1",
+        1
+       ]
+      ]
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "at": "L13.w5+0.06",
+     "cue": "bolt",
+     "gain": 1
+    }
+   ]
+  },
+  {
+   "id": "S25",
+   "at": "L14-0.1",
+   "set": "alp",
+   "light": "snowday",
+   "size": "EWS",
+   "why": "The secret of the fence: it reaches their ankles",
+   "cam": {
+    "pos": [
+     -4,
+     13,
+     186
+    ],
+    "look": [
+     -4,
+     29,
+     40
+    ],
+    "fov": 54
+   },
+   "fogK": 0.45,
+   "wind": 0.12,
+   "plume": 0.3,
+   "mountains": [
+    {
+     "id": 3,
+     "pos": [
+      -42,
+      20,
+      20
+     ],
+     "look": "cam",
+     "smile": 0.45
+    },
+    {
+     "id": 6,
+     "pos": [
+      -20,
+      20,
+      20
+     ],
+     "look": "cam",
+     "smile": 0.45
+    },
+    {
+     "id": 8,
+     "pos": [
+      6,
+      20,
+      20
+     ],
+     "look": "cam",
+     "smile": 0.45
+    },
+    {
+     "id": 1,
+     "pos": [
+      35,
+      20,
+      20
+     ],
+     "look": "cam",
+     "smile": 0.45
+    },
+    {
+     "id": 7,
+     "pos": [
+      -34,
+      0,
+      52
+     ],
+     "look": "cam",
+     "smile": 0.45
+    },
+    {
+     "id": 2,
+     "pos": [
+      -8.5,
+      0,
+      52
+     ],
+     "look": "cam",
+     "smile": 0.45
+    },
+    {
+     "id": 4,
+     "pos": [
+      17,
+      0,
+      52
+     ],
+     "look": "cam",
+     "smile": 0.45
+    },
+    {
+     "id": 5,
+     "pos": [
+      38,
+      0,
+      50
+     ],
+     "look": "cam",
+     "smile": 0.45
+    },
+    {
+     "id": 9,
+     "pos": [
+      4,
+      0,
+      82
+     ],
+     "look": "cam",
+     "smile": 0.45
+    }
+   ],
+   "captionY": 0.8,
+   "props": [
+    {
+     "type": "nearfence",
+     "pos": [
+      0,
+      0,
+      96
+     ],
+     "id": "nearfence"
+    }
+   ],
+   "actors": [
+    {
+     "id": "etta",
+     "pos": [
+      -11,
+      0,
+      136
+     ],
+     "yaw": 0,
+     "acts": [
+      {
+       "at": "L14-0.1",
+       "pose": "hips",
+       "face": "neutral",
+       "look": "cam"
+      }
+     ],
+     "wear": {
+      "cape": false
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "at": "L14",
+     "cue": "bell_herd",
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "id": "S26",
+   "at": "L14.w6-0.12",
+   "set": "alp",
+   "light": "snowday",
+   "size": "MS",
+   "why": "We do not mention it: guilty eyes and a chewing goat",
+   "cam": {
+    "pos": [
+     20.307,
+     17,
+     129.359
+    ],
+    "look": [
+     25.608,
+     17.952,
+     78.924
+    ],
+    "fov": 34
+   },
+   "wind": 0.12,
+   "mountains": [
+    {
+     "id": 7,
+     "pos": [
+      24,
+      0,
+      70
+     ],
+     "gaze": [
+      [
+       "L14.w6-0.12",
+       [
+        0,
+        0.1
+       ]
+      ],
+      [
+       "L14.w8",
+       [
+        0,
+        0.1
+       ]
+      ],
+      [
+       "L14.w8+0.2",
+       [
+        -0.95,
+        0.35
+       ]
+      ]
+     ],
+     "smile": 0.7,
+     "brow": 0.6
+    },
+    {
+     "id": 8,
+     "pos": [
+      -2,
+      0,
+      24
+     ],
+     "look": "cam"
+    },
+    {
+     "id": 6,
+     "pos": [
+      46,
+      0,
+      20
+     ],
+     "look": "cam"
+    }
+   ],
+   "props": [
+    {
+     "type": "gate",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "id": "gate",
+     "params": {
+      "open": 0,
+      "bolt": 1
+     }
+    }
+   ],
+   "actors": [],
+   "sfx": [
+    {
+     "at": "L14.w9",
+     "cue": "goat",
+     "gain": 0.8
+    }
+   ]
+  },
+  {
+   "id": "S27",
+   "at": "L15-0.1",
+   "set": "alp",
+   "light": "snowday",
+   "size": "MS",
+   "why": "One frame, three times of day: she waits for praise",
+   "cam": {
+    "pos": [
+     -10.601,
+     3.9,
+     19.335
+    ],
+    "look": [
+     -13.895,
+     3.43,
+     5.249
+    ],
+    "fov": 36
+   },
+   "wind": 0.12,
+   "actors": [
+    {
+     "id": "etta",
+     "pos": [
+      -14.9,
+      1.25,
+      5.6
+     ],
+     "yaw": 44,
+     "acts": [
+      {
+       "at": "L15-0.1",
+       "pose": "sit",
+       "face": "grin",
+       "look": [
+        0,
+        5,
+        18
+       ]
+      }
+     ],
+     "wear": {
+      "cape": false
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "gate",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "id": "gate",
+     "params": {
+      "open": 0,
+      "bolt": 1
+     }
+    }
+   ]
+  },
+  {
+   "id": "S28",
+   "at": "L15.w6-0.1",
+   "set": "alp",
+   "light": "snowlast",
+   "size": "MS",
+   "why": "Same frame, the sun goes, and her smile with it",
+   "cam": {
+    "pos": [
+     -10.601,
+     3.9,
+     19.335
+    ],
+    "look": [
+     -13.895,
+     3.43,
+     5.249
+    ],
+    "fov": 36
+   },
+   "wind": 0.14,
+   "actors": [
+    {
+     "id": "etta",
+     "pos": [
+      -14.9,
+      1.25,
+      5.6
+     ],
+     "yaw": 44,
+     "acts": [
+      {
+       "at": "L15.w6-0.1",
+       "pose": "sit",
+       "face": "neutral",
+       "look": [
+        4,
+        4,
+        16
+       ]
+      }
+     ],
+     "wear": {
+      "cape": false
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "gate",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "id": "gate",
+     "params": {
+      "open": 0,
+      "bolt": 1
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "at": "L15.w6-0.05",
+     "cue": "bell_mid",
+     "gain": 0.4
+    }
+   ]
+  },
+  {
+   "id": "S29",
+   "at": "L15.w9-0.1",
+   "set": "alp",
+   "light": "snowblue",
+   "size": "MS",
+   "why": "Same frame, blue: the gate begins to rattle",
+   "cam": {
+    "pos": [
+     -10.601,
+     3.9,
+     19.335
+    ],
+    "look": [
+     -13.895,
+     3.43,
+     5.249
+    ],
+    "fov": 36
+   },
+   "wind": [
+    [
+     "L15.w9-0.1",
+     0.15
+    ],
+    [
+     "L15.e+0.5",
+     0.5
+    ]
+   ],
+   "actors": [
+    {
+     "id": "etta",
+     "pos": [
+      -14.9,
+      1.25,
+      5.6
+     ],
+     "yaw": 44,
+     "acts": [
+      {
+       "at": "L15.w9-0.1",
+       "pose": "sit",
+       "face": "worried",
+       "look": [
+        4,
+        4,
+        12
+       ]
+      }
+     ],
+     "wear": {
+      "cape": false
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "gate",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "id": "gate",
+     "params": {
+      "open": 0,
+      "bolt": 1,
+      "rattle": [
+       [
+        "L15.w12",
+        0
+       ],
+       [
+        "L15.e+0.1",
+        1
+       ]
+      ]
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "at": "L15.w13",
+     "cue": "gust",
+     "gain": 0.5
+    },
+    {
+     "at": "L15.e+0.05",
+     "cue": "gate_rattle",
+     "gain": 0.8
+    }
+   ]
+  },
+  {
+   "id": "S30",
+   "at": "L16-0.12",
+   "set": "alp",
+   "light": "storm",
+   "size": "WS",
+   "why": "One yellow dot in the black",
+   "cam": {
+    "pos": [
+     -6.8,
+     4.4,
+     14.5
+    ],
+    "look": [
+     2.6,
+     8.2,
+     -30
+    ],
+    "fov": 42,
+    "move": {
+     "type": "push",
+     "to": {
+      "pos": [
+       -6.0,
+       4.7,
+       11.4
+      ],
+      "look": [
+       2.4,
+       7.6,
+       -30
+      ]
+     },
+     "from_t": "L16-0.12",
+     "dur": 2.3,
+     "ease": "inout",
+     "why": "her eyes find the lamp"
+    }
+   },
+   "wind": 0.8,
+   "actors": [
+    {
+     "id": "etta",
+     "pos": [
+      -5.7,
+      0,
+      2.6
+     ],
+     "yaw": 172,
+     "acts": [
+      {
+       "at": "L16-0.12",
+       "pose": "stand",
+       "face": "scared",
+       "look": [
+        15,
+        6,
+        -90
+       ]
+      }
+     ],
+     "wear": {
+      "cape": false
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "gate",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "id": "gate",
+     "params": {
+      "open": 0,
+      "bolt": 1,
+      "rattle": 0.8
+     }
+    },
+    {
+     "type": "lantern",
+     "pos": [
+      15.4,
+      7.8,
+      -90
+     ],
+     "id": "far",
+     "scale": 1.8
+    }
+   ],
+   "lampGlow": 3.4,
+   "lampK": 2.4,
+   "sfx": [
+    {
+     "at": "L16-0.1",
+     "cue": "heartbeat",
+     "gain": 0.6
+    }
+   ]
+  },
+  {
+   "id": "S31",
+   "at": "L16.w4-0.12",
+   "set": "alp",
+   "light": "storm",
+   "size": "MS",
+   "why": "Hers: the crook she took still leans where she put it",
+   "cam": {
+    "pos": [
+     -9.301,
+     3.6,
+     23.23
+    ],
+    "look": [
+     -12.211,
+     4.788,
+     2.523
+    ],
+    "fov": 36
+   },
+   "wind": 0.7,
+   "actors": [
+    {
+     "id": "etta",
+     "pos": [
+      -10.9,
+      0,
+      3.3
+     ],
+     "yaw": -72,
+     "acts": [
+      {
+       "at": "L16.w4-0.12",
+       "pose": "timid",
+       "face": "shocked",
+       "look": [
+        -13.8,
+        7.0,
+        2.3
+       ]
+      },
+      {
+       "at": "L16.w4+0.35",
+       "pose": "timid",
+       "face": "sad",
+       "look": [
+        -13.8,
+        5.6,
+        2.3
+       ]
+      }
+     ],
+     "wear": {
+      "cape": false
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "gate",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "id": "gate",
+     "params": {
+      "open": 0,
+      "bolt": 1,
+      "rattle": 0.8
+     }
+    },
+    {
+     "type": "lantern",
+     "pos": [
+      -17.4,
+      8.4,
+      8.5
+     ],
+     "id": "lt",
+     "scale": 0.8
+    },
+    {
+     "type": "crook",
+     "pos": [
+      -13.8,
+      3.4,
+      2.3
+     ],
+     "id": "lean",
+     "rot": [
+      -9,
+      0,
+      5
+     ]
+    }
+   ],
+   "lampI": 2.6,
+   "lampR": 22,
+   "sfx": [
+    {
+     "at": "L16.w4+0.05",
+     "cue": "heartbeat",
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "id": "S32",
+   "at": "L16.w5-0.1",
+   "set": "alp",
+   "light": "storm",
+   "size": "WS",
+   "why": "The same dot in the same place. It does not move",
+   "cam": {
+    "pos": [
+     -6.8,
+     5.0,
+     14.5
+    ],
+    "look": [
+     2.2,
+     7.0,
+     -30
+    ],
+    "fov": 30
+   },
+   "wind": 0.8,
+   "actors": [
+    {
+     "id": "etta",
+     "pos": [
+      -5.3,
+      0,
+      2.9
+     ],
+     "yaw": 172,
+     "acts": [
+      {
+       "at": "L16.w5-0.1",
+       "pose": "timid",
+       "face": "scared",
+       "look": [
+        15,
+        6,
+        -90
+       ]
+      }
+     ],
+     "wear": {
+      "cape": false
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "gate",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "id": "gate",
+     "params": {
+      "open": 0,
+      "bolt": 1,
+      "rattle": 0.8
+     }
+    },
+    {
+     "type": "lantern",
+     "pos": [
+      15.4,
+      7.8,
+      -90
+     ],
+     "id": "far",
+     "scale": 1.8
+    }
+   ],
+   "lampGlow": 3.4,
+   "lampK": 2.4,
+   "captionY": 0.735,
+   "sfx": [
+    {
+     "at": "L16.w5",
+     "cue": "heartbeat",
+     "gain": 0.7
+    }
+   ]
+  },
+  {
+   "id": "S33",
+   "at": "L17-0.12",
+   "set": "alp",
+   "light": "storm",
+   "size": "MLS",
+   "why": "She does the one thing she can do",
+   "cam": {
+    "pos": [
+     -2.003,
+     2.6,
+     -4.544
+    ],
+    "look": [
+     -9.447,
+     2.8,
+     -15.111
+    ],
+    "fov": 36,
+    "move": {
+     "type": "follow",
+     "to": {
+      "pos": [
+       10.497,
+       2.6,
+       -4.544
+      ],
+      "look": [
+       3.053000000000001,
+       2.8,
+       -15.111
+      ]
+     },
+     "from_t": "L17-0.12",
+     "dur": 0.95,
+     "ease": "linear",
+     "why": "stays with her sprint"
+    }
+   },
+   "wind": 1,
+   "actors": [
+    {
+     "id": "etta",
+     "pos": [
+      -10,
+      0,
+      -15
+     ],
+     "yaw": 90,
+     "acts": [
+      {
+       "at": "L17-0.12",
+       "pose": "run",
+       "face": "yell",
+       "look": null,
+       "to": [
+        3,
+        0,
+        -15
+       ],
+       "dur": 0.95
+      }
+     ],
+     "wear": {
+      "cape": false
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "pole",
+     "pos": [
+      -12,
+      0,
+      -22
+     ],
+     "id": "pole",
+     "params": {
+      "wind": 1
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "at": "L17-0.1",
+     "cue": "footsteps_run",
+     "gain": 0.9
+    }
+   ]
+  },
+  {
+   "id": "S34",
+   "at": "L17.w3-0.1",
+   "set": "alp",
+   "light": "storm",
+   "size": "WS",
+   "why": "The wind throws her back",
+   "cam": {
+    "pos": [
+     4.172,
+     3.2,
+     11.762
+    ],
+    "look": [
+     -2.5,
+     3.9,
+     -15.0
+    ],
+    "fov": 38
+   },
+   "wind": 1,
+   "actors": [
+    {
+     "id": "etta",
+     "pos": [
+      0.5,
+      0,
+      -15
+     ],
+     "yaw": 90,
+     "acts": [
+      {
+       "at": "L17.w3-0.1",
+       "pose": "brace",
+       "face": "scared",
+       "look": null
+      },
+      {
+       "at": "L17.w4+0.02",
+       "pose": "blown",
+       "face": "shocked",
+       "look": null,
+       "to": [
+        -3.4,
+        0,
+        -14.5
+       ],
+       "dur": 0.62,
+       "glide": true,
+       "yaw": 90
+      }
+     ],
+     "wear": {
+      "cape": false
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "drift",
+     "pos": [
+      -6.6,
+      0,
+      -15.6
+     ],
+     "id": "drift"
+    }
+   ],
+   "dust": [
+    {
+     "at": "L17.w4+0.6",
+     "pos": [
+      -5.2,
+      0,
+      -14
+     ],
+     "k": 0.5
+    }
+   ],
+   "sfx": [
+    {
+     "at": "L17.w4",
+     "cue": "whip_snow",
+     "gain": 1
+    },
+    {
+     "at": "L17.w4+0.58",
+     "cue": "tumble",
+     "gain": 1
+    }
+   ]
+  },
+  {
+   "id": "S35",
+   "at": "L17.w8-0.1",
+   "set": "alp",
+   "light": "storm",
+   "size": "MCU",
+   "why": "Faster, the only answer she knows",
+   "cam": {
+    "pos": [
+     1.954,
+     3.0,
+     -7.721
+    ],
+    "look": [
+     -4.535,
+     3.36,
+     -15.079
+    ],
+    "fov": 34,
+    "move": {
+     "type": "follow",
+     "to": {
+      "pos": [
+       14.554,
+       3.0,
+       -7.721
+      ],
+      "look": [
+       8.065,
+       3.36,
+       -15.079
+      ]
+     },
+     "from_t": "L17.w8-0.1",
+     "dur": 1.575,
+     "ease": "linear",
+     "why": "stays with her sprint"
+    }
+   },
+   "wind": 1,
+   "actors": [
+    {
+     "id": "etta",
+     "pos": [
+      -4.6,
+      0,
+      -15
+     ],
+     "yaw": 90,
+     "acts": [
+      {
+       "at": "L17.w8-0.1",
+       "pose": "run",
+       "face": "angry",
+       "look": null,
+       "to": [
+        8.3,
+        0,
+        -15
+       ],
+       "dur": 1.575
+      }
+     ],
+     "wear": {
+      "cape": false
+     }
+    }
+   ],
+   "props": [],
+   "captionY": 0.76,
+   "sfx": [
+    {
+     "at": "L17.w8-0.08",
+     "cue": "footsteps_run",
+     "gain": 1
+    }
+   ]
+  },
+  {
+   "id": "S36",
+   "at": "L17.w11-0.1",
+   "set": "alp",
+   "light": "storm",
+   "size": "MS",
+   "why": "The wind takes the thing she trusts most",
+   "cam": {
+    "pos": [
+     9.386,
+     3.4,
+     0.546
+    ],
+    "look": [
+     -1.107,
+     4.056,
+     -15.01
+    ],
+    "fov": 36
+   },
+   "wind": 1,
+   "actors": [
+    {
+     "id": "etta",
+     "pos": [
+      0.3,
+      0,
+      -15
+     ],
+     "yaw": 60,
+     "acts": [
+      {
+       "at": "L17.w11-0.1",
+       "pose": "brace",
+       "face": "angry",
+       "look": null
+      },
+      {
+       "at": "L17.w12+0.18",
+       "pose": "reach",
+       "face": "shocked",
+       "look": [
+        -8,
+        8.5,
+        -6
+       ],
+       "yaw": -10
+      }
+     ],
+     "wear": {
+      "cape": false,
+      "watch": [
+       [
+        "L17.w11-0.1",
+        true
+       ],
+       [
+        "L17.w12",
+        false
+       ]
+      ]
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "stopwatch",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "id": "sw",
+     "on": [
+      "L17.w12",
+      "L18"
+     ],
+     "scale": 1.25,
+     "path": [
+      [
+       "L17.w12",
+       [
+        0.9,
+        3.4,
+        -13.7
+       ],
+       0
+      ],
+      [
+       "L17.w12+0.7",
+       [
+        -2.6,
+        7.4,
+        -11.8
+       ],
+       0,
+       "out"
+      ],
+      [
+       "L17.w12+1.25",
+       [
+        -9,
+        11,
+        -12
+       ],
+       0,
+       "in"
+      ]
+     ],
+     "rot": [
+      [
+       "L17.w12",
+       [
+        0,
+        0,
+        0
+       ]
+      ],
+      [
+       "L17.w12+1.25",
+       [
+        30,
+        50,
+        620
+       ],
+       "linear"
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "at": "L17.w12",
+     "cue": "watch_snap",
+     "gain": 1
+    },
+    {
+     "at": "L17.w12+0.1",
+     "cue": "whip_snow",
+     "gain": 0.8
+    }
+   ]
+  },
+  {
+   "id": "S37",
+   "at": "L18-0.2",
+   "set": "alp",
+   "light": "storm",
+   "size": "MCU",
+   "why": "Her voice does not reach either",
+   "cam": {
+    "pos": [
+     6.015,
+     3.1,
+     -5.482
+    ],
+    "look": [
+     -0.907,
+     3.312,
+     -15.01
+    ],
+    "fov": 34
+   },
+   "wind": 1,
+   "actors": [
+    {
+     "id": "etta",
+     "pos": [
+      -1.35,
+      0,
+      -14.85
+     ],
+     "yaw": 80,
+     "acts": [
+      {
+       "at": "L18-0.2",
+       "pose": "cling",
+       "face": "yell",
+       "look": [
+        40,
+        5,
+        0
+       ]
+      }
+     ],
+     "wear": {
+      "cape": false,
+      "watch": false
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "pole",
+     "pos": [
+      0.35,
+      0,
+      -15
+     ],
+     "id": "pole",
+     "params": {
+      "wind": 1
+     }
+    }
+   ]
+  },
+  {
+   "id": "S38",
+   "at": "L18.e+0.04",
+   "set": "alp",
+   "light": "storm",
+   "size": "WS",
+   "why": "The lamp stays where it is",
+   "cam": {
+    "pos": [
+     0,
+     3.8,
+     0
+    ],
+    "look": [
+     -1.4,
+     6.6,
+     -30
+    ],
+    "fov": 48
+   },
+   "wind": 1,
+   "actors": [
+    {
+     "id": "etta",
+     "pos": [
+      -2.6,
+      0,
+      -15
+     ],
+     "yaw": 120,
+     "acts": [
+      {
+       "at": "L18.e+0.04",
+       "pose": "cling",
+       "face": "scared",
+       "look": [
+        15,
+        6,
+        -90
+       ]
+      }
+     ],
+     "wear": {
+      "cape": false,
+      "watch": false
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "pole",
+     "pos": [
+      -1.2,
+      0,
+      -15
+     ],
+     "id": "pole",
+     "params": {
+      "wind": 1
+     }
+    },
+    {
+     "type": "lantern",
+     "pos": [
+      15.4,
+      7.8,
+      -90
+     ],
+     "id": "far",
+     "scale": 1.8
+    }
+   ],
+   "lampGlow": 3.4,
+   "lampK": 2.4
+  },
+  {
+   "id": "S39",
+   "at": "L19-0.15",
+   "set": "alp",
+   "light": "lee",
+   "size": "WS",
+   "why": "One huge foot goes over the ankle-high fence, without a sound",
+   "cam": {
+    "pos": [
+     -14,
+     8.2,
+     36
+    ],
+    "look": [
+     3.2,
+     11.5,
+     -11
+    ],
+    "fov": 56,
+    "move": {
+     "type": "shake",
+     "to": null,
+     "from_t": "L19.w5+0.18",
+     "dur": 0.35,
+     "ease": "inout",
+     "why": "his foot lands"
+    }
+   },
+   "wind": 1,
+   "lee": {
+    "x": [
+     -60,
+     3.0
+    ],
+    "z": [
+     -40,
+     16
+    ],
+    "y": 12,
+    "soft": 2.0,
+    "k": [
+     [
+      "L19.w6",
+      0
+     ],
+     [
+      "L19.w6+0.3",
+      0.55
+     ]
+    ]
+   },
+   "mountains": [
+    {
+     "id": 1,
+     "pos": [
+      [
+       "L19-0.15",
+       [
+        13.2,
+        0,
+        14
+       ]
+      ],
+      [
+       "L19.w2",
+       [
+        13.2,
+        0,
+        10
+       ]
+      ],
+      [
+       "L19.w5+0.1",
+       [
+        13.2,
+        0,
+        -2
+       ],
+       "out"
+      ],
+      [
+       "L19.e+0.5",
+       [
+        13.2,
+        0,
+        -3
+       ],
+       "out"
+      ]
+     ],
+     "yaw": 180,
+     "mv": 0,
+     "look": "etta",
+     "lift": [
+      [
+       "L19-0.15",
+       1
+      ],
+      [
+       "L19.w3",
+       5
+      ],
+      [
+       "L19.w5",
+       4
+      ],
+      [
+       "L19.w5+0.22",
+       0
+      ]
+     ],
+     "feet": {
+      "L": [
+       [
+        "L19-0.15",
+        [
+         0,
+         0,
+         2,
+         0
+        ]
+       ],
+       [
+        "L19.w2-0.12",
+        [
+         0,
+         0,
+         -3,
+         0
+        ]
+       ],
+       [
+        "L19.w3",
+        [
+         0,
+         7.5,
+         4,
+         -10
+        ]
+       ],
+       [
+        "L19.w5-0.1",
+        [
+         0,
+         8.0,
+         9,
+         6
+        ]
+       ],
+       [
+        "L19.w5+0.18",
+        [
+         0,
+         0,
+         11,
+         0
+        ],
+        "in"
+       ],
+       [
+        "L19.e+0.5",
+        [
+         0,
+         0,
+         10,
+         0
+        ]
+       ]
+      ],
+      "R": [
+       [
+        "L19-0.15",
+        [
+         0,
+         0,
+         4
+        ]
+       ],
+       [
+        "L19.w2",
+        [
+         0,
+         0,
+         0
+        ]
+       ],
+       [
+        "L19.w5+0.1",
+        [
+         0,
+         0,
+         -12
+        ],
+        "out"
+       ],
+       [
+        "L19.e+0.5",
+        [
+         0,
+         0,
+         -13
+        ],
+        "out"
+       ]
+      ]
+     }
+    }
+   ],
+   "actors": [
+    {
+     "id": "etta",
+     "pos": [
+      -5.6,
+      0,
+      -15
+     ],
+     "yaw": 80,
+     "acts": [
+      {
+       "at": "L19-0.15",
+       "pose": "cling",
+       "face": "scared",
+       "look": [
+        40,
+        5,
+        -40
+       ]
+      },
+      {
+       "at": "L19.w2",
+       "pose": "cling",
+       "face": "shocked",
+       "look": [
+        8,
+        12,
+        -4
+       ]
+      }
+     ],
+     "wear": {
+      "cape": false,
+      "watch": false
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "pole",
+     "pos": [
+      -3.9,
+      0,
+      -15
+     ],
+     "id": "pole",
+     "params": {
+      "wind": [
+       [
+        "L19.w6",
+        1
+       ],
+       [
+        "L19.w6+0.4",
+        0.4
+       ]
+      ]
+     }
+    },
+    {
+     "type": "gate",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "id": "gate",
+     "params": {
+      "open": 0,
+      "bolt": 1
+     }
+    }
+   ],
+   "dust": [
+    {
+     "at": "L19.w5+0.30",
+     "pos": [
+      9.5,
+      -0.6,
+      -9
+     ],
+     "k": 0.35
+    }
+   ],
+   "sfx": [
+    {
+     "at": "L19.w5+0.18",
+     "cue": "giant_step_soft",
+     "gain": 1
+    }
+   ]
+  },
+  {
+   "id": "S40",
+   "at": "L19.w7-0.12",
+   "set": "alp",
+   "light": "lee",
+   "size": "MCU",
+   "why": "Her braid drops, flakes fall straight down",
+   "cam": {
+    "pos": [
+     0.551,
+     3.3,
+     -6.326
+    ],
+    "look": [
+     -5.305,
+     3.28,
+     -15.008
+    ],
+    "fov": 34
+   },
+   "wind": 1,
+   "lee": {
+    "x": [
+     -60,
+     3.0
+    ],
+    "z": [
+     -40,
+     16
+    ],
+    "y": 12,
+    "soft": 2.0,
+    "k": [
+     [
+      "L19.w7-0.12",
+      0.35
+     ],
+     [
+      "L19.w9+0.12",
+      1
+     ]
+    ]
+   },
+   "mountains": [],
+   "actors": [
+    {
+     "id": "etta",
+     "pos": [
+      -5.6,
+      0,
+      -15
+     ],
+     "yaw": 78,
+     "acts": [
+      {
+       "at": "L19.w7-0.12",
+       "pose": "cling",
+       "face": "scared",
+       "look": null
+      },
+      {
+       "at": "L19.w9+0.05",
+       "pose": "timid",
+       "face": "shocked",
+       "look": [
+        -1,
+        9,
+        -6
+       ],
+       "yaw": 48
+      }
+     ],
+     "gust": [
+      [
+       "L19.w7-0.12",
+       0.95
+      ],
+      [
+       "L19.w9-0.05",
+       0.8
+      ],
+      [
+       "L19.w9+0.28",
+       0
+      ]
+     ],
+     "wear": {
+      "cape": false,
+      "watch": false
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "pole",
+     "pos": [
+      -3.9,
+      0,
+      -15
+     ],
+     "id": "pole",
+     "params": {
+      "wind": [
+       [
+        "L19.w9-0.05",
+        0.8
+       ],
+       [
+        "L19.w9+0.3",
+        0
+       ]
+      ]
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "at": "L19.w9+0.1",
+     "cue": "gust_stop",
+     "gain": 1
+    }
+   ]
+  },
+  {
+   "id": "S41",
+   "at": "L19.e+0.62",
+   "set": "alp",
+   "light": "lee",
+   "size": "WS",
+   "why": "Who it is: he looks down at her while the storm races over his head",
+   "cam": {
+    "pos": [
+     -34,
+     2,
+     -3
+    ],
+    "look": [
+     2.0,
+     14.2,
+     -19.5
+    ],
+    "fov": 58
+   },
+   "noBlink": true,
+   "wind": 1,
+   "lee": {
+    "x": [
+     -60,
+     3
+    ],
+    "z": [
+     -40,
+     14
+    ],
+    "y": 20,
+    "soft": 2.0,
+    "k": 1
+   },
+   "mountains": [
+    {
+     "id": 1,
+     "pos": [
+      13.2,
+      0,
+      -17
+     ],
+     "yaw": 180,
+     "turn": 84,
+     "pitch": 9,
+     "look": "etta",
+     "lid": 0.18,
+     "smile": 0.3,
+     "brow": 0.35
+    }
+   ],
+   "actors": [
+    {
+     "id": "etta",
+     "pos": [
+      -7.6,
+      0,
+      -15
+     ],
+     "yaw": 70,
+     "acts": [
+      {
+       "at": "L19.e+0.62",
+       "pose": "look_up",
+       "face": "shocked",
+       "look": "m1"
+      }
+     ],
+     "wear": {
+      "cape": false,
+      "watch": false
+     }
+    }
+   ],
+   "props": [],
+   "sfx": [
+    {
+     "at": "L19.e+0.7",
+     "cue": "breath_giant",
+     "gain": 0.6
+    }
+   ]
+  },
+  {
+   "id": "S42",
+   "at": "L20.w2-0.1",
+   "set": "alp",
+   "light": "snowlast",
+   "size": "WS",
+   "why": "The same walk again, and now we see what was flying over her",
+   "cam": {
+    "pos": [
+     -0.5,
+     2.2,
+     -19.5
+    ],
+    "look": [
+     10.0,
+     25,
+     -124
+    ],
+    "fov": 60
+   },
+   "wind": 1,
+   "bright": 4.6,
+   "puff": 0.12,
+   "plume": 1.2,
+   "fogK": 0.3,
+   "lee": {
+    "x": [
+     -160,
+     30
+    ],
+    "z": [
+     -330,
+     20
+    ],
+    "y": 57,
+    "soft": 1.6,
+    "k": 1
+   },
+   "gale": {
+    "wall": 31.5,
+    "top": 58,
+    "x": [
+     -70,
+     75
+    ],
+    "y": [
+     0,
+     96
+    ],
+    "z": [
+     -138,
+     -104
+    ],
+    "n": 520,
+    "k": 1
+   },
+   "sfx": [
+    {
+     "at": "L20-0.1",
+     "cue": "gust",
+     "gain": 0.7
+    }
+   ],
+   "mountains": [
+    {
+     "id": 1,
+     "pos": [
+      [
+       "L20.w2-0.1",
+       [
+        15,
+        0,
+        -126
+       ],
+       "linear"
+      ],
+      [
+       "L20.w8",
+       [
+        15,
+        0,
+        -120
+       ],
+       "linear"
+      ]
+     ],
+     "look": "crumb",
+     "smile": 0.5,
+     "phase": 0.3769,
+     "frost": 1
+    },
+    {
+     "id": 2,
+     "pos": [
+      [
+       "L20.w2-0.1",
+       [
+        -6,
+        0,
+        -205
+       ],
+       "linear"
+      ],
+      [
+       "L20.w8",
+       [
+        -6,
+        0,
+        -200
+       ],
+       "linear"
+      ]
+     ],
+     "frost": 1
+    },
+    {
+     "id": 8,
+     "pos": [
+      [
+       "L20.w2-0.1",
+       [
+        -14,
+        0,
+        -270
+       ],
+       "linear"
+      ],
+      [
+       "L20.w8",
+       [
+        -14,
+        0,
+        -265
+       ],
+       "linear"
+      ]
+     ],
+     "frost": 1
+    }
+   ],
+   "actors": [
+    {
+     "id": "crumb",
+     "pos": [
+      -1.7,
+      0,
+      -35
+     ],
+     "yaw": 0,
+     "acts": [
+      {
+       "at": "L20.w2-0.1",
+       "pose": "crookwalk",
+       "face": "happy",
+       "look": "m1",
+       "to": [
+        -1.7,
+        0,
+        -31.4
+       ],
+       "dur": 4.6
+      }
+     ],
+     "hold": "crook"
+    }
+   ]
+  },
+  {
+   "id": "S43",
+   "at": "L20.w7-0.05",
+   "set": "alp",
+   "light": "storm",
+   "size": "WS",
+   "why": "His other side: white, and nobody ever saw it",
+   "cam": {
+    "pos": [
+     62,
+     8,
+     34
+    ],
+    "look": [
+     17,
+     18.5,
+     -14
+    ],
+    "fov": 44
+   },
+   "wind": 1,
+   "puff": 0.18,
+   "fogK": 0.3,
+   "expK": 1.12,
+   "mountains": [
+    {
+     "id": 1,
+     "pos": [
+      14,
+      0,
+      -14
+     ],
+     "frost": 1,
+     "turn": 6,
+     "browA": -0.3,
+     "lid": [
+      [
+       "L20.w7-0.05",
+       0.35
+      ],
+      [
+       "L20.w9",
+       0.62
+      ]
+     ],
+     "look": [
+      0,
+      2,
+      -10
+     ],
+     "smile": 0.1
+    }
+   ],
+   "actors": [],
+   "sfx": [
+    {
+     "at": "L20.w7-0.05",
+     "cue": "gust",
+     "gain": 0.9
+    }
+   ]
+  },
+  {
+   "id": "S44",
+   "at": "L20.w11-0.12",
+   "set": "alp",
+   "light": "lee",
+   "size": "MS",
+   "why": "She understands",
+   "cam": {
+    "pos": [
+     5.552,
+     3.2,
+     -3.744
+    ],
+    "look": [
+     -0.605,
+     3.28,
+     -14.409
+    ],
+    "fov": 36
+   },
+   "wind": 1,
+   "lee": {
+    "x": [
+     -60,
+     6
+    ],
+    "z": [
+     -40,
+     16
+    ],
+    "y": 12,
+    "soft": 2.0,
+    "k": 1
+   },
+   "mountains": [
+    {
+     "id": 1,
+     "pos": [
+      14.6,
+      0,
+      -20
+     ],
+     "look": "etta"
+    }
+   ],
+   "actors": [
+    {
+     "id": "etta",
+     "pos": [
+      -1.0,
+      0,
+      -14.2
+     ],
+     "yaw": 66,
+     "acts": [
+      {
+       "at": "L20.w11-0.12",
+       "pose": "timid",
+       "face": "sad",
+       "look": [
+        8,
+        14,
+        -8
+       ]
+      }
+     ],
+     "wear": {
+      "cape": false,
+      "watch": false
+     }
+    }
+   ]
+  },
+  {
+   "id": "S45",
+   "at": "L21-0.1",
+   "set": "alp",
+   "light": "lee",
+   "size": "MS",
+   "why": "The fastest girl runs, and the slowest heel in the world is in her way",
+   "cam": {
+    "pos": [
+     4.015,
+     3.6,
+     9.787
+    ],
+    "look": [
+     6.199,
+     4.488,
+     -10.992
+    ],
+    "fov": 38
+   },
+   "wind": 1,
+   "lee": {
+    "x": [
+     -60,
+     60
+    ],
+    "z": [
+     -52,
+     30
+    ],
+    "y": 44,
+    "soft": 2.5,
+    "k": 1
+   },
+   "mountains": [
+    {
+     "id": 1,
+     "pos": [
+      18,
+      0,
+      -19
+     ],
+     "yaw": 90,
+     "feet": {
+      "R": [
+       0,
+       0,
+       -1.5
+      ]
+     }
+    },
+    {
+     "id": 2,
+     "pos": [
+      -20,
+      0,
+      -74
+     ],
+     "yaw": 90
+    },
+    {
+     "id": 8,
+     "pos": [
+      22,
+      0,
+      -84
+     ],
+     "yaw": 90
+    },
+    {
+     "id": 6,
+     "pos": [
+      60,
+      0,
+      -80
+     ],
+     "yaw": 90
+    }
+   ],
+   "actors": [
+    {
+     "id": "etta",
+     "pos": [
+      2.9,
+      0,
+      -11
+     ],
+     "yaw": 90,
+     "acts": [
+      {
+       "at": "L21-0.1",
+       "pose": "stand",
+       "face": "angry",
+       "look": [
+        30,
+        6,
+        -11
+       ]
+      },
+      {
+       "at": "L21.w1-0.05",
+       "pose": "run",
+       "face": "yell",
+       "look": null,
+       "to": [
+        7.6,
+        0,
+        -11
+       ],
+       "dur": 0.36
+      },
+      {
+       "at": "L21.w3+0.02",
+       "pose": "blown",
+       "face": "shocked",
+       "look": null,
+       "to": [
+        6.7,
+        0,
+        -11
+       ],
+       "dur": 0.26,
+       "glide": true,
+       "yaw": 90
+      },
+      {
+       "at": "L21.w6",
+       "pose": "stand",
+       "face": "deadpan",
+       "look": null
+      },
+      {
+       "at": "L21.w6+0.25",
+       "pose": "stand",
+       "face": "deadpan",
+       "look": "cam",
+       "yaw": 38
+      }
+     ],
+     "wear": {
+      "cape": false,
+      "watch": false,
+      "snow": [
+       [
+        "L21-0.1",
+        false
+       ],
+       [
+        "L21.w5",
+        true
+       ]
+      ]
+     }
+    }
+   ],
+   "dust": [
+    {
+     "at": "L21.w3",
+     "pos": [
+      8.6,
+      0,
+      -11
+     ],
+     "k": 0.3
+    },
+    {
+     "at": "L21.w5",
+     "pos": [
+      6.4,
+      0,
+      -10.8
+     ],
+     "k": 0.3
+    }
+   ],
+   "sfx": [
+    {
+     "at": "L21.w1",
+     "cue": "footsteps_run",
+     "gain": 0.7
+    },
+    {
+     "at": "L21.w3",
+     "cue": "tumble",
+     "gain": 1
+    },
+    {
+     "at": "L21.w5",
+     "cue": "whip_snow",
+     "gain": 0.7
+    }
+   ]
+  },
+  {
+   "id": "S46",
+   "at": "L21.w7-0.12",
+   "set": "alp",
+   "light": "lee",
+   "size": "WS",
+   "why": "One step. Wait. The fastest girl walks",
+   "cam": {
+    "pos": [
+     4.417,
+     3.4,
+     19.474
+    ],
+    "look": [
+     8.688,
+     9.373,
+     -10.916
+    ],
+    "fov": 42
+   },
+   "wind": 1,
+   "lee": {
+    "x": [
+     -60,
+     60
+    ],
+    "z": [
+     -52,
+     30
+    ],
+    "y": 44,
+    "soft": 2.5,
+    "k": 1
+   },
+   "mountains": [
+    {
+     "id": 1,
+     "pos": [
+      [
+       "L21.w7-0.12",
+       [
+        18,
+        0,
+        -19
+       ]
+      ],
+      [
+       "L21.w8",
+       [
+        18,
+        0,
+        -19
+       ]
+      ],
+      [
+       "L21.w10",
+       [
+        21.4,
+        0,
+        -19
+       ],
+       "inout"
+      ]
+     ],
+     "yaw": 90,
+     "mv": 0,
+     "look": [
+      60,
+      5,
+      -40
+     ],
+     "feet": {
+      "R": [
+       [
+        "L21.w7-0.12",
+        [
+         0,
+         0,
+         -1.5
+        ]
+       ],
+       [
+        "L21.w8-0.05",
+        [
+         0,
+         0,
+         -1.5
+        ]
+       ],
+       [
+        "L21.w9",
+        [
+         0,
+         3.6,
+         -1.5,
+         -9
+        ]
+       ],
+       [
+        "L21.w10-0.02",
+        [
+         0,
+         0,
+         -1.5,
+         0
+        ],
+        "in"
+       ]
+      ]
+     }
+    },
+    {
+     "id": 2,
+     "pos": [
+      -20,
+      0,
+      -74
+     ],
+     "yaw": 90
+    },
+    {
+     "id": 8,
+     "pos": [
+      22,
+      0,
+      -84
+     ],
+     "yaw": 90
+    },
+    {
+     "id": 6,
+     "pos": [
+      60,
+      0,
+      -80
+     ],
+     "yaw": 90
+    }
+   ],
+   "actors": [
+    {
+     "id": "etta",
+     "pos": [
+      4.2,
+      0,
+      -11
+     ],
+     "yaw": 80,
+     "acts": [
+      {
+       "at": "L21.w7-0.12",
+       "pose": "stand",
+       "face": "neutral",
+       "look": "m1",
+       "yaw": 80
+      },
+      {
+       "at": "L21.w10+0.05",
+       "pose": "walk",
+       "face": "neutral",
+       "look": "m1",
+       "to": [
+        7.6,
+        0,
+        -11
+       ],
+       "dur": 0.55
+      },
+      {
+       "at": "L21.w12+0.12",
+       "pose": "stand",
+       "face": "neutral",
+       "look": "m1",
+       "yaw": 70
+      },
+      {
+       "at": "L21.w13+0.1",
+       "pose": "stand",
+       "face": "relieved",
+       "look": "m1",
+       "yaw": 48
+      }
+     ],
+     "wear": {
+      "cape": false,
+      "watch": false
+     }
+    }
+   ],
+   "dust": [
+    {
+     "at": "L21.w10-0.02",
+     "pos": [
+      19,
+      0,
+      -7
+     ],
+     "k": 1.0
+    }
+   ],
+   "sfx": [
+    {
+     "at": "L21.w10-0.02",
+     "cue": "giant_step",
+     "gain": 0.9
+    },
+    {
+     "at": "L21.w10+0.2",
+     "cue": "snow_step",
+     "gain": 0.7
+    },
+    {
+     "at": "L21.w12",
+     "cue": "snow_step",
+     "gain": 0.7
+    }
+   ]
+  },
+  {
+   "id": "S47",
+   "at": "L22-0.1",
+   "set": "alp",
+   "light": "lee",
+   "size": "MCU",
+   "why": "She has to be slow enough to hear it",
+   "cam": {
+    "pos": [
+     4.366,
+     3.5,
+     -22.063
+    ],
+    "look": [
+     -1.404,
+     3.4,
+     -30.005
+    ],
+    "fov": 34
+   },
+   "mountains": [
+    {
+     "id": 1,
+     "pos": [
+      17,
+      0,
+      -40
+     ],
+     "yaw": 90
+    }
+   ],
+   "actors": [
+    {
+     "id": "etta",
+     "pos": [
+      -1.4,
+      0,
+      -30
+     ],
+     "yaw": 58,
+     "acts": [
+      {
+       "at": "L22-0.1",
+       "pose": "listen",
+       "face": "neutral",
+       "look": [
+        20,
+        4,
+        -20
+       ]
+      },
+      {
+       "at": "L22.w4",
+       "pose": "listen",
+       "face": "shocked",
+       "look": [
+        20,
+        4,
+        -16
+       ]
+      }
+     ],
+     "wear": {
+      "cape": false,
+      "watch": false
+     }
+    }
+   ],
+   "wind": 1,
+   "lee": {
+    "x": [
+     -120,
+     60
+    ],
+    "z": [
+     -90,
+     10
+    ],
+    "y": 26,
+    "soft": 3,
+    "k": 1
+   }
+  },
+  {
+   "id": "S48",
+   "at": "L22.w6-0.12",
+   "set": "alp",
+   "light": "lee",
+   "size": "WS",
+   "why": "There she is: chest-deep, in the light of one lamp",
+   "cam": {
+    "pos": [
+     -15,
+     8.8,
+     -21
+    ],
+    "look": [
+     -12.9,
+     5.0,
+     -46
+    ],
+    "fov": 40
+   },
+   "mountains": [
+    {
+     "id": 1,
+     "pos": [
+      15,
+      0,
+      -61
+     ],
+     "look": "crumb",
+     "yaw": -20
+    },
+    {
+     "id": 9,
+     "pos": [
+      -18.3,
+      2.3,
+      -55.6
+     ],
+     "look": "crumb",
+     "yaw": 4
+    },
+    {
+     "id": 8,
+     "pos": [
+      -17,
+      0,
+      -98
+     ],
+     "look": "crumb"
+    }
+   ],
+   "props": [
+    {
+     "type": "pit",
+     "pos": [
+      -14,
+      0,
+      -46
+     ],
+     "id": "pit"
+    }
+   ],
+   "lampI": 3.2,
+   "actors": [
+    {
+     "id": "crumb",
+     "pos": [
+      -14,
+      0,
+      -46
+     ],
+     "yaw": -14,
+     "acts": [
+      {
+       "at": "L22.w6-0.12",
+       "pose": "lampup",
+       "face": "neutral",
+       "look": [
+        -23,
+        4,
+        -37
+       ]
+      }
+     ],
+     "hold": {
+      "R": "lantern",
+      "L": "capehand"
+     },
+     "wear": {
+      "belt": false,
+      "snow": true
+     }
+    },
+    {
+     "id": "etta",
+     "pos": [
+      -11.4,
+      0,
+      -34.2
+     ],
+     "yaw": 196,
+     "acts": [
+      {
+       "at": "L22.w6-0.12",
+       "pose": "stand",
+       "face": "shocked",
+       "look": "crumb"
+      }
+     ],
+     "wear": {
+      "cape": false,
+      "watch": false
+     }
+    }
+   ],
+   "wind": 1,
+   "lee": {
+    "x": [
+     -120,
+     60
+    ],
+    "z": [
+     -90,
+     10
+    ],
+    "y": 26,
+    "soft": 3,
+    "k": 1
+   }
+  },
+  {
+   "id": "S49",
+   "at": "L23-0.12",
+   "set": "alp",
+   "light": "lee",
+   "size": "MS",
+   "why": "She counts toes with the lamp",
+   "cam": {
+    "pos": [
+     -16.35,
+     5.8,
+     -28.832
+    ],
+    "look": [
+     -15.752,
+     3.73,
+     -45.945
+    ],
+    "fov": 36
+   },
+   "mountains": [
+    {
+     "id": 1,
+     "pos": [
+      15,
+      0,
+      -61
+     ],
+     "look": "crumb",
+     "yaw": -20
+    },
+    {
+     "id": 9,
+     "pos": [
+      -18.3,
+      2.3,
+      -55.6
+     ],
+     "look": "crumb",
+     "yaw": 4
+    },
+    {
+     "id": 8,
+     "pos": [
+      -17,
+      0,
+      -98
+     ],
+     "look": "crumb"
+    }
+   ],
+   "props": [
+    {
+     "type": "pit",
+     "pos": [
+      -14,
+      0,
+      -46
+     ],
+     "id": "pit"
+    }
+   ],
+   "lampI": 2.2,
+   "actors": [
+    {
+     "id": "crumb",
+     "pos": [
+      -14,
+      0,
+      -46
+     ],
+     "yaw": 0,
+     "acts": [
+      {
+       "at": "L23-0.12",
+       "pose": "lampup",
+       "face": "neutral",
+       "look": [
+        -26,
+        12,
+        -44
+       ],
+       "yaw": -20
+      },
+      {
+       "at": "L23.w1-0.1",
+       "pose": "lampup",
+       "face": "neutral",
+       "look": [
+        -21,
+        4.6,
+        -45
+       ],
+       "yaw": -52
+      }
+     ],
+     "hold": {
+      "R": "lantern",
+      "L": "capehand"
+     },
+     "wear": {
+      "belt": false,
+      "snow": true
+     }
+    }
+   ],
+   "wind": 1,
+   "lee": {
+    "x": [
+     -120,
+     60
+    ],
+    "z": [
+     -90,
+     10
+    ],
+    "y": 26,
+    "soft": 3,
+    "k": 1
+   }
+  },
+  {
+   "id": "S50",
+   "at": "L23.w2-0.1",
+   "set": "alp",
+   "light": "lee",
+   "size": "MS",
+   "why": "Nobody here: the same picture as S58 later, only the place beside her is empty",
+   "cam": {
+    "pos": [
+     -11.451,
+     5.8,
+     -31.209
+    ],
+    "look": [
+     -12.449,
+     3.707,
+     -45.487
+    ],
+    "fov": 36
+   },
+   "mountains": [
+    {
+     "id": 1,
+     "pos": [
+      15,
+      0,
+      -61
+     ],
+     "look": "crumb",
+     "yaw": -20
+    },
+    {
+     "id": 9,
+     "pos": [
+      -18.3,
+      2.3,
+      -55.6
+     ],
+     "look": "crumb",
+     "yaw": 4
+    },
+    {
+     "id": 8,
+     "pos": [
+      -17,
+      0,
+      -98
+     ],
+     "look": "crumb"
+    }
+   ],
+   "props": [
+    {
+     "type": "pit",
+     "pos": [
+      -14,
+      0,
+      -46
+     ],
+     "id": "pit"
+    }
+   ],
+   "lampI": 3.0,
+   "actors": [
+    {
+     "id": "crumb",
+     "pos": [
+      -14,
+      0,
+      -46
+     ],
+     "yaw": 16,
+     "acts": [
+      {
+       "at": "L23.w2-0.1",
+       "pose": "lampup",
+       "face": "worried",
+       "look": [
+        -9.2,
+        3.7,
+        -42.6
+       ],
+       "yaw": 30
+      },
+      {
+       "at": "L23.w3+0.15",
+       "pose": "lampup",
+       "face": "sad",
+       "look": [
+        -9.2,
+        2.2,
+        -42.6
+       ],
+       "yaw": 30
+      }
+     ],
+     "hold": {
+      "R": "lantern",
+      "L": "capehand"
+     },
+     "wear": {
+      "belt": false,
+      "snow": true
+     }
+    }
+   ],
+   "wind": 1,
+   "lee": {
+    "x": [
+     -120,
+     60
+    ],
+    "z": [
+     -90,
+     10
+    ],
+    "y": 26,
+    "soft": 3,
+    "k": 1
+   }
+  },
+  {
+   "id": "S51",
+   "at": "L23.w5-0.12",
+   "set": "alp",
+   "light": "lee",
+   "size": "CU",
+   "why": "She starts again. She will not come in at nine",
+   "cam": {
+    "pos": [
+     -13.395,
+     5.0,
+     -37.349
+    ],
+    "look": [
+     -13.998,
+     3.802,
+     -45.969
+    ],
+    "fov": 32
+   },
+   "mountains": [
+    {
+     "id": 1,
+     "pos": [
+      15,
+      0,
+      -61
+     ],
+     "look": "crumb",
+     "yaw": -20
+    },
+    {
+     "id": 9,
+     "pos": [
+      -18.3,
+      2.3,
+      -55.6
+     ],
+     "look": "crumb",
+     "yaw": 4
+    },
+    {
+     "id": 8,
+     "pos": [
+      -17,
+      0,
+      -98
+     ],
+     "look": "crumb"
+    }
+   ],
+   "props": [
+    {
+     "type": "pit",
+     "pos": [
+      -14,
+      0,
+      -46
+     ],
+     "id": "pit"
+    }
+   ],
+   "lampI": 2.0,
+   "actors": [
+    {
+     "id": "crumb",
+     "pos": [
+      -14,
+      0,
+      -46
+     ],
+     "yaw": 0,
+     "acts": [
+      {
+       "at": "L23.w5-0.12",
+       "pose": "lampup",
+       "face": "sad",
+       "look": [
+        -26,
+        4.5,
+        -38
+       ],
+       "yaw": -22
+      },
+      {
+       "at": "L23.w6-0.1",
+       "pose": "lampup",
+       "face": "worried",
+       "look": [
+        -12,
+        4.5,
+        -30
+       ],
+       "yaw": 4
+      }
+     ],
+     "hold": {
+      "R": "lantern",
+      "L": "capehand"
+     },
+     "wear": {
+      "belt": false,
+      "snow": true
+     }
+    }
+   ],
+   "wind": 1,
+   "lee": {
+    "x": [
+     -120,
+     60
+    ],
+    "z": [
+     -90,
+     10
+    ],
+    "y": 26,
+    "soft": 3,
+    "k": 1
+   }
+  },
+  {
+   "id": "S52",
+   "at": "L24-0.12",
+   "set": "alp",
+   "light": "lee",
+   "size": "CU",
+   "why": "She hears who is being waited for",
+   "cam": {
+    "pos": [
+     -15.157,
+     3.9,
+     -39.237
+    ],
+    "look": [
+     -9.208,
+     3.324,
+     -44.593
+    ],
+    "fov": 32
+   },
+   "mountains": [
+    {
+     "id": 1,
+     "pos": [
+      15,
+      0,
+      -61
+     ],
+     "look": "crumb",
+     "yaw": -20
+    },
+    {
+     "id": 9,
+     "pos": [
+      -18.3,
+      2.3,
+      -55.6
+     ],
+     "look": "crumb",
+     "yaw": 4
+    },
+    {
+     "id": 8,
+     "pos": [
+      -17,
+      0,
+      -98
+     ],
+     "look": "crumb"
+    }
+   ],
+   "props": [
+    {
+     "type": "pit",
+     "pos": [
+      -14,
+      0,
+      -46
+     ],
+     "id": "pit"
+    },
+    {
+     "type": "lantern",
+     "pos": [
+      -14.399999999999999,
+      8.6,
+      -41.6
+     ],
+     "id": "warm",
+     "scale": 1
+    }
+   ],
+   "lampI": 2.0,
+   "lampGlow": 0,
+   "actors": [
+    {
+     "id": "etta",
+     "pos": [
+      -9.2,
+      0,
+      -44.6
+     ],
+     "yaw": -92,
+     "acts": [
+      {
+       "at": "L24-0.12",
+       "pose": "timid",
+       "face": "worried",
+       "look": [
+        -14,
+        4.0,
+        -44
+       ]
+      },
+      {
+       "at": "L24.w2",
+       "pose": "timid",
+       "face": "sad",
+       "look": [
+        -14,
+        3,
+        -44
+       ]
+      }
+     ],
+     "wear": {
+      "cape": false,
+      "watch": false
+     }
+    }
+   ],
+   "wind": 1,
+   "lee": {
+    "x": [
+     -120,
+     60
+    ],
+    "z": [
+     -90,
+     10
+    ],
+    "y": 26,
+    "soft": 3,
+    "k": 1
+   }
+  },
+  {
+   "id": "S53",
+   "at": "L24.w3-0.15",
+   "set": "alp",
+   "light": "lee",
+   "size": "INSERT",
+   "why": "The red cape in the old hand",
+   "cam": {
+    "pos": [
+     -10.359,
+     4.2,
+     -37.833
+    ],
+    "look": [
+     -12.475,
+     1.844,
+     -45.212
+    ],
+    "fov": 32
+   },
+   "props": [
+    {
+     "type": "pit",
+     "pos": [
+      -14,
+      0,
+      -46
+     ],
+     "id": "pit"
+    }
+   ],
+   "lampI": 1.6,
+   "actors": [
+    {
+     "id": "crumb",
+     "pos": [
+      -14,
+      0,
+      -46
+     ],
+     "yaw": 0,
+     "acts": [
+      {
+       "at": "L24.w3-0.15",
+       "pose": "lampup",
+       "face": "neutral",
+       "look": [
+        -26,
+        4,
+        -38
+       ],
+       "yaw": 0
+      }
+     ],
+     "hold": {
+      "R": "lantern",
+      "L": "capehand"
+     },
+     "wear": {
+      "belt": false,
+      "snow": true
+     }
+    }
+   ],
+   "wind": 1,
+   "lee": {
+    "x": [
+     -120,
+     60
+    ],
+    "z": [
+     -90,
+     10
+    ],
+    "y": 26,
+    "soft": 3,
+    "k": 1
+   }
+  },
+  {
+   "id": "S54",
+   "at": "L25-0.35",
+   "set": "alp",
+   "light": "lee",
+   "size": "MS",
+   "why": "She answers the register",
+   "cam": {
+    "pos": [
+     -16.411,
+     4.0,
+     -36.591
+    ],
+    "look": [
+     -9.21,
+     3.136,
+     -44.589
+    ],
+    "fov": 34
+   },
+   "mountains": [
+    {
+     "id": 1,
+     "pos": [
+      15,
+      0,
+      -61
+     ],
+     "look": "crumb",
+     "yaw": -20
+    },
+    {
+     "id": 9,
+     "pos": [
+      -18.3,
+      2.3,
+      -55.6
+     ],
+     "look": "crumb",
+     "yaw": 4
+    },
+    {
+     "id": 8,
+     "pos": [
+      -17,
+      0,
+      -98
+     ],
+     "look": "crumb"
+    }
+   ],
+   "props": [
+    {
+     "type": "pit",
+     "pos": [
+      -14,
+      0,
+      -46
+     ],
+     "id": "pit"
+    },
+    {
+     "type": "lantern",
+     "pos": [
+      -14.399999999999999,
+      8.6,
+      -41.6
+     ],
+     "id": "warm",
+     "scale": 1
+    }
+   ],
+   "lampI": 2.2,
+   "lampGlow": 0,
+   "actors": [
+    {
+     "id": "etta",
+     "pos": [
+      -9.2,
+      0,
+      -44.6
+     ],
+     "yaw": -84,
+     "acts": [
+      {
+       "at": "L25-0.35",
+       "pose": "timid",
+       "face": "worried",
+       "look": [
+        -14,
+        4.0,
+        -44
+       ]
+      },
+      {
+       "at": "L25-0.12",
+       "pose": "halfup",
+       "face": "worried",
+       "look": [
+        -14,
+        4.0,
+        -44
+       ]
+      }
+     ],
+     "wear": {
+      "cape": false,
+      "watch": false
+     }
+    }
+   ],
+   "wind": 1,
+   "lee": {
+    "x": [
+     -120,
+     60
+    ],
+    "z": [
+     -90,
+     10
+    ],
+    "y": 26,
+    "soft": 3,
+    "k": 1
+   }
+  },
+  {
+   "id": "S55",
+   "at": "L25.e+0.4",
+   "set": "alp",
+   "light": "snowgold",
+   "size": "MS",
+   "why": "The second shot again, but now the look goes on: the tenth was always a girl",
+   "cam": {
+    "pos": [
+     -23.14,
+     4.6,
+     24.481
+    ],
+    "look": [
+     -17.958,
+     2.701,
+     2.035
+    ],
+    "fov": 36,
+    "move": {
+     "type": "follow",
+     "to": {
+      "pos": [
+       -15.908,
+       3.9,
+       16.218
+      ],
+      "look": [
+       -14.992,
+       3.39,
+       5.179
+      ],
+      "fov": 36
+     },
+     "from_t": "L25.e+0.4+0.62",
+     "dur": 0.42,
+     "ease": "inout",
+     "why": "from the small stroke to the girl it stands for"
+    }
+   },
+   "wind": 0.12,
+   "actors": [
+    {
+     "id": "crumb",
+     "pos": [
+      -15.7,
+      0,
+      2.75
+     ],
+     "yaw": -8,
+     "acts": [
+      {
+       "at": "L25.e+0.4",
+       "pose": "chalkside",
+       "face": "neutral",
+       "look": [
+        -19.2,
+        5,
+        1
+       ]
+      },
+      {
+       "at": "L25.e+0.4+0.12",
+       "pose": "chalkside",
+       "face": "smug",
+       "look": "etta"
+      },
+      {
+       "at": "L25.e+0.4+0.95",
+       "pose": "chalkside",
+       "face": "grin",
+       "look": "etta"
+      }
+     ]
+    },
+    {
+     "id": "etta",
+     "pos": [
+      -14.5,
+      0,
+      5.6
+     ],
+     "yaw": 72,
+     "acts": [
+      {
+       "at": "L25.e+0.4",
+       "pose": "arms_crossed",
+       "face": "deadpan",
+       "look": [
+        -6,
+        4,
+        14
+       ]
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "type": "gate",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "id": "gate",
+     "params": {
+      "open": 1
+     }
+    },
+    {
+     "type": "board",
+     "pos": [
+      -19.5,
+      4.9,
+      1.16
+     ],
+     "id": "board",
+     "params": {
+      "n": 9,
+      "small": [
+       [
+        "L25.e+0.4+0.14",
+        0
+       ],
+       [
+        "L25.e+0.4+0.34",
+        1
+       ]
+      ]
+     }
+    }
+   ],
+   "noCaption": true,
+   "noBlink": true,
+   "sfx": [
+    {
+     "at": "L25.e+0.4+0.14",
+     "cue": "chalk_short",
+     "gain": 1
+    }
+   ]
+  },
+  {
+   "id": "S56",
+   "at": "L26-0.35",
+   "set": "alp",
+   "light": "lee",
+   "size": "CU",
+   "why": "She lowers the lamp. She knew the name all along",
+   "cam": {
+    "pos": [
+     -9.545,
+     4.5,
+     -38.457
+    ],
+    "look": [
+     -13.893,
+     3.8,
+     -45.988
+    ],
+    "fov": 32
+   },
+   "mountains": [
+    {
+     "id": 1,
+     "pos": [
+      15,
+      0,
+      -61
+     ],
+     "look": "crumb",
+     "yaw": -20
+    },
+    {
+     "id": 9,
+     "pos": [
+      -18.3,
+      2.3,
+      -55.6
+     ],
+     "look": "crumb",
+     "yaw": 4
+    },
+    {
+     "id": 8,
+     "pos": [
+      -17,
+      0,
+      -98
+     ],
+     "look": "crumb"
+    }
+   ],
+   "props": [
+    {
+     "type": "pit",
+     "pos": [
+      -14,
+      0,
+      -46
+     ],
+     "id": "pit"
+    }
+   ],
+   "lampI": 2.0,
+   "actors": [
+    {
+     "id": "crumb",
+     "pos": [
+      -14,
+      0,
+      -46
+     ],
+     "yaw": 40,
+     "acts": [
+      {
+       "at": "L26-0.35",
+       "pose": "lampup",
+       "face": "shocked",
+       "look": [
+        -9.2,
+        4.0,
+        -44.6
+       ],
+       "yaw": 52
+      },
+      {
+       "at": "L26-0.12",
+       "pose": "lamplow",
+       "face": "relieved",
+       "look": [
+        -9.2,
+        4.0,
+        -44.6
+       ],
+       "yaw": 60
+      },
+      {
+       "at": "L26.w3",
+       "pose": "lamplow",
+       "face": "happy",
+       "look": [
+        -9.2,
+        4.0,
+        -44.6
+       ],
+       "yaw": 60
+      }
+     ],
+     "hold": {
+      "R": "lantern",
+      "L": "capehand"
+     },
+     "wear": {
+      "belt": false,
+      "snow": true
+     }
+    }
+   ],
+   "wind": 1,
+   "lee": {
+    "x": [
+     -120,
+     60
+    ],
+    "z": [
+     -90,
+     10
+    ],
+    "y": 26,
+    "soft": 3,
+    "k": 1
+   }
+  },
+  {
+   "id": "S57",
+   "at": "L26.w4-0.12",
+   "set": "alp",
+   "light": "lee",
+   "size": "MS",
+   "why": "She shakes the lost cape open",
+   "cam": {
+    "pos": [
+     -14.017,
+     6.8,
+     -33.072
+    ],
+    "look": [
+     -12.708,
+     3.573,
+     -45.525
+    ],
+    "fov": 36
+   },
+   "mountains": [
+    {
+     "id": 1,
+     "pos": [
+      15,
+      0,
+      -61
+     ],
+     "look": "crumb",
+     "yaw": -20
+    },
+    {
+     "id": 9,
+     "pos": [
+      -18.3,
+      2.3,
+      -55.6
+     ],
+     "look": "crumb",
+     "yaw": 4
+    },
+    {
+     "id": 8,
+     "pos": [
+      -17,
+      0,
+      -98
+     ],
+     "look": "crumb"
+    }
+   ],
+   "props": [
+    {
+     "type": "pit",
+     "pos": [
+      -14,
+      0,
+      -46
+     ],
+     "id": "pit"
+    },
+    {
+     "type": "lantern",
+     "pos": [
+      -17.0,
+      3.0,
+      -42.8
+     ],
+     "id": "gnd",
+     "scale": 1
+    }
+   ],
+   "lampI": 2.4,
+   "actors": [
+    {
+     "id": "crumb",
+     "pos": [
+      -14,
+      0,
+      -46
+     ],
+     "yaw": 54,
+     "acts": [
+      {
+       "at": "L26.w4-0.12",
+       "pose": "hold_forward",
+       "face": "happy",
+       "look": "etta"
+      }
+     ],
+     "hold": "capeopen",
+     "wear": {
+      "belt": false,
+      "snow": true
+     }
+    },
+    {
+     "id": "etta",
+     "pos": [
+      -10.7,
+      0,
+      -45.4
+     ],
+     "yaw": -50,
+     "acts": [
+      {
+       "at": "L26.w4-0.12",
+       "pose": "timid",
+       "face": "worried",
+       "look": [
+        -12.8,
+        3.4,
+        -45
+       ]
+      },
+      {
+       "at": "L26.w5",
+       "pose": "timid",
+       "face": "shocked",
+       "look": [
+        -12.8,
+        3.4,
+        -45
+       ]
+      }
+     ],
+     "wear": {
+      "cape": false,
+      "watch": false
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "at": "L26.w4-0.05",
+     "cue": "cloth_flap",
+     "gain": 0.9
+    }
+   ],
+   "wind": 1,
+   "lee": {
+    "x": [
+     -120,
+     60
+    ],
+    "z": [
+     -90,
+     10
+    ],
+    "y": 26,
+    "soft": 3,
+    "k": 1
+   }
+  },
+  {
+   "id": "S58",
+   "at": "L26.w7-0.08",
+   "set": "alp",
+   "light": "lee",
+   "size": "MCU",
+   "why": "It swings round her and settles where it belongs",
+   "cam": {
+    "pos": [
+     -11.434,
+     5.6,
+     -33.833
+    ],
+    "look": [
+     -12.25,
+     3.7,
+     -45.5
+    ],
+    "fov": 36
+   },
+   "mountains": [
+    {
+     "id": 1,
+     "pos": [
+      15,
+      0,
+      -61
+     ],
+     "look": "crumb",
+     "yaw": -20
+    },
+    {
+     "id": 9,
+     "pos": [
+      -18.3,
+      2.3,
+      -55.6
+     ],
+     "look": "crumb",
+     "yaw": 4
+    },
+    {
+     "id": 8,
+     "pos": [
+      -17,
+      0,
+      -98
+     ],
+     "look": "crumb"
+    }
+   ],
+   "props": [
+    {
+     "type": "pit",
+     "pos": [
+      -14,
+      0,
+      -46
+     ],
+     "id": "pit"
+    },
+    {
+     "type": "lantern",
+     "pos": [
+      -17.0,
+      3.0,
+      -42.8
+     ],
+     "id": "gnd",
+     "scale": 1
+    }
+   ],
+   "lampI": 2.4,
+   "actors": [
+    {
+     "id": "crumb",
+     "pos": [
+      -14,
+      0,
+      -46
+     ],
+     "yaw": 8,
+     "acts": [
+      {
+       "at": "L26.w7-0.08",
+       "pose": "armround",
+       "face": "smug",
+       "look": [
+        -11.8,
+        4.4,
+        -37
+       ]
+      }
+     ],
+     "wear": {
+      "belt": false,
+      "snow": true
+     }
+    },
+    {
+     "id": "etta",
+     "pos": [
+      -10.7,
+      0,
+      -45.4
+     ],
+     "yaw": -12,
+     "acts": [
+      {
+       "at": "L26.w7-0.08",
+       "pose": "timid",
+       "face": "worried",
+       "look": [
+        -12.8,
+        4.2,
+        -41
+       ]
+      },
+      {
+       "at": "L26.w7+0.28",
+       "pose": "timid",
+       "face": "happy",
+       "look": [
+        -12.8,
+        4.2,
+        -41
+       ]
+      }
+     ],
+     "gust": [
+      [
+       "L26.w7-0.08",
+       1
+      ],
+      [
+       "L26.w7+0.06",
+       0.95
+      ],
+      [
+       "L26.e-0.05",
+       0
+      ]
+     ],
+     "wear": {
+      "watch": false
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "at": "L26.w7",
+     "cue": "cloth_flap",
+     "gain": 0.6
+    }
+   ],
+   "wind": 1,
+   "lee": {
+    "x": [
+     -120,
+     60
+    ],
+    "z": [
+     -90,
+     10
+    ],
+    "y": 26,
+    "soft": 3,
+    "k": 1
+   }
+  },
+  {
+   "id": "S59",
+   "at": "L27-0.1",
+   "set": "alp",
+   "light": "lee",
+   "size": "WS",
+   "why": "The walk again, now with two",
+   "cam": {
+    "pos": [
+     -0.4,
+     1.7,
+     4
+    ],
+    "look": [
+     1.6,
+     8.6,
+     -30
+    ],
+    "fov": 48
+   },
+   "wind": 1,
+   "lee": {
+    "x": [
+     -60,
+     3.2
+    ],
+    "z": [
+     -80,
+     8
+    ],
+    "y": 17,
+    "soft": 2,
+    "k": 1
+   },
+   "mountains": [
+    {
+     "id": 1,
+     "pos": [
+      [
+       "L27-0.1",
+       [
+        14.6,
+        0,
+        -36
+       ],
+       "linear"
+      ],
+      [
+       "L27.w4",
+       [
+        14.6,
+        0,
+        -32.5
+       ],
+       "linear"
+      ]
+     ],
+     "look": "crumb",
+     "phase": 0.4169,
+     "frost": 1
+    },
+    {
+     "id": 2,
+     "pos": [
+      [
+       "L27-0.1",
+       [
+        13,
+        0,
+        -86
+       ],
+       "linear"
+      ],
+      [
+       "L27.w4",
+       [
+        13,
+        0,
+        -83
+       ],
+       "linear"
+      ]
+     ],
+     "look": "crumb",
+     "frost": 1
+    }
+   ],
+   "actors": [
+    {
+     "id": "crumb",
+     "pos": [
+      -3.6,
+      0,
+      -19.2
+     ],
+     "yaw": 0,
+     "acts": [
+      {
+       "at": "L27-0.1",
+       "pose": "armsh",
+       "face": "happy",
+       "look": "etta",
+       "to": [
+        -3.6,
+        0,
+        -17.4
+       ],
+       "dur": 1.6
+      }
+     ],
+     "hold": {
+      "R": "lantern"
+     },
+     "wear": {
+      "belt": false
+     }
+    },
+    {
+     "id": "etta",
+     "pos": [
+      -0.45,
+      0,
+      -18.6
+     ],
+     "yaw": 0,
+     "acts": [
+      {
+       "at": "L27-0.1",
+       "pose": "walk",
+       "face": "happy",
+       "look": [
+        1.5,
+        5,
+        8
+       ],
+       "to": [
+        -0.45,
+        0,
+        -16.8
+       ],
+       "dur": 1.6
+      }
+     ],
+     "wear": {
+      "watch": false
+     }
+    }
+   ],
+   "lampI": 2.2,
+   "sfx": [
+    {
+     "at": "L27+0.55",
+     "cue": "giant_step",
+     "gain": 0.7
+    }
+   ]
+  },
+  {
+   "id": "S60",
+   "at": "L27.w3-0.12",
+   "set": "alp",
+   "light": "lee",
+   "size": "MS",
+   "why": "Her worst time, her best face",
+   "cam": {
+    "pos": [
+     -2.223,
+     3.3,
+     -3.467
+    ],
+    "look": [
+     -1.75,
+     2.96,
+     -17.003
+    ],
+    "fov": 36
+   },
+   "wind": 1,
+   "lee": {
+    "x": [
+     -60,
+     8
+    ],
+    "z": [
+     -50,
+     8
+    ],
+    "y": 17,
+    "soft": 2,
+    "k": 1
+   },
+   "mountains": [
+    {
+     "id": 1,
+     "pos": [
+      [
+       "L27.w3-0.12",
+       [
+        16,
+        0,
+        -34
+       ],
+       "linear"
+      ],
+      [
+       "L28",
+       [
+        16,
+        0,
+        -30.5
+       ],
+       "linear"
+      ]
+     ],
+     "phase": 0.1,
+     "frost": 1
+    }
+   ],
+   "actors": [
+    {
+     "id": "crumb",
+     "pos": [
+      -3.6,
+      0,
+      -18
+     ],
+     "yaw": 6,
+     "acts": [
+      {
+       "at": "L27.w3-0.12",
+       "pose": "armsh",
+       "face": "happy",
+       "look": null,
+       "to": [
+        -3.6,
+        0,
+        -15.4
+       ],
+       "dur": 2.4
+      }
+     ],
+     "hold": {
+      "R": "lantern"
+     },
+     "wear": {
+      "belt": false
+     }
+    },
+    {
+     "id": "etta",
+     "pos": [
+      -0.45,
+      0,
+      -17.6
+     ],
+     "yaw": -4,
+     "acts": [
+      {
+       "at": "L27.w3-0.12",
+       "pose": "walk",
+       "face": "deadpan",
+       "look": "cam",
+       "to": [
+        -0.45,
+        0,
+        -15.0
+       ],
+       "dur": 2.4
+      },
+      {
+       "at": "L27.w5+0.15",
+       "pose": "walk",
+       "face": "grin",
+       "look": "cam",
+       "to": [
+        -0.45,
+        0,
+        -15.0
+       ],
+       "dur": 1.5
+      }
+     ],
+     "wear": {
+      "watch": false
+     }
+    }
+   ],
+   "lampI": 1.6,
+   "sfx": [
+    {
+     "at": "L27.w4",
+     "cue": "snow_step",
+     "gain": 0.7
+    },
+    {
+     "at": "L27.e+0.2",
+     "cue": "snow_step",
+     "gain": 0.7
+    }
+   ]
+  },
+  {
+   "id": "S61",
+   "at": "L28-0.15",
+   "set": "alp",
+   "light": "snownight",
+   "size": "MS",
+   "why": "The pat from the beginning, and this time it is meant kindly",
+   "cam": {
+    "pos": [
+     -0.685,
+     3.5,
+     34.761
+    ],
+    "look": [
+     -1.2,
+     2.624,
+     20.012
+    ],
+    "fov": 36
+   },
+   "wind": 0.75,
+   "lee": {
+    "x": [
+     -60,
+     30
+    ],
+    "z": [
+     4,
+     60
+    ],
+    "y": 40,
+    "soft": 2,
+    "k": 1
+   },
+   "mountains": [
+    {
+     "id": 1,
+     "pos": [
+      17.4,
+      0,
+      8
+     ],
+     "look": "crumb",
+     "frost": 1
+    }
+   ],
+   "actors": [
+    {
+     "id": "crumb",
+     "pos": [
+      -2.9,
+      0,
+      19.6
+     ],
+     "yaw": 58,
+     "acts": [
+      {
+       "at": "L28-0.15",
+       "pose": "pat",
+       "face": "happy",
+       "look": "etta"
+      },
+      {
+       "at": "L28.w3",
+       "pose": "pat",
+       "face": "smug",
+       "look": "etta"
+      }
+     ],
+     "hold": "crook"
+    },
+    {
+     "id": "etta",
+     "pos": [
+      0.25,
+      0,
+      20.2
+     ],
+     "yaw": -14,
+     "acts": [
+      {
+       "at": "L28-0.15",
+       "pose": "timid",
+       "face": "neutral",
+       "look": "crumb"
+      },
+      {
+       "at": "L28.w3-0.05",
+       "pose": "timid",
+       "face": "deadpan",
+       "look": "cam"
+      }
+     ],
+     "wear": {
+      "watch": false
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "gate",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "id": "gate",
+     "params": {
+      "open": 0,
+      "bolt": 1
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "at": "L28.w1",
+     "cue": "pat",
+     "gain": 0.8
+    }
+   ]
+  },
+  {
+   "id": "S62",
+   "at": "L28.w4-0.12",
+   "set": "alp",
+   "light": "lee",
+   "size": "WS",
+   "why": "Behind her back the step from before again, homewards this time",
+   "cam": {
+    "pos": [
+     -14,
+     8.2,
+     36
+    ],
+    "look": [
+     3.2,
+     11.0,
+     -11
+    ],
+    "fov": 56
+   },
+   "wind": 0.9,
+   "lee": {
+    "x": [
+     -60,
+     40
+    ],
+    "z": [
+     -20,
+     80
+    ],
+    "y": 70,
+    "soft": 3,
+    "k": 1
+   },
+   "mountains": [
+    {
+     "id": 1,
+     "pos": [
+      [
+       "L28.w4-0.12",
+       [
+        9.4,
+        0,
+        -15
+       ]
+      ],
+      [
+       "L28.w5",
+       [
+        9.4,
+        0,
+        -15
+       ]
+      ],
+      [
+       "L28.e+0.1",
+       [
+        9.4,
+        0,
+        -7
+       ],
+       "inout"
+      ]
+     ],
+     "look": "cam",
+     "frost": 1,
+     "browA": -0.2,
+     "brow": 0.9,
+     "smile": 0.2,
+     "mv": 0,
+     "lift": [
+      [
+       "L28.w4-0.12",
+       0
+      ],
+      [
+       "L28.w6",
+       4.6
+      ],
+      [
+       "L28.w9",
+       4.6
+      ],
+      [
+       "L28.e+0.1",
+       0
+      ]
+     ],
+     "feet": {
+      "R": [
+       [
+        "L28.w4-0.12",
+        [
+         0,
+         0,
+         1
+        ]
+       ],
+       [
+        "L28.w4+0.25",
+        [
+         0,
+         0,
+         1
+        ]
+       ],
+       [
+        "L28.w6",
+        [
+         0,
+         7.4,
+         6,
+         -10
+        ]
+       ],
+       [
+        "L28.w9",
+        [
+         0,
+         7.6,
+         11,
+         6
+        ]
+       ],
+       [
+        "L28.e+0.1",
+        [
+         0,
+         0,
+         13,
+         0
+        ],
+        "in"
+       ]
+      ],
+      "L": [
+       [
+        "L28.w5",
+        [
+         0,
+         0,
+         1
+        ]
+       ],
+       [
+        "L28.e+0.1",
+        [
+         0,
+         0,
+         -7
+        ]
+       ]
+      ]
+     }
+    }
+   ],
+   "actors": [
+    {
+     "id": "crumb",
+     "pos": [
+      -9.9,
+      0,
+      15.0
+     ],
+     "yaw": -10,
+     "acts": [
+      {
+       "at": "L28.w4-0.12",
+       "pose": "idle_talk",
+       "face": "smug",
+       "look": "cam"
+      }
+     ],
+     "hold": {
+      "R": "crook"
+     }
+    },
+    {
+     "id": "etta",
+     "pos": [
+      -6.6,
+      0,
+      13.2
+     ],
+     "yaw": 150,
+     "acts": [
+      {
+       "at": "L28.w4-0.12",
+       "pose": "stand",
+       "face": "deadpan",
+       "look": [
+        3,
+        7,
+        -6
+       ]
+      },
+      {
+       "at": "L28.w6",
+       "pose": "timid",
+       "face": "shocked",
+       "look": [
+        3,
+        8,
+        -4
+       ]
+      }
+     ],
+     "wear": {
+      "watch": false
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "gate",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "id": "gate",
+     "params": {
+      "open": 0,
+      "bolt": 1
+     }
+    }
+   ],
+   "noBlink": true,
+   "dust": [
+    {
+     "at": "L28.e+0.1",
+     "pos": [
+      2.7,
+      0,
+      10
+     ],
+     "k": 1.1
+    }
+   ],
+   "sfx": [
+    {
+     "at": "L28.w5",
+     "cue": "creak_giant",
+     "gain": 0.7
+    },
+    {
+     "at": "L28.e+0.1",
+     "cue": "giant_step_soft",
+     "gain": 0.8
+    }
+   ]
+  },
+  {
+   "id": "S63",
+   "at": "L29-0.35",
+   "set": "alp",
+   "light": "snownight",
+   "size": "WS",
+   "why": "The first word a mountain ever said",
+   "cam": {
+    "pos": [
+     -12,
+     3,
+     52
+    ],
+    "look": [
+     6.6,
+     15.4,
+     10
+    ],
+    "fov": 56
+   },
+   "wind": 0.8,
+   "lee": {
+    "x": [
+     -60,
+     24
+    ],
+    "z": [
+     0,
+     70
+    ],
+    "y": 20,
+    "soft": 3,
+    "k": 1
+   },
+   "mountains": [
+    {
+     "id": 1,
+     "pos": [
+      11,
+      0,
+      4
+     ],
+     "look": "etta",
+     "frost": 1,
+     "turn": -14,
+     "pitch": [
+      [
+       "L29-0.35",
+       4
+      ],
+      [
+       "L29+0.15",
+       14
+      ]
+     ],
+     "crouch": [
+      [
+       "L29-0.35",
+       0
+      ],
+      [
+       "L29+0.15",
+       0.18
+      ]
+     ],
+     "brow": [
+      [
+       "L29-0.35",
+       0
+      ],
+      [
+       "L29",
+       0.9
+      ]
+     ],
+     "o": [
+      [
+       "L29-0.1",
+       0
+      ],
+      [
+       "L29+0.1",
+       0.8
+      ],
+      [
+       "L29.e-0.25",
+       0.75
+      ],
+      [
+       "L29.e",
+       0
+      ]
+     ],
+     "lid": 0.1,
+     "smile": 0.3
+    }
+   ],
+   "actors": [
+    {
+     "id": "etta",
+     "pos": [
+      -3.4,
+      0,
+      26
+     ],
+     "yaw": 160,
+     "acts": [
+      {
+       "at": "L29-0.35",
+       "pose": "stand",
+       "face": "shocked",
+       "look": "m1"
+      }
+     ],
+     "wear": {
+      "watch": false
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "gate",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "id": "gate",
+     "params": {
+      "open": 0,
+      "bolt": 1
+     }
+    }
+   ],
+   "noBlink": true,
+   "sfx": [
+    {
+     "at": "L29-0.3",
+     "cue": "creak_giant",
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "id": "S64",
+   "at": "L30-0.12",
+   "set": "alp",
+   "light": "snownight",
+   "size": "WS",
+   "why": "Nine innocent faces and a small one",
+   "cam": {
+    "pos": [
+     -3,
+     4.6,
+     172
+    ],
+    "look": [
+     -1,
+     14.2,
+     88
+    ],
+    "fov": 54
+   },
+   "fogK": 0.35,
+   "puff": 0.4,
+   "wind": 0.3,
+   "captionY": 0.835,
+   "lee": {
+    "x": [
+     -120,
+     46
+    ],
+    "z": [
+     16,
+     190
+    ],
+    "y": 22,
+    "soft": 3,
+    "k": 1
+   },
+   "lampI": 2.6,
+   "mountains": [
+    {
+     "id": 3,
+     "pos": [
+      -31.5,
+      30,
+      26
+     ],
+     "s": 0.78,
+     "smile": 0.8,
+     "brow": 0.8,
+     "gaze": [
+      -0.7,
+      0.9
+     ]
+    },
+    {
+     "id": 6,
+     "pos": [
+      -14.8,
+      30,
+      24
+     ],
+     "s": 0.8,
+     "smile": 0.8,
+     "brow": 0.8,
+     "gaze": [
+      0.8,
+      0.8
+     ]
+    },
+    {
+     "id": 8,
+     "pos": [
+      4,
+      30,
+      22
+     ],
+     "s": 0.78,
+     "smile": 0.8,
+     "brow": 0.8,
+     "gaze": [
+      0.9,
+      0.7
+     ]
+    },
+    {
+     "id": 1,
+     "pos": [
+      26.2,
+      30,
+      27
+     ],
+     "s": 0.9,
+     "smile": 0.8,
+     "brow": 0.8,
+     "gaze": [
+      -0.8,
+      0.95
+     ]
+    },
+    {
+     "id": 7,
+     "pos": [
+      -24,
+      9,
+      52
+     ],
+     "s": 0.58,
+     "smile": 0.8,
+     "brow": 0.8,
+     "gaze": [
+      -0.9,
+      0.8
+     ]
+    },
+    {
+     "id": 2,
+     "pos": [
+      -8.5,
+      9,
+      50
+     ],
+     "s": 0.62,
+     "smile": 0.8,
+     "brow": 0.8,
+     "gaze": [
+      0.9,
+      0.6
+     ]
+    },
+    {
+     "id": 4,
+     "pos": [
+      8.4,
+      9,
+      50
+     ],
+     "s": 0.6,
+     "smile": 0.8,
+     "brow": 0.8,
+     "gaze": [
+      0,
+      1
+     ]
+    },
+    {
+     "id": 5,
+     "pos": [
+      22.6,
+      9,
+      52
+     ],
+     "s": 0.52,
+     "smile": 0.8,
+     "brow": 0.8,
+     "gaze": [
+      0.6,
+      0.9
+     ]
+    },
+    {
+     "id": 9,
+     "pos": [
+      1,
+      0,
+      86
+     ],
+     "s": 0.4,
+     "smile": 0.8,
+     "brow": 0.8,
+     "gaze": [
+      -0.5,
+      1
+     ]
+    }
+   ],
+   "actors": [
+    {
+     "id": "crumb",
+     "pos": [
+      -5.0,
+      0,
+      146
+     ],
+     "yaw": 0,
+     "acts": [
+      {
+       "at": "L30-0.12",
+       "pose": "lampwalk",
+       "face": "neutral",
+       "look": "cam",
+       "to": [
+        -5.0,
+        0,
+        152
+       ],
+       "dur": 3.4
+      }
+     ],
+     "hold": {
+      "R": "lantern"
+     },
+     "wear": {
+      "belt": false
+     }
+    },
+    {
+     "id": "etta",
+     "pos": [
+      -0.8,
+      0,
+      145
+     ],
+     "yaw": -6,
+     "acts": [
+      {
+       "at": "L30-0.12",
+       "pose": "hips",
+       "face": "neutral",
+       "look": [
+        -4,
+        30,
+        170
+       ]
+      },
+      {
+       "at": "L30.w4",
+       "pose": "hips",
+       "face": "smug",
+       "look": [
+        -14,
+        24,
+        170
+       ]
+      }
+     ],
+     "wear": {
+      "watch": false
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "stands",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "id": "stands"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "L30.w1",
+     "cue": "snow_step",
+     "gain": 0.6
+    },
+    {
+     "at": "L30.w4",
+     "cue": "snow_step",
+     "gain": 0.6
+    }
+   ]
+  },
+  {
+   "id": "S65",
+   "at": "L30.w9-0.12",
+   "set": "alp",
+   "light": "snownight",
+   "size": "CU",
+   "why": "Only we see it: maybe she knows",
+   "cam": {
+    "pos": [
+     -5.474,
+     3.7,
+     161.05
+    ],
+    "look": [
+     -4.999,
+     3.688,
+     151.99
+    ],
+    "fov": 32
+   },
+   "fogK": 0.35,
+   "puff": 0.4,
+   "wind": 0.6,
+   "lee": {
+    "x": [
+     -120,
+     46
+    ],
+    "z": [
+     16,
+     190
+    ],
+    "y": 22,
+    "soft": 3,
+    "k": 1
+   },
+   "lampI": 2.0,
+   "mountains": [
+    {
+     "id": 3,
+     "pos": [
+      -31.5,
+      30,
+      26
+     ],
+     "s": 0.78,
+     "smile": 0.8,
+     "brow": 0.8,
+     "gaze": [
+      -0.7,
+      0.9
+     ]
+    },
+    {
+     "id": 6,
+     "pos": [
+      -14.8,
+      30,
+      24
+     ],
+     "s": 0.8,
+     "smile": 0.8,
+     "brow": 0.8,
+     "gaze": [
+      0.8,
+      0.8
+     ]
+    },
+    {
+     "id": 8,
+     "pos": [
+      4,
+      30,
+      22
+     ],
+     "s": 0.78,
+     "smile": 0.8,
+     "brow": 0.8,
+     "gaze": [
+      0.9,
+      0.7
+     ]
+    },
+    {
+     "id": 1,
+     "pos": [
+      26.2,
+      30,
+      27
+     ],
+     "s": 0.9,
+     "smile": 0.8,
+     "brow": 0.8,
+     "gaze": [
+      -0.8,
+      0.95
+     ]
+    },
+    {
+     "id": 7,
+     "pos": [
+      -24,
+      9,
+      52
+     ],
+     "s": 0.58,
+     "smile": 0.8,
+     "brow": 0.8,
+     "gaze": [
+      -0.9,
+      0.8
+     ]
+    },
+    {
+     "id": 2,
+     "pos": [
+      -8.5,
+      9,
+      50
+     ],
+     "s": 0.62,
+     "smile": 0.8,
+     "brow": 0.8,
+     "gaze": [
+      0.9,
+      0.6
+     ]
+    },
+    {
+     "id": 4,
+     "pos": [
+      8.4,
+      9,
+      50
+     ],
+     "s": 0.6,
+     "smile": 0.8,
+     "brow": 0.8,
+     "gaze": [
+      0,
+      1
+     ]
+    },
+    {
+     "id": 5,
+     "pos": [
+      22.6,
+      9,
+      52
+     ],
+     "s": 0.52,
+     "smile": 0.8,
+     "brow": 0.8,
+     "gaze": [
+      0.6,
+      0.9
+     ]
+    },
+    {
+     "id": 9,
+     "pos": [
+      1,
+      0,
+      86
+     ],
+     "s": 0.4,
+     "smile": 0.8,
+     "brow": 0.8,
+     "gaze": [
+      -0.5,
+      1
+     ]
+    }
+   ],
+   "actors": [
+    {
+     "id": "crumb",
+     "pos": [
+      -5.0,
+      0,
+      152
+     ],
+     "yaw": 0,
+     "acts": [
+      {
+       "at": "L30.w9-0.12",
+       "pose": "lampup",
+       "face": "neutral",
+       "look": "cam"
+      },
+      {
+       "at": "L30.w12-0.02",
+       "pose": "lampup",
+       "face": "smug",
+       "look": "cam"
+      }
+     ],
+     "hold": {
+      "R": "lantern"
+     },
+     "wear": {
+      "belt": false
+     }
+    },
+    {
+     "id": "etta",
+     "pos": [
+      -2.0,
+      0,
+      145
+     ],
+     "yaw": -14,
+     "acts": [
+      {
+       "at": "L30.w9-0.12",
+       "pose": "hips",
+       "face": "smug",
+       "look": "cam"
+      }
+     ],
+     "wear": {
+      "watch": false
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "stands",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "id": "stands"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "L30.e+0.5",
+     "cue": "bell_small",
+     "gain": 0.7
+    }
+   ]
+  }
+ ]
+}

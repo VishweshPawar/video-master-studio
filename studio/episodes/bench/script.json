@@ -1,0 +1,94 @@
+{
+ "title": "Benchmark: The Secret Pizza",
+ "rule": "A short fixed scene that uses every part of the engine. Not a video for viewers.",
+ "hook": "A girl runs across the square: she must tell him something.",
+ "logline": "Dot runs to Max with news, Max has a secret of his own, and the pizza guy ends both.",
+ "characters": [
+  {
+   "id": "dot",
+   "desc": "worried, then amazed"
+  },
+  {
+   "id": "max",
+   "desc": "has a secret"
+  },
+  {
+   "id": "pizza",
+   "desc": "far too cheerful"
+  }
+ ],
+ "places": [
+  {
+   "id": "square",
+   "desc": "Town square by day",
+   "light": "day"
+  },
+  {
+   "id": "kitchen",
+   "desc": "Family kitchen",
+   "light": "golden"
+  }
+ ],
+ "lines": [
+  {
+   "id": "L01",
+   "speaker": "dot",
+   "text": "Listen to me for a second, because I have something to tell you.",
+   "emotion": "worried",
+   "intensity": 0.7,
+   "pause_before": 0,
+   "pause_after": 0.08,
+   "see": "Dot runs across the square to Max and stops in front of him.",
+   "beat": "hook",
+   "sfx": []
+  },
+  {
+   "id": "L02",
+   "speaker": "max",
+   "text": "I have a red backpack, a broken bike, and a really big secret.",
+   "emotion": "sad",
+   "intensity": 0.6,
+   "pause_before": 0,
+   "pause_after": 0.08,
+   "see": "Max alone. The camera moves in on the word secret.",
+   "beat": "turn",
+   "sfx": []
+  },
+  {
+   "id": "L03",
+   "speaker": "pizza",
+   "text": "Hey, hi, pizza delivery!",
+   "emotion": "excited",
+   "intensity": 0.8,
+   "pause_before": 0.12,
+   "pause_after": 0.08,
+   "see": "Kitchen. The pizza man walks in with a box.",
+   "beat": "break",
+   "sfx": []
+  },
+  {
+   "id": "L04",
+   "speaker": "pizza",
+   "text": "But the pizza is still totally warm, I promise!",
+   "emotion": "happy",
+   "intensity": 0.8,
+   "pause_before": 0,
+   "pause_after": 0.08,
+   "see": "He holds the box out to Dot.",
+   "beat": "joke",
+   "sfx": []
+  },
+  {
+   "id": "L05",
+   "speaker": "dot",
+   "text": "I still can't believe it.",
+   "emotion": "shocked",
+   "intensity": 0.8,
+   "pause_before": 0.1,
+   "pause_after": 0.6,
+   "see": "Dot, close, the box in her hands.",
+   "beat": "payoff",
+   "sfx": []
+  }
+ ]
+}

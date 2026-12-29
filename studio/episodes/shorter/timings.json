@@ -1,0 +1,1294 @@
+{
+ "dur": 68.924,
+ "lines": [
+  {
+   "id": "L01",
+   "speaker": "narrator",
+   "text": "In this town, every lie makes you shorter.",
+   "start": 0.0,
+   "end": 2.136
+  },
+  {
+   "id": "L02",
+   "speaker": "narrator",
+   "text": "Bigger lie, smaller you.",
+   "start": 2.196,
+   "end": 3.36
+  },
+  {
+   "id": "L03",
+   "speaker": "narrator",
+   "text": "We lost my uncle in the carpet.",
+   "start": 3.44,
+   "end": 4.94
+  },
+  {
+   "id": "L04",
+   "speaker": "narrator",
+   "text": "Grandma says she's twenty-nine. She drives a toy car.",
+   "start": 5.12,
+   "end": 7.584
+  },
+  {
+   "id": "L05",
+   "speaker": "pizza",
+   "text": "I'm at your door!",
+   "start": 7.664,
+   "end": 9.114
+  },
+  {
+   "id": "L06",
+   "speaker": "narrator",
+   "text": "He wasn't. Then he got there. Pop. Tall again.",
+   "start": 9.174,
+   "end": 11.474
+  },
+  {
+   "id": "L07",
+   "speaker": "narrator",
+   "text": "Me? I never lie.",
+   "start": 11.594,
+   "end": 12.844
+  },
+  {
+   "id": "L08",
+   "speaker": "narrator",
+   "text": "Okay. These are stilts.",
+   "start": 13.124,
+   "end": 14.603
+  },
+  {
+   "id": "L09",
+   "speaker": "narrator",
+   "text": "Then my ball knocked the mayor's head off.",
+   "start": 14.753,
+   "end": 16.846
+  },
+  {
+   "id": "L10",
+   "speaker": "narrator",
+   "text": "The statue's. Not his.",
+   "start": 17.146,
+   "end": 18.996
+  },
+  {
+   "id": "L11",
+   "speaker": "mayor",
+   "text": "Who broke my HEAD?!",
+   "start": 19.096,
+   "end": 20.646
+  },
+  {
+   "id": "L12",
+   "speaker": "narrator",
+   "text": "I froze. My little sister didn't.",
+   "start": 20.846,
+   "end": 22.582
+  },
+  {
+   "id": "L13",
+   "speaker": "dot",
+   "text": "Max is... he's gonna tell you the TRUTH!",
+   "start": 22.682,
+   "end": 25.957
+  },
+  {
+   "id": "L14",
+   "speaker": "narrator",
+   "text": "She knew I never do.",
+   "start": 26.307,
+   "end": 28.013
+  },
+  {
+   "id": "L15",
+   "speaker": "dot",
+   "text": "Max? Maaax!",
+   "start": 28.463,
+   "end": 29.747
+  },
+  {
+   "id": "L16",
+   "speaker": "mayor",
+   "text": "It won't open! It goes to the sea!",
+   "start": 29.847,
+   "end": 32.349
+  },
+  {
+   "id": "L17",
+   "speaker": "narrator",
+   "text": "Too big. So I did what I do best.",
+   "start": 32.429,
+   "end": 34.522
+  },
+  {
+   "id": "L18",
+   "speaker": "max",
+   "text": "I floss every day!",
+   "start": 34.642,
+   "end": 36.07
+  },
+  {
+   "id": "L19",
+   "speaker": "max",
+   "text": "I never pick my nose!",
+   "start": 36.12,
+   "end": 37.509
+  },
+  {
+   "id": "L20",
+   "speaker": "max",
+   "text": "My sister's a GREAT cook!",
+   "start": 37.559,
+   "end": 39.526
+  },
+  {
+   "id": "L21",
+   "speaker": "dot",
+   "text": "Are we... gonna get out?",
+   "start": 39.926,
+   "end": 42.41
+  },
+  {
+   "id": "L22",
+   "speaker": "max",
+   "text": "Yeah. Of course we are.",
+   "start": 42.71,
+   "end": 44.6
+  },
+  {
+   "id": "L23",
+   "speaker": "narrator",
+   "text": "And she watched me shrink.",
+   "start": 45.2,
+   "end": 47.819
+  },
+  {
+   "id": "L24",
+   "speaker": "narrator",
+   "text": "Crack. And I thought... pizza guy.",
+   "start": 48.519,
+   "end": 50.887
+  },
+  {
+   "id": "L25",
+   "speaker": "max",
+   "text": "You said I'd tell the truth.",
+   "start": 51.137,
+   "end": 53.396
+  },
+  {
+   "id": "L26",
+   "speaker": "max",
+   "text": "Mayor! It was ME! I broke your HEAD!",
+   "start": 53.516,
+   "end": 56.593
+  },
+  {
+   "id": "L27",
+   "speaker": "dot",
+   "text": "Whooooa!",
+   "start": 56.713,
+   "end": 57.847
+  },
+  {
+   "id": "L28",
+   "speaker": "narrator",
+   "text": "Her lie came true.",
+   "start": 57.947,
+   "end": 59.458
+  },
+  {
+   "id": "L29",
+   "speaker": "narrator",
+   "text": "We got out. So mine did too.",
+   "start": 59.658,
+   "end": 61.916
+  },
+  {
+   "id": "L30",
+   "speaker": "narrator",
+   "text": "But I'm still three lies short.",
+   "start": 62.366,
+   "end": 64.209
+  },
+  {
+   "id": "L31",
+   "speaker": "dot",
+   "text": "Little brother... how's my soup?",
+   "start": 64.309,
+   "end": 66.541
+  },
+  {
+   "id": "L32",
+   "speaker": "max",
+   "text": "Mm... yummy.",
+   "start": 66.741,
+   "end": 68.624
+  }
+ ],
+ "words": [
+  {
+   "w": "In",
+   "start": 0.034,
+   "end": 0.13,
+   "line": "L01"
+  },
+  {
+   "w": "this",
+   "start": 0.13,
+   "end": 0.358,
+   "line": "L01"
+  },
+  {
+   "w": "town,",
+   "start": 0.358,
+   "end": 0.63,
+   "line": "L01"
+  },
+  {
+   "w": "every",
+   "start": 0.73,
+   "end": 1.07,
+   "line": "L01"
+  },
+  {
+   "w": "lie",
+   "start": 1.07,
+   "end": 1.335,
+   "line": "L01"
+  },
+  {
+   "w": "makes",
+   "start": 1.335,
+   "end": 1.515,
+   "line": "L01"
+  },
+  {
+   "w": "you",
+   "start": 1.515,
+   "end": 1.64,
+   "line": "L01"
+  },
+  {
+   "w": "shorter.",
+   "start": 1.64,
+   "end": 2.037,
+   "line": "L01"
+  },
+  {
+   "w": "Bigger",
+   "start": 2.233,
+   "end": 2.376,
+   "line": "L02"
+  },
+  {
+   "w": "lie,",
+   "start": 2.376,
+   "end": 2.716,
+   "line": "L02"
+  },
+  {
+   "w": "smaller",
+   "start": 2.716,
+   "end": 3.026,
+   "line": "L02"
+  },
+  {
+   "w": "you.",
+   "start": 3.026,
+   "end": 3.284,
+   "line": "L02"
+  },
+  {
+   "w": "We",
+   "start": 3.49,
+   "end": 3.595,
+   "line": "L03"
+  },
+  {
+   "w": "lost",
+   "start": 3.595,
+   "end": 3.84,
+   "line": "L03"
+  },
+  {
+   "w": "my",
+   "start": 3.84,
+   "end": 4.0,
+   "line": "L03"
+  },
+  {
+   "w": "uncle",
+   "start": 4.0,
+   "end": 4.265,
+   "line": "L03"
+  },
+  {
+   "w": "in",
+   "start": 4.265,
+   "end": 4.36,
+   "line": "L03"
+  },
+  {
+   "w": "the",
+   "start": 4.36,
+   "end": 4.515,
+   "line": "L03"
+  },
+  {
+   "w": "carpet.",
+   "start": 4.515,
+   "end": 4.872,
+   "line": "L03"
+  },
+  {
+   "w": "Grandma",
+   "start": 5.153,
+   "end": 5.35,
+   "line": "L04"
+  },
+  {
+   "w": "says",
+   "start": 5.35,
+   "end": 5.53,
+   "line": "L04"
+  },
+  {
+   "w": "she's",
+   "start": 5.53,
+   "end": 5.774,
+   "line": "L04"
+  },
+  {
+   "w": "twenty-nine.",
+   "start": 5.774,
+   "end": 6.365,
+   "line": "L04"
+  },
+  {
+   "w": "She",
+   "start": 6.494,
+   "end": 6.658,
+   "line": "L04"
+  },
+  {
+   "w": "drives",
+   "start": 6.658,
+   "end": 6.855,
+   "line": "L04"
+  },
+  {
+   "w": "a",
+   "start": 6.855,
+   "end": 6.947,
+   "line": "L04"
+  },
+  {
+   "w": "toy",
+   "start": 6.947,
+   "end": 7.171,
+   "line": "L04"
+  },
+  {
+   "w": "car.",
+   "start": 7.171,
+   "end": 7.495,
+   "line": "L04"
+  },
+  {
+   "w": "I'm",
+   "start": 7.703,
+   "end": 8.16,
+   "line": "L05"
+  },
+  {
+   "w": "at",
+   "start": 8.237,
+   "end": 8.349,
+   "line": "L05"
+  },
+  {
+   "w": "your",
+   "start": 8.406,
+   "end": 8.542,
+   "line": "L05"
+  },
+  {
+   "w": "door!",
+   "start": 8.604,
+   "end": 8.964,
+   "line": "L05"
+  },
+  {
+   "w": "He",
+   "start": 9.263,
+   "end": 9.313,
+   "line": "L06"
+  },
+  {
+   "w": "wasn't.",
+   "start": 9.313,
+   "end": 9.6,
+   "line": "L06"
+  },
+  {
+   "w": "Then",
+   "start": 9.749,
+   "end": 9.794,
+   "line": "L06"
+  },
+  {
+   "w": "he",
+   "start": 9.794,
+   "end": 9.925,
+   "line": "L06"
+  },
+  {
+   "w": "got",
+   "start": 9.925,
+   "end": 10.053,
+   "line": "L06"
+  },
+  {
+   "w": "there.",
+   "start": 10.115,
+   "end": 10.282,
+   "line": "L06"
+  },
+  {
+   "w": "Pop.",
+   "start": 10.478,
+   "end": 10.655,
+   "line": "L06"
+  },
+  {
+   "w": "Tall",
+   "start": 10.841,
+   "end": 11.069,
+   "line": "L06"
+  },
+  {
+   "w": "again.",
+   "start": 11.069,
+   "end": 11.402,
+   "line": "L06"
+  },
+  {
+   "w": "Me?",
+   "start": 11.629,
+   "end": 11.867,
+   "line": "L07"
+  },
+  {
+   "w": "I",
+   "start": 12.071,
+   "end": 12.179,
+   "line": "L07"
+  },
+  {
+   "w": "never",
+   "start": 12.179,
+   "end": 12.424,
+   "line": "L07"
+  },
+  {
+   "w": "lie.",
+   "start": 12.424,
+   "end": 12.751,
+   "line": "L07"
+  },
+  {
+   "w": "Okay.",
+   "start": 13.157,
+   "end": 13.495,
+   "line": "L08"
+  },
+  {
+   "w": "These",
+   "start": 13.684,
+   "end": 13.864,
+   "line": "L08"
+  },
+  {
+   "w": "are",
+   "start": 13.864,
+   "end": 13.944,
+   "line": "L08"
+  },
+  {
+   "w": "stilts.",
+   "start": 13.944,
+   "end": 14.531,
+   "line": "L08"
+  },
+  {
+   "w": "Then",
+   "start": 15.146,
+   "end": 15.283,
+   "line": "L09"
+  },
+  {
+   "w": "my",
+   "start": 15.283,
+   "end": 15.526,
+   "line": "L09"
+  },
+  {
+   "w": "ball",
+   "start": 15.526,
+   "end": 15.658,
+   "line": "L09"
+  },
+  {
+   "w": "knocked",
+   "start": 15.658,
+   "end": 15.845,
+   "line": "L09"
+  },
+  {
+   "w": "the",
+   "start": 15.907,
+   "end": 15.957,
+   "line": "L09"
+  },
+  {
+   "w": "mayor's",
+   "start": 15.957,
+   "end": 16.233,
+   "line": "L09"
+  },
+  {
+   "w": "head",
+   "start": 16.233,
+   "end": 16.468,
+   "line": "L09"
+  },
+  {
+   "w": "off.",
+   "start": 16.468,
+   "end": 16.658,
+   "line": "L09"
+  },
+  {
+   "w": "The",
+   "start": 17.21,
+   "end": 17.26,
+   "line": "L10"
+  },
+  {
+   "w": "statue's.",
+   "start": 17.26,
+   "end": 17.93,
+   "line": "L10"
+  },
+  {
+   "w": "Not",
+   "start": 18.069,
+   "end": 18.309,
+   "line": "L10"
+  },
+  {
+   "w": "his.",
+   "start": 18.36,
+   "end": 18.927,
+   "line": "L10"
+  },
+  {
+   "w": "Who",
+   "start": 19.184,
+   "end": 19.471,
+   "line": "L11"
+  },
+  {
+   "w": "broke",
+   "start": 19.471,
+   "end": 19.741,
+   "line": "L11"
+  },
+  {
+   "w": "my",
+   "start": 19.741,
+   "end": 20.076,
+   "line": "L11"
+  },
+  {
+   "w": "HEAD?!",
+   "start": 20.076,
+   "end": 20.561,
+   "line": "L11"
+  },
+  {
+   "w": "I",
+   "start": 21.01,
+   "end": 21.06,
+   "line": "L12"
+  },
+  {
+   "w": "froze.",
+   "start": 21.06,
+   "end": 21.459,
+   "line": "L12"
+  },
+  {
+   "w": "My",
+   "start": 21.754,
+   "end": 21.831,
+   "line": "L12"
+  },
+  {
+   "w": "little",
+   "start": 21.831,
+   "end": 21.991,
+   "line": "L12"
+  },
+  {
+   "w": "sister",
+   "start": 21.991,
+   "end": 22.306,
+   "line": "L12"
+  },
+  {
+   "w": "didn't.",
+   "start": 22.306,
+   "end": 22.509,
+   "line": "L12"
+  },
+  {
+   "w": "Max",
+   "start": 22.73,
+   "end": 22.959,
+   "line": "L13"
+  },
+  {
+   "w": "is...",
+   "start": 23.176,
+   "end": 23.471,
+   "line": "L13"
+  },
+  {
+   "w": "he's",
+   "start": 23.794,
+   "end": 24.233,
+   "line": "L13"
+  },
+  {
+   "w": "gonna",
+   "start": 24.326,
+   "end": 24.627,
+   "line": "L13"
+  },
+  {
+   "w": "tell",
+   "start": 24.68,
+   "end": 24.867,
+   "line": "L13"
+  },
+  {
+   "w": "you",
+   "start": 24.867,
+   "end": 25.182,
+   "line": "L13"
+  },
+  {
+   "w": "the",
+   "start": 25.182,
+   "end": 25.285,
+   "line": "L13"
+  },
+  {
+   "w": "TRUTH!",
+   "start": 25.342,
+   "end": 25.874,
+   "line": "L13"
+  },
+  {
+   "w": "She",
+   "start": 26.34,
+   "end": 26.612,
+   "line": "L14"
+  },
+  {
+   "w": "knew",
+   "start": 26.612,
+   "end": 26.902,
+   "line": "L14"
+  },
+  {
+   "w": "I",
+   "start": 26.902,
+   "end": 27.052,
+   "line": "L14"
+  },
+  {
+   "w": "never",
+   "start": 27.052,
+   "end": 27.478,
+   "line": "L14"
+  },
+  {
+   "w": "do.",
+   "start": 27.478,
+   "end": 27.843,
+   "line": "L14"
+  },
+  {
+   "w": "Max?",
+   "start": 28.501,
+   "end": 28.788,
+   "line": "L15"
+  },
+  {
+   "w": "Maaax!",
+   "start": 29.11,
+   "end": 29.546,
+   "line": "L15"
+  },
+  {
+   "w": "It",
+   "start": 30.289,
+   "end": 30.397,
+   "line": "L16"
+  },
+  {
+   "w": "won't",
+   "start": 30.397,
+   "end": 30.642,
+   "line": "L16"
+  },
+  {
+   "w": "open!",
+   "start": 30.642,
+   "end": 31.076,
+   "line": "L16"
+  },
+  {
+   "w": "It",
+   "start": 31.207,
+   "end": 31.373,
+   "line": "L16"
+  },
+  {
+   "w": "goes",
+   "start": 31.373,
+   "end": 31.609,
+   "line": "L16"
+  },
+  {
+   "w": "to",
+   "start": 31.609,
+   "end": 31.662,
+   "line": "L16"
+  },
+  {
+   "w": "the",
+   "start": 31.667,
+   "end": 31.782,
+   "line": "L16"
+  },
+  {
+   "w": "sea!",
+   "start": 31.782,
+   "end": 32.223,
+   "line": "L16"
+  },
+  {
+   "w": "Too",
+   "start": 32.459,
+   "end": 32.692,
+   "line": "L17"
+  },
+  {
+   "w": "big.",
+   "start": 32.692,
+   "end": 32.944,
+   "line": "L17"
+  },
+  {
+   "w": "So",
+   "start": 33.069,
+   "end": 33.189,
+   "line": "L17"
+  },
+  {
+   "w": "I",
+   "start": 33.189,
+   "end": 33.383,
+   "line": "L17"
+  },
+  {
+   "w": "did",
+   "start": 33.383,
+   "end": 33.524,
+   "line": "L17"
+  },
+  {
+   "w": "what",
+   "start": 33.524,
+   "end": 33.679,
+   "line": "L17"
+  },
+  {
+   "w": "I",
+   "start": 33.679,
+   "end": 33.877,
+   "line": "L17"
+  },
+  {
+   "w": "do",
+   "start": 33.877,
+   "end": 34.045,
+   "line": "L17"
+  },
+  {
+   "w": "best.",
+   "start": 34.092,
+   "end": 34.449,
+   "line": "L17"
+  },
+  {
+   "w": "I",
+   "start": 34.674,
+   "end": 34.817,
+   "line": "L18"
+  },
+  {
+   "w": "floss",
+   "start": 34.817,
+   "end": 35.243,
+   "line": "L18"
+  },
+  {
+   "w": "every",
+   "start": 35.315,
+   "end": 35.685,
+   "line": "L18"
+  },
+  {
+   "w": "day!",
+   "start": 35.685,
+   "end": 35.962,
+   "line": "L18"
+  },
+  {
+   "w": "I",
+   "start": 36.147,
+   "end": 36.24,
+   "line": "L19"
+  },
+  {
+   "w": "never",
+   "start": 36.24,
+   "end": 36.594,
+   "line": "L19"
+  },
+  {
+   "w": "pick",
+   "start": 36.594,
+   "end": 36.698,
+   "line": "L19"
+  },
+  {
+   "w": "my",
+   "start": 36.763,
+   "end": 36.91,
+   "line": "L19"
+  },
+  {
+   "w": "nose!",
+   "start": 36.91,
+   "end": 37.444,
+   "line": "L19"
+  },
+  {
+   "w": "My",
+   "start": 37.593,
+   "end": 37.824,
+   "line": "L20"
+  },
+  {
+   "w": "sister's",
+   "start": 37.824,
+   "end": 38.449,
+   "line": "L20"
+  },
+  {
+   "w": "a",
+   "start": 38.449,
+   "end": 38.621,
+   "line": "L20"
+  },
+  {
+   "w": "GREAT",
+   "start": 38.621,
+   "end": 38.988,
+   "line": "L20"
+  },
+  {
+   "w": "cook!",
+   "start": 39.085,
+   "end": 39.307,
+   "line": "L20"
+  },
+  {
+   "w": "Are",
+   "start": 40.318,
+   "end": 40.511,
+   "line": "L21"
+  },
+  {
+   "w": "we...",
+   "start": 40.511,
+   "end": 40.883,
+   "line": "L21"
+  },
+  {
+   "w": "gonna",
+   "start": 41.052,
+   "end": 41.34,
+   "line": "L21"
+  },
+  {
+   "w": "get",
+   "start": 41.436,
+   "end": 41.606,
+   "line": "L21"
+  },
+  {
+   "w": "out?",
+   "start": 41.606,
+   "end": 42.288,
+   "line": "L21"
+  },
+  {
+   "w": "Yeah.",
+   "start": 42.745,
+   "end": 43.178,
+   "line": "L22"
+  },
+  {
+   "w": "Of",
+   "start": 43.496,
+   "end": 43.648,
+   "line": "L22"
+  },
+  {
+   "w": "course",
+   "start": 43.732,
+   "end": 44.03,
+   "line": "L22"
+  },
+  {
+   "w": "we",
+   "start": 44.03,
+   "end": 44.24,
+   "line": "L22"
+  },
+  {
+   "w": "are.",
+   "start": 44.24,
+   "end": 44.43,
+   "line": "L22"
+  },
+  {
+   "w": "And",
+   "start": 45.237,
+   "end": 45.44,
+   "line": "L23"
+  },
+  {
+   "w": "she",
+   "start": 45.44,
+   "end": 45.83,
+   "line": "L23"
+  },
+  {
+   "w": "watched",
+   "start": 45.83,
+   "end": 46.48,
+   "line": "L23"
+  },
+  {
+   "w": "me",
+   "start": 46.48,
+   "end": 46.73,
+   "line": "L23"
+  },
+  {
+   "w": "shrink.",
+   "start": 46.73,
+   "end": 47.456,
+   "line": "L23"
+  },
+  {
+   "w": "Crack.",
+   "start": 48.92,
+   "end": 49.187,
+   "line": "L24"
+  },
+  {
+   "w": "And",
+   "start": 49.509,
+   "end": 49.589,
+   "line": "L24"
+  },
+  {
+   "w": "I",
+   "start": 49.589,
+   "end": 49.777,
+   "line": "L24"
+  },
+  {
+   "w": "thought...",
+   "start": 49.777,
+   "end": 49.979,
+   "line": "L24"
+  },
+  {
+   "w": "pizza",
+   "start": 50.225,
+   "end": 50.527,
+   "line": "L24"
+  },
+  {
+   "w": "guy.",
+   "start": 50.527,
+   "end": 50.801,
+   "line": "L24"
+  },
+  {
+   "w": "You",
+   "start": 51.537,
+   "end": 51.752,
+   "line": "L25"
+  },
+  {
+   "w": "said",
+   "start": 51.752,
+   "end": 52.057,
+   "line": "L25"
+  },
+  {
+   "w": "I'd",
+   "start": 52.057,
+   "end": 52.226,
+   "line": "L25"
+  },
+  {
+   "w": "tell",
+   "start": 52.299,
+   "end": 52.529,
+   "line": "L25"
+  },
+  {
+   "w": "the",
+   "start": 52.529,
+   "end": 52.603,
+   "line": "L25"
+  },
+  {
+   "w": "truth.",
+   "start": 52.649,
+   "end": 53.208,
+   "line": "L25"
+  },
+  {
+   "w": "Mayor!",
+   "start": 53.552,
+   "end": 53.944,
+   "line": "L26"
+  },
+  {
+   "w": "It",
+   "start": 54.167,
+   "end": 54.271,
+   "line": "L26"
+  },
+  {
+   "w": "was",
+   "start": 54.271,
+   "end": 54.511,
+   "line": "L26"
+  },
+  {
+   "w": "ME!",
+   "start": 54.511,
+   "end": 54.903,
+   "line": "L26"
+  },
+  {
+   "w": "I",
+   "start": 55.104,
+   "end": 55.377,
+   "line": "L26"
+  },
+  {
+   "w": "broke",
+   "start": 55.479,
+   "end": 55.72,
+   "line": "L26"
+  },
+  {
+   "w": "your",
+   "start": 55.769,
+   "end": 56.041,
+   "line": "L26"
+  },
+  {
+   "w": "HEAD!",
+   "start": 56.041,
+   "end": 56.496,
+   "line": "L26"
+  },
+  {
+   "w": "Whooooa!",
+   "start": 56.769,
+   "end": 57.76,
+   "line": "L27"
+  },
+  {
+   "w": "Her",
+   "start": 57.984,
+   "end": 58.087,
+   "line": "L28"
+  },
+  {
+   "w": "lie",
+   "start": 58.087,
+   "end": 58.474,
+   "line": "L28"
+  },
+  {
+   "w": "came",
+   "start": 58.521,
+   "end": 58.846,
+   "line": "L28"
+  },
+  {
+   "w": "true.",
+   "start": 58.846,
+   "end": 59.327,
+   "line": "L28"
+  },
+  {
+   "w": "We",
+   "start": 59.713,
+   "end": 59.936,
+   "line": "L29"
+  },
+  {
+   "w": "got",
+   "start": 59.936,
+   "end": 60.083,
+   "line": "L29"
+  },
+  {
+   "w": "out.",
+   "start": 60.083,
+   "end": 60.383,
+   "line": "L29"
+  },
+  {
+   "w": "So",
+   "start": 60.493,
+   "end": 60.763,
+   "line": "L29"
+  },
+  {
+   "w": "mine",
+   "start": 60.763,
+   "end": 61.184,
+   "line": "L29"
+  },
+  {
+   "w": "did",
+   "start": 61.184,
+   "end": 61.396,
+   "line": "L29"
+  },
+  {
+   "w": "too.",
+   "start": 61.396,
+   "end": 61.853,
+   "line": "L29"
+  },
+  {
+   "w": "But",
+   "start": 62.405,
+   "end": 62.629,
+   "line": "L30"
+  },
+  {
+   "w": "I'm",
+   "start": 62.726,
+   "end": 62.826,
+   "line": "L30"
+  },
+  {
+   "w": "still",
+   "start": 62.826,
+   "end": 63.147,
+   "line": "L30"
+  },
+  {
+   "w": "three",
+   "start": 63.217,
+   "end": 63.406,
+   "line": "L30"
+  },
+  {
+   "w": "lies",
+   "start": 63.406,
+   "end": 63.681,
+   "line": "L30"
+  },
+  {
+   "w": "short.",
+   "start": 63.681,
+   "end": 64.035,
+   "line": "L30"
+  },
+  {
+   "w": "Little",
+   "start": 64.36,
+   "end": 65.004,
+   "line": "L31"
+  },
+  {
+   "w": "brother...",
+   "start": 65.004,
+   "end": 65.416,
+   "line": "L31"
+  },
+  {
+   "w": "how's",
+   "start": 65.553,
+   "end": 65.774,
+   "line": "L31"
+  },
+  {
+   "w": "my",
+   "start": 65.774,
+   "end": 65.944,
+   "line": "L31"
+  },
+  {
+   "w": "soup?",
+   "start": 65.944,
+   "end": 66.382,
+   "line": "L31"
+  },
+  {
+   "w": "Mm...",
+   "start": 66.78,
+   "end": 67.4,
+   "line": "L32"
+  },
+  {
+   "w": "yummy.",
+   "start": 67.65,
+   "end": 68.52,
+   "line": "L32"
+  }
+ ],
+ "words_fixed": "d8afad6f6db4"
+}

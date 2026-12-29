@@ -1,0 +1,28 @@
+# Video Master Studio
+
+Makes and improves YouTube videos. The owner is not a programmer: **explain everything in short, simple words, no jargon,** and never ask him to edit code.
+
+## Which skill (all in `.agents/skills/`, read `SKILL.md` first; these copies win over installed ones)
+- **Any video job:** `video-master`. It decides quality, story, what to fix, and what was learned.
+- **Roblox-style video:** also `roblox-short-studio`, the maker. Its engine is in `studio/`.
+- **Words with times from audio, captions:** `faster-whisper`.
+- **Writing or changing code:** `ponytail`, always. **Looking for something in the code of this repository:** `graphify`, instead of reading many files.
+
+## Installing ("install this", "set this up", first time on a computer)
+1. **Before installing,** tell him in simple words, from `INSTALL.md`: what this repository is and how it works, which skills and programs get installed, which are essential and which are optional, what his computer needs, how long it takes.
+2. `bash setup.sh`, then `bash tests/run_all.sh`.
+3. Tell him what works, what is missing and what he has to do himself (accounts, passwords).
+
+## Rules
+- Story before pictures. Three pitches, he picks, then build.
+- Fix only major faults a normal viewer notices (P0, P1). One review, one round of fixes, one final render. Deliver one video file, in the best quality.
+- **A test video is never longer than 30 seconds.** Long renders: tell him the expected time first.
+- He supplies the audio; fit the pictures to it. Qwen3-TTS only when he asks: warn him about the wait, then keep trying until it is done (`.agents/skills/roblox-short-studio/references/voices.md`).
+- With every finished video: a short, catchy title, a description and tags, researched from what works in the niche now, saved in `videos/NAME/youtube.md`. No voice credit in them.
+- No paid generation, new tool or download from GitHub without his yes.
+- Never change `config/approved.json`, `tests/baseline` or an asset by hand: `quality_lock.py`, `tests/regress.py --accept`, `tools/assets.py --accept`.
+- Every lesson goes into `db/` with `python3 .agents/skills/video-master/tools/learn.py`, then commit. Nothing important stays only in the chat or in one app's memory.
+- Save tokens: open only the files the step needs, look things up instead of reading whole folders, one agent plus one reviewer.
+- He asks what is left to do, or a video is finished: remind him of `PENDING.md` in one line.
+- After changing a skill, a tool or the engine: `bash tests/run_all.sh` must say ALL TESTS PASS.
+- Say planned, built, tested or verified, whichever is true.

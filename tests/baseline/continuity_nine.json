@@ -1,0 +1,17 @@
+[
+ {
+  "sev": "P1",
+  "key": "S11 crumb turned away",
+  "why": "state of the finished video: S14 and S55 are real faults (L19), S11 is wanted, she talks to the mountain whose face we see"
+ },
+ {
+  "sev": "P1",
+  "key": "S14 man through letterbox",
+  "why": "state of the finished video: S14 and S55 are real faults (L19), S11 is wanted, she talks to the mountain whose face we see"
+ },
+ {
+  "sev": "P1",
+  "key": "S55 etta through alp",
+  "why": "state of the finished video: S14 and S55 are real faults (L19), S11 is wanted, she talks to the mountain whose face we see"
+ }
+]

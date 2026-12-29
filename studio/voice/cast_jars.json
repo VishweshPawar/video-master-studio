@@ -1,0 +1,27 @@
+{
+ "narrator": {
+  "engine": "recording",
+  "raw": true,
+  "voice": "Adam"
+ },
+ "keeper": {
+  "engine": "recording",
+  "raw": true,
+  "voice": "Adam"
+ },
+ "collector": {
+  "engine": "recording",
+  "raw": true,
+  "voice": "Adam"
+ },
+ "dax": {
+  "engine": "recording",
+  "raw": true,
+  "voice": "Adam"
+ },
+ "posy": {
+  "engine": "recording",
+  "raw": true,
+  "voice": "Adam"
+ }
+}

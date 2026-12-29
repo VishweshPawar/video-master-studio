@@ -1,0 +1,679 @@
+{
+ "heights": {
+  "max": 5,
+  "dot": 5,
+  "pizza": 5.8
+ },
+ "captions": {
+  "keywords": [
+   "secret",
+   "pizza",
+   "warm",
+   "believe"
+  ]
+ },
+ "shots": [
+  {
+   "id": "B01",
+   "at": 0,
+   "set": "square",
+   "light": "day",
+   "extras": "none",
+   "transition": "cut",
+   "fx": [],
+   "size": "MLS",
+   "why": "moving camera follows the running girl; the boy is where she is going",
+   "cam": {
+    "pos": [
+     -4.184,
+     3,
+     15.524
+    ],
+    "look": [
+     -5.997,
+     2.241,
+     2.622
+    ],
+    "fov": 40,
+    "move": {
+     "type": "follow",
+     "to": {
+      "pos": [
+       0.916,
+       3,
+       15.524
+      ],
+      "look": [
+       -0.897,
+       2.241,
+       2.622
+      ]
+     },
+     "from_t": 0,
+     "dur": 1.3,
+     "ease": "inout",
+     "why": "follow the body that travels"
+    }
+   },
+   "focus": "dot",
+   "actors": [
+    {
+     "id": "dot",
+     "pos": [
+      -7,
+      0,
+      2.6
+     ],
+     "yaw": 90,
+     "acts": [
+      {
+       "at": 0,
+       "pose": "run",
+       "face": "worried",
+       "look": "max",
+       "blend": 0.15,
+       "to": [
+        -1.7,
+        0,
+        2.6
+       ],
+       "dur": 1.2
+      },
+      {
+       "at": 1.2,
+       "pose": "stand",
+       "face": "worried",
+       "look": "max",
+       "blend": 0.15,
+       "yaw": 70
+      }
+     ]
+    },
+    {
+     "id": "max",
+     "pos": [
+      1.4,
+      0,
+      2.6
+     ],
+     "yaw": -60,
+     "acts": [
+      {
+       "at": 0,
+       "pose": "stand",
+       "face": "neutral",
+       "look": "dot",
+       "blend": 0.15
+      },
+      {
+       "at": 0.6,
+       "pose": "shrug",
+       "face": "worried",
+       "look": "dot",
+       "blend": 0.15,
+       "amp": 0.6
+      }
+     ]
+    }
+   ],
+   "props": [],
+   "sfx": [
+    {
+     "at": 0.02,
+     "cue": "footsteps_run",
+     "gain": 0.6
+    }
+   ]
+  },
+  {
+   "id": "B02",
+   "at": "L01.w6-0.05",
+   "set": "square",
+   "light": "day",
+   "extras": "none",
+   "transition": "cut",
+   "fx": [],
+   "size": "MLS",
+   "why": "locked two-shot: she tells him, he listens",
+   "cam": {
+    "pos": [
+     5.921,
+     3.9,
+     16.123
+    ],
+    "look": [
+     -0.083,
+     2.688,
+     2.638
+    ],
+    "fov": 38,
+    "move": null
+   },
+   "focus": "dot",
+   "actors": [
+    {
+     "id": "dot",
+     "pos": [
+      -1.7,
+      0,
+      2.6
+     ],
+     "yaw": 62,
+     "acts": [
+      {
+       "at": "L01.w6-0.05",
+       "pose": "idle_talk",
+       "face": "worried",
+       "look": "max",
+       "blend": 0.15
+      },
+      {
+       "at": "L01.w9",
+       "pose": "point",
+       "face": "worried",
+       "look": "max",
+       "blend": 0.15,
+       "amp": 0.7
+      }
+     ]
+    },
+    {
+     "id": "max",
+     "pos": [
+      1.4,
+      0,
+      2.6
+     ],
+     "yaw": -55,
+     "acts": [
+      {
+       "at": "L01.w6-0.05",
+       "pose": "stand",
+       "face": "worried",
+       "look": "dot",
+       "blend": 0.15
+      },
+      {
+       "at": "L01.w10",
+       "pose": "stand",
+       "face": "shocked",
+       "look": "dot",
+       "blend": 0.15
+      }
+     ]
+    }
+   ],
+   "props": [],
+   "sfx": []
+  },
+  {
+   "id": "B03",
+   "at": "L02-0.08",
+   "set": "square",
+   "light": "day",
+   "extras": "none",
+   "transition": "cut",
+   "fx": [],
+   "size": "MCU",
+   "why": "he is alone with it; the push starts on \"and\" and lands on \"secret\"",
+   "cam": {
+    "pos": [
+     -0.69,
+     4.3,
+     11.619
+    ],
+    "look": [
+     0.896,
+     3.641,
+     2.623
+    ],
+    "fov": 34,
+    "move": {
+     "type": "push",
+     "to": {
+      "pos": [
+       -0.435,
+       4.3,
+       10.169
+      ],
+      "look": [
+       0.896,
+       3.731,
+       2.62
+      ]
+     },
+     "from_t": "L02.w8",
+     "dur": 0.95,
+     "ease": "inout",
+     "why": "the secret is the point of the line"
+    }
+   },
+   "focus": "max",
+   "actors": [
+    {
+     "id": "max",
+     "pos": [
+      1,
+      0,
+      2.6
+     ],
+     "yaw": -8,
+     "acts": [
+      {
+       "at": "L02-0.08",
+       "pose": "idle_talk",
+       "face": "sad",
+       "look": [
+        -2,
+        4.2,
+        9
+       ],
+       "blend": 0.15
+      },
+      {
+       "at": "L02.w5",
+       "pose": "shrug",
+       "face": "sad",
+       "look": "cam",
+       "blend": 0.15,
+       "amp": 0.6
+      },
+      {
+       "at": "L02.w8",
+       "pose": "stand",
+       "face": "smug",
+       "look": "cam",
+       "blend": 0.15
+      }
+     ]
+    }
+   ],
+   "props": [],
+   "sfx": [
+    {
+     "at": "L02.w11",
+     "cue": "heartbeat",
+     "gain": 0.4
+    }
+   ]
+  },
+  {
+   "id": "B04",
+   "at": "L03-0.2",
+   "set": "kitchen",
+   "light": "golden",
+   "transition": "cut",
+   "fx": [],
+   "size": "MLS",
+   "why": "new place, all three, he walks in",
+   "cam": {
+    "pos": [
+     2.03,
+     3.8,
+     19.38
+    ],
+    "look": [
+     0.353,
+     2.611,
+     3.424
+    ],
+    "fov": 44,
+    "move": null
+   },
+   "focus": "pizza",
+   "actors": [
+    {
+     "id": "pizza",
+     "pos": [
+      5.6,
+      0,
+      3.4
+     ],
+     "yaw": -90,
+     "hold": {
+      "R": "pizzabox"
+     },
+     "acts": [
+      {
+       "at": "L03-0.2",
+       "pose": "walk",
+       "face": "happy",
+       "look": "dot",
+       "blend": 0.15,
+       "to": [
+        2.75,
+        0,
+        3.4
+       ],
+       "dur": 0.8
+      },
+      {
+       "at": "L03+0.6",
+       "pose": "stand",
+       "face": "happy",
+       "look": "cam",
+       "blend": 0.15,
+       "yaw": -22
+      }
+     ]
+    },
+    {
+     "id": "dot",
+     "pos": [
+      -1.1,
+      0,
+      3.4
+     ],
+     "yaw": 40,
+     "acts": [
+      {
+       "at": "L03-0.2",
+       "pose": "stand",
+       "face": "neutral",
+       "look": "max",
+       "blend": 0.15
+      },
+      {
+       "at": "L03.w1",
+       "pose": "stand",
+       "face": "shocked",
+       "look": "pizza",
+       "blend": 0.15,
+       "yaw": 65
+      }
+     ]
+    },
+    {
+     "id": "max",
+     "pos": [
+      -3.6,
+      0,
+      1.9
+     ],
+     "yaw": 40,
+     "acts": [
+      {
+       "at": "L03-0.2",
+       "pose": "stand",
+       "face": "neutral",
+       "look": "dot",
+       "blend": 0.15
+      },
+      {
+       "at": "L03.w1+0.15",
+       "pose": "stand",
+       "face": "shocked",
+       "look": "pizza",
+       "blend": 0.15
+      }
+     ]
+    }
+   ],
+   "props": [],
+   "sfx": [
+    {
+     "at": "L03-0.15",
+     "cue": "ding",
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "id": "B05",
+   "at": "L04-0.05",
+   "set": "kitchen",
+   "light": "golden",
+   "transition": "cut",
+   "fx": [],
+   "size": "MCU",
+   "why": "the salesman smile",
+   "cam": {
+    "pos": [
+     0.368,
+     4.4,
+     12.956
+    ],
+    "look": [
+     2.748,
+     3.98,
+     3.408
+    ],
+    "fov": 36,
+    "move": null
+   },
+   "focus": "pizza",
+   "actors": [
+    {
+     "id": "pizza",
+     "pos": [
+      2.75,
+      0,
+      3.4
+     ],
+     "yaw": -22,
+     "hold": {
+      "R": "pizzabox"
+     },
+     "acts": [
+      {
+       "at": "L04-0.05",
+       "pose": "stand",
+       "face": "happy",
+       "look": "dot",
+       "blend": 0.15
+      },
+      {
+       "at": "L04.w4",
+       "pose": "stand",
+       "face": "grin",
+       "look": "cam",
+       "blend": 0.15
+      }
+     ]
+    }
+   ],
+   "props": [],
+   "sfx": []
+  },
+  {
+   "id": "B06",
+   "at": "L04.w7-0.05",
+   "set": "kitchen",
+   "light": "golden",
+   "transition": "cut",
+   "fx": [],
+   "size": "MLS",
+   "why": "object changes hands: box from his hands into hers",
+   "cam": {
+    "pos": [
+     3.72,
+     4,
+     18.543
+    ],
+    "look": [
+     1.059,
+     2.56,
+     3.451
+    ],
+    "fov": 38,
+    "move": null
+   },
+   "focus": "pizza",
+   "actors": [
+    {
+     "id": "pizza",
+     "pos": [
+      2.75,
+      0,
+      3.4
+     ],
+     "yaw": -66,
+     "acts": [
+      {
+       "at": "L04.w7-0.05",
+       "pose": "hold_forward",
+       "face": "happy",
+       "look": "dot",
+       "blend": 0.15
+      },
+      {
+       "at": "L04.w8+0.3",
+       "pose": "stand",
+       "face": "grin",
+       "look": "dot",
+       "blend": 0.15
+      }
+     ]
+    },
+    {
+     "id": "dot",
+     "pos": [
+      -1.1,
+      0,
+      3.4
+     ],
+     "yaw": 62,
+     "acts": [
+      {
+       "at": "L04.w7-0.05",
+       "pose": "stand",
+       "face": "shocked",
+       "look": "pizza",
+       "blend": 0.15
+      },
+      {
+       "at": "L04.w8",
+       "pose": "hold_forward",
+       "face": "grin",
+       "look": "pizza",
+       "blend": 0.15
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "id": "pbox",
+     "type": "pizzabox",
+     "pos": [
+      1.1,
+      2.6,
+      3.5
+     ],
+     "yaw": 90,
+     "scale": 1,
+     "path": [
+      [
+       "L04.w7-0.05",
+       [
+        1.1,
+        2.6,
+        3.5
+       ]
+      ],
+      [
+       "L04.w8+0.05",
+       [
+        0.72,
+        2.6,
+        3.5
+       ]
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "at": "L04.w8+0.05",
+     "cue": "pop",
+     "gain": 0.5
+    }
+   ],
+   "allow": [
+    {
+     "who": "pizzabox",
+     "what": "air",
+     "why": "between two pairs of hands"
+    },
+    {
+     "who": "pizza",
+     "what": "turned",
+     "why": "we watch the box change hands and her face, not his"
+    }
+   ]
+  },
+  {
+   "id": "B07",
+   "at": "L05-0.08",
+   "set": "kitchen",
+   "light": "golden",
+   "transition": "cut",
+   "fx": [
+    {
+     "at": "L05.w3",
+     "type": "sparkle",
+     "pos": [
+      -1.1,
+      5.2,
+      3.6
+     ]
+    }
+   ],
+   "size": "MCU",
+   "why": "payoff on her face",
+   "cam": {
+    "pos": [
+     -0.262,
+     4.3,
+     11.375
+    ],
+    "look": [
+     -1.097,
+     3.641,
+     3.424
+    ],
+    "fov": 32,
+    "move": null
+   },
+   "focus": "dot",
+   "actors": [
+    {
+     "id": "dot",
+     "pos": [
+      -1.1,
+      0,
+      3.4
+     ],
+     "yaw": 10,
+     "hold": {
+      "R": "pizzabox"
+     },
+     "acts": [
+      {
+       "at": "L05-0.08",
+       "pose": "stand",
+       "face": "grin",
+       "look": "cam",
+       "blend": 0.15
+      },
+      {
+       "at": "L05.w3",
+       "pose": "stand",
+       "face": "happy",
+       "look": "cam",
+       "blend": 0.15
+      }
+     ]
+    }
+   ],
+   "props": [],
+   "sfx": [
+    {
+     "at": "L05.w3",
+     "cue": "sparkle",
+     "gain": 0.5
+    }
+   ]
+  }
+ ]
+}

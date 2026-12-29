@@ -1,0 +1,41 @@
+# Changelog
+
+## 4.0.0 (29 Dec 2026): Video Master Studio
+A new repository made from `roblox-video-master-production-skill` (with its rules of 28 Dec) and the storytelling skill 1.6.0 of `yt-skills-library`. Both old repositories are unchanged.
+- **One master skill for every kind of video:** `video-master` = youtube-quality + unified-storytelling-skill, contradictions removed: who picks the idea, pace, scores, number of rounds, moderate faults.
+- Skills in `.agents/skills`, rules in `AGENTS.md`, so that other AI apps can use them too (not tested).
+- `setup.sh` installs and checks everything; `INSTALL.md` explains it in plain English; `PENDING.md` keeps the open tasks.
+- Built in: ponytail, graphify, faster-whisper with `tools/transcribe.py`.
+- Qwen3-TTS keeps trying until it is done and continues where it stopped (`hf_clone.py --batch`).
+- Starting rules for producing long videos (not proven).
+- Not taken over: other creators' transcripts and frames, old audit reports.
+
+## 3.1.0 (27 Dec 2026): choice of voice method
+- The owner is asked before each video which voice method to use (`references/voices.md`).
+- New: `studio/voice/hf_clone.py`, new lines in the Dad and Grandma voices on Hugging Face.
+
+## 3.0.0 (27 Dec 2026): one production system
+**New**
+- `youtube-quality` is universal and lives in the repo; `roblox-short-studio` replaces `roblox-story-master` and the old studio skill.
+- Priorities P0 to P3 with five questions and a stop rule; the same levels in every checker.
+- Physical continuity check (`studio/direct/continuity.mjs`): passing through, floating, sinking, leaps, vanishing, unseen speakers. Wanted contact is written down.
+- Pace tool (`studio/voice/pace.py`), default 1.25 x normal over the whole video. ElevenLabs workflow with a casting sheet and one text per speaker.
+- Sync policy: real disconnection counts, mouth shapes hardly. A soundtrack that is late as a whole is one finding with the right level.
+- Benchmark episode, regression tests, planted faults, quality lock with rollback, asset register, release script.
+- Databases for mistakes, experiments, research, decisions, reviews, productions; `learn.py`.
+- Only changed pieces of a video are rendered again.
+- After the independent review (round 1): speakers with hidden faces, frozen pictures, wrong size and checks that did not run are found; the lock and the picture baseline need the owner for everything that is not clearly stricter; contact is only allowed with a reason; pace tags stand in the text for ElevenLabs; an unzipped copy works without GitHub; unregistered recordings are reported.
+- After round 2: the pace step can no longer lengthen a pause (`tests/test_pace.py`).
+- Setup fills the compiled-code store of the voice tools itself and repairs a damaged one (a fresh install could crash).
+
+**Changed**
+- Setup without huggingface.co, 0.6 GB. `setup_lean.sh` is now `setup.sh`, `voice/setup.sh` is `voice/setup_local_voices.sh`.
+- One scorecard: 7 weighted parts, 100 points, floors for P0 and story.
+
+**Retired** "Calm, 2.5 words a second" · "everything within one frame" as a blocker · 12 dimensions and 10 scales · `LEARNINGS.md`, `ledger.json`, `reviews.md`, `rubric.md` (content is in `db/`, `checks.md`, `scorecard.md`).
+
+**Settings of 3.0.0** were written together with their checks before this release (also the three limits for turned faces). From here on they change only through `quality_lock.py`.
+
+**Unchanged** the pictures: 10 of 10 test stills are byte-identical to 2.0.0.
+
+Older versions of the story skill: `.agents/skills/roblox-short-studio/CHANGELOG.md`.
