@@ -1192,7 +1192,7 @@
    "hit": 0
   },
   {
-   "t": 58.668,
+   "t": 57.963,
    "cue": "creak_giant",
    "gain": 0.89,
    "gain_db": -11.0,
@@ -1464,7 +1464,7 @@
    "hit": 0.231
   },
   {
-   "t": 77.336,
+   "t": 77.416,
    "cue": "crack",
    "gain": 1.0,
    "gain_db": -4.0,
@@ -1473,8 +1473,8 @@
    "pan": 0.0,
    "src": "shots",
    "shot": "S50",
-   "visual_t": null,
-   "visual": null,
+   "visual_t": 77.416,
+   "visual": "cut",
    "mix_db": -5.9,
    "len": 0.5,
    "hit": 0
@@ -2200,7 +2200,7 @@
    "hit": 0.372
   },
   {
-   "t": 117.952,
+   "t": 119.374,
    "cue": "gust_stop",
    "gain": 1.12,
    "gain_db": -5.0,
@@ -2208,15 +2208,15 @@
    "dur": null,
    "pan": 0.0,
    "src": "shots",
-   "shot": "S78",
+   "shot": "S79",
    "visual_t": null,
    "visual": null,
-   "mix_db": -6.4,
+   "mix_db": -7.0,
    "len": 1.0,
    "hit": 0
   },
   {
-   "t": 119.354,
+   "t": 119.854,
    "cue": "drip",
    "gain": 1.0,
    "gain_db": -9.0,
@@ -2227,7 +2227,7 @@
    "shot": "S79",
    "visual_t": null,
    "visual": null,
-   "mix_db": -13.5,
+   "mix_db": -12.1,
    "len": 0.7,
    "hit": 0
   },
@@ -3259,7 +3259,7 @@
    "pan": 0,
    "room": "dry",
    "lufs": -14.5,
-   "over_bed_db": 13.4
+   "over_bed_db": 13.5
   },
   {
    "line": "L25",
@@ -3348,7 +3348,7 @@
    "mixed_vs_median_db": 0.9,
    "pan": 0.0,
    "room": "valley",
-   "lufs": -12.5,
+   "lufs": -12.6,
    "over_bed_db": 23.7
   },
   {
@@ -3379,7 +3379,7 @@
    "pan": 0,
    "room": "dry",
    "lufs": -14.9,
-   "over_bed_db": 13.2
+   "over_bed_db": 13.1
   },
   {
    "line": "L37",
@@ -3579,7 +3579,7 @@
    "pan": 0,
    "room": "dry",
    "lufs": -16.8,
-   "over_bed_db": 18.5
+   "over_bed_db": 10.2
   },
   {
    "line": "L57",
@@ -3727,6 +3727,8 @@
   "unknown cue soup",
   "unknown cue scratch",
   "unknown cue low_thump",
+  "unknown cue tick",
+  "unknown cue tick",
   "unknown cue tick",
   "unknown cue tick",
   "unknown cue tick",
