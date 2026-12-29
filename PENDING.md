@@ -2,6 +2,9 @@
 
 Claude: when he asks "what is pending?", or after a finished video, remind him in one line. Tick a point only when it is tested, and write the lesson with `learn.py`.
 
+## 0. One quick decision: faster videos on your own computer
+- [ ] The fast way makes a video about four times faster on an ordinary computer. The pictures look the same to me, but they are a little under the likeness limit he approved (0.976 to 0.982, limit 0.985), so only he may say yes. Claude: show him `tests/out/compare.jpg` made with `STUDIO_FAST=1` (above = approved, below = fast). Until then render with it only for tests. After his yes: make it the default in `studio/engine/render.mjs` and accept the pictures with his words (`tests/regress.py --accept`).
+
 ## 1. A better AI voice, close to ElevenLabs
 - [ ] Write lines the way people talk
 - [ ] Give each line a feeling: whisper, angry, excited

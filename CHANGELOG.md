@@ -7,6 +7,7 @@ A new repository made from `roblox-video-master-production-skill` (with its rule
 - `setup.sh` installs and checks everything; `INSTALL.md` explains it in plain English; `PENDING.md` keeps the open tasks.
 - Built in: ponytail, graphify, faster-whisper with `tools/transcribe.py`.
 - Qwen3-TTS keeps trying until it is done and continues where it stopped (`hf_clone.py --batch`).
+- Clothing prints ("MAYOR", "PIZZA") stay readable in new browsers. Optional fast drawing with `STUDIO_FAST=1`.
 - Starting rules for producing long videos (not proven).
 - Not taken over: other creators' transcripts and frames, old audit reports.
 

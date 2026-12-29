@@ -31,7 +31,17 @@ A folder with skills (instructions Claude follows) and tools (programs that make
 | Hugging Face account | free Qwen3-TTS voice | Optional | you |
 | Blender, a graphics card | not needed | No | - |
 
-**How strong?** 4 processor cores, 16 GB memory and 20 GB free space are good. A weaker computer may still work, only slower. A 15-second piece takes about 4 minutes, a 1-minute Short about 15 to 20 minutes.
+**How strong?** 4 processor cores, 16 GB memory and 20 GB free space are good. A weaker computer may still work, only slower.
+
+**How long does the final video take?** Rough numbers for 4 cores, worked out from short tests:
+
+| | 1-minute Short | 10-minute video |
+|---|---|---|
+| Claude on the web (cloud) | 15 to 20 minutes | about 3 hours |
+| Your computer, normal way | about 1.5 hours | about 15 hours |
+| Your computer, fast way (needs your yes once, see `PENDING.md`) | about 25 minutes | about 4 hours |
+
+So for now: **plan on your computer, make the final video in the cloud,** or say yes to the fast way.
 
 ## Step 1: Linux inside Windows (skip it on Linux)
 1. Click Start, type **PowerShell**, right-click it, choose **Run as administrator**.
@@ -67,7 +77,7 @@ Say *"Install this. Explain it in simple words first."* Or type it yourself:
 bash setup.sh
 bash tests/run_all.sh
 ```
-The first takes about 5 to 15 minutes, depending on your internet, and must end with **READY**. The second takes about 1 to 2 minutes and must end with **ALL TESTS PASS**.
+The first takes about 5 to 15 minutes, depending on your internet, and must end with **READY**. The second takes about 2 to 6 minutes and must end with **ALL TESTS PASS**.
 
 ## Step 5: Your accounts
 Passwords and keys are never in this folder, so sign in again on each computer.
@@ -82,5 +92,5 @@ Type `bash setup.sh --check` and show Claude the list. More help: `docs/REBUILD.
 The skills are ordinary text in a folder other apps use too, so Antigravity, OpenCode, Hermes and similar apps can read them. **Not tested yet.** The quality depends on the AI model inside the app. How: `docs/PORTABILITY.md`.
 
 ## What was really tested (29 December 2026)
-- **Tested:** setup and all tests in a Claude cloud computer (Linux).
+- **Tested:** setup and all tests in a Claude cloud computer, and on a completely empty Ubuntu 24.04, the same Linux that Windows gives you in step 1.
 - **Not tested:** a real Windows computer with WSL, a Mac, other AI apps, a finished long video.
