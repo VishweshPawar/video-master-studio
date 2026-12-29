@@ -3,6 +3,7 @@
   python tests/regress.py --accept "what got better" --owner "his words"      the last complete comparison becomes the new baseline. Look at tests/out/compare.jpg first; --owner is needed as soon as something changed
 Pictures: 0.4 scale stills of the benchmark, "shorter" and "nine". A wanted improvement does not have to look identical: look at compare.jpg, then --accept it."""
 import argparse, datetime, glob, hashlib, json, os, shutil, subprocess, sys
+os.environ.setdefault('STUDIO_FAST', '0')      # the approved pictures were drawn in normal mode
 import numpy as np; from PIL import Image; from scipy.ndimage import uniform_filter
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); B = R + '/tests/baseline'; O = R + '/tests/out/stills'; C = json.load(open(os.environ.get('YT_CONFIG') or R + '/config/approved.json')); S = C['regression']
 P = argparse.ArgumentParser(); [P.add_argument('--' + k) for k in ('run', 'ms', 'accept', 'owner')]; A = P.parse_args()

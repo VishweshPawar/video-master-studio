@@ -3,10 +3,10 @@
 Claude: when he asks "what is pending?", or after a finished video, remind him in one line. Tick a point only when it is tested, and write the lesson with `learn.py`.
 
 ## 0. Compare fast and normal mode
-- [ ] He tries both once, when he has time, with the same piece of 30 seconds or less. Claude: remind him before each video until this is done.
-- [ ] Write down which one he likes with `learn.py`. Claude still asks before every video, unless he says otherwise.
+- [ ] He tries both once, when he has time, with the same piece of 30 seconds or less. Claude: remind him before each video on his own computer until this is done.
+- [ ] Write down which one he likes with `learn.py`. On his own computer Claude still asks before every video, unless he says otherwise.
 
-What is known: fast is about four times quicker on an ordinary computer. Its pictures are a little under the approved likeness (0.975 to 0.982, limit 0.985); no difference was seen in 6 test pictures. That is why normal stays the approved one.
+What is known: fast is about four times quicker on an ordinary computer. Its pictures are a little under the approved likeness (0.975 to 0.982, limit 0.985); no difference was seen in 6 test pictures. So the tests keep comparing in normal mode. In the cloud fast is his standard, although a short test showed no time saved there.
 
 ## 1. A better AI voice, close to ElevenLabs
 - [ ] Write lines the way people talk

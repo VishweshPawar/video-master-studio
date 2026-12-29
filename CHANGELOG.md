@@ -1,5 +1,8 @@
 # Changelog
 
+## 4.2.0 (29 Dec 2026): fast mode is the standard in the cloud
+- The engine uses fast mode by itself in the Claude cloud. On the owner's computer Claude asks: fast or normal. The audio question stays everywhere.
+
 ## 4.1.0 (29 Dec 2026): two questions before every video
 - Claude asks each time: his audio or generated audio, and fast or normal mode.
 - `setup.sh` always installs fast mode. Fast and normal pieces are never mixed in one video.

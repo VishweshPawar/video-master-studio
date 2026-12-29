@@ -41,7 +41,7 @@ A folder with skills (instructions Claude follows) and tools (programs that make
 | Your computer, normal mode | about 1.5 hours | about 15 hours |
 | Your computer, fast mode | about 25 minutes | about 4 hours |
 
-Claude asks you before every video: fast or normal mode? In the cloud both take about the same time. Fast pictures look almost the same as normal ones.
+In the cloud, Claude uses fast mode by itself. On your own computer it asks you before every video: fast or normal? Fast pictures look almost the same as normal ones.
 
 ## Step 1: Linux inside Windows (skip it on Linux)
 1. Click Start, type **PowerShell**, right-click it, choose **Run as administrator**.

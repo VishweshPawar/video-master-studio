@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # All regression tests, about 1 minute on 4 cores.   bash tests/run_all.sh          exit 0 = nothing got worse
 # Needs studio/setup.sh once. Logs and pictures: tests/out/
-set -uo pipefail; R="$(cd "$(dirname "$0")/.." && pwd)" || exit 1; O="$R/tests/out"; ST="$R/studio"; RUN="$ST/episodes/bench_run"; export PATH="$ST/venv/bin:$PATH" PYTHON="$ST/venv/bin/python"; mkdir -p "$O" "$RUN"; cd "$R" || exit 1
+set -uo pipefail; R="$(cd "$(dirname "$0")/.." && pwd)" || exit 1; O="$R/tests/out"; ST="$R/studio"; RUN="$ST/episodes/bench_run"; export STUDIO_FAST="${STUDIO_FAST:-0}" PATH="$ST/venv/bin:$PATH" PYTHON="$ST/venv/bin/python"; mkdir -p "$O" "$RUN"; cd "$R" || exit 1
 find "$R/tests/out" -maxdepth 1 -type f \( -name '*.log' -o -name '*.rc' \) -delete
 bash studio/setup.sh --check || { echo "run: bash studio/setup.sh"; exit 1; }
 t(){ local n=$1; shift; "$@" > "$O/$n.log" 2>&1; echo $? > "$O/$n.rc"; }

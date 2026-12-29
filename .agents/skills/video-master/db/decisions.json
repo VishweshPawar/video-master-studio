@@ -19,5 +19,6 @@
  {"id": "D18", "date": "2026-12-29", "status": "active", "by": "owner", "what": "A test video is never longer than 30 seconds", "why": "Owner said so"},
  {"id": "D19", "date": "2026-12-29", "status": "active", "by": "owner", "what": "Qwen3-TTS: tell him first that it waits for a graphics card, 30 minutes to an hour or more, then keep trying until the audio is there", "why": "Owner asked for it"},
  {"id": "D20", "date": "2026-12-29", "status": "active", "by": "owner", "what": "Explain in short, simple words. The repository stays usable for other AI apps: skills in .agents/skills, rules in AGENTS.md, lessons in db", "why": "He is not a programmer and does not want to depend on one app"},
- {"id": "D21", "date": "2026-12-29", "status": "active", "by": "owner", "replaces": "D17", "what": "Before every video ask two things: does he give the audio or does Claude make it, and fast or normal mode. He will try both modes once and then judge", "why": "Owner said so"}
+ {"id": "D21", "date": "2026-12-29", "status": "replaced", "by": "owner", "replaces": "D17", "what": "Before every video ask two things: does he give the audio or does Claude make it, and fast or normal mode. He will try both modes once and then judge", "why": "Owner said so"},
+ {"id": "D22", "date": "2026-12-29", "status": "active", "by": "owner", "replaces": "D21", "what": "Online in the cloud fast mode is the standard, without asking. Offline on his own computer ask before every video: fast or normal. Everywhere ask: does he give the audio or does Claude make it", "why": "Owner said so"}
 ]

@@ -13,12 +13,14 @@ Makes and improves YouTube videos. The owner is not a programmer: **explain ever
 2. `bash setup.sh`, then `bash tests/run_all.sh`.
 3. Tell him what works, what is missing and what he has to do himself (accounts, passwords).
 
-## Ask before every video, every time
-Before any video is generated, a test too, ask him these two questions together and wait for the answers. An earlier answer counts only for that video.
-1. **Audio:** "Will you give me the audio, or should I make it?" He gives it: ask for the file, the script and who says which line. You make it: list the methods in `.agents/skills/roblox-short-studio/references/voices.md`, and with Qwen3-TTS tell him about the wait first.
-2. **Fast or normal mode?** Tell him the expected time for both. Normal: the approved pictures. Fast: about four times quicker on an ordinary computer, pictures almost the same; in the Claude cloud both take about the same time.
+## Before every video, every time
+Before any video is generated, a test too, settle these and wait for his answer. An earlier answer counts only for that video.
+1. **Audio, always ask:** "Will you give me the audio, or should I make it?" He gives it: ask for the file, the script and who says which line. You make it: list the methods in `.agents/skills/roblox-short-studio/references/voices.md`, and with Qwen3-TTS tell him about the wait first.
+2. **Fast or normal mode:**
+   - **In the cloud (online): fast mode, do not ask.** The engine chooses it by itself; the last line of the render says which mode was used. "Not installed": run `bash setup.sh`.
+   - **On his own computer (offline): ask,** together with question 1, and tell him the expected time for both. Fast: about four times quicker, pictures almost the same. Normal: the approved pictures. Fast: `STUDIO_FAST=1` in front of the render command. Until he has compared both, remind him in one line that he wanted to.
 
-Fast mode: put `STUDIO_FAST=1` in front of the render command (only the Roblox engine has it). Normal mode: nothing. Until he has tried both, remind him in one line that he wanted to compare them.
+Cloud or not: `echo $CLAUDE_CODE_REMOTE` says `true` in the Claude cloud. Only the Roblox engine has the two modes.
 
 ## Rules
 - Story before pictures. Three pitches, he picks, then build.
