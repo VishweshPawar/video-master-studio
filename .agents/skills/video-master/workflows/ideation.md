@@ -62,5 +62,17 @@ The three must differ in *kind*, not in decoration.
 
 **Mould check.** Strip names and places and write the skeleton of each: who, with whom, what goes wrong, how it ends. Typical moulds: a place with one odd rule · a child and an older or helpless person · somebody regrets being too busy · the first line returns as the last. One of them is fine. Three in one story, or the same skeleton in two of your ideas, or in the creator's last videos: change the relationship, the kind of ending or the feeling. Each such story is charming alone and predictable as a series.
 
+## 5b. One pitch of three: get away from the average
+On trial since 2026-12-29. The idea comes from the free skill `mankidev/antialgorithm` (MIT), written here in our words; nothing of it is installed. Every round of three pitches: **two the normal way, one this way.**
+1. Say the obvious pitch for this request in one line. Do not use it.
+2. Vague request? Pick one of each, at random, not by taste:
+   `python3 -c "import random as r;[print(r.choice(x.split(','))) for x in ('follow,hide,repair,swap,borrow,listen,balance,bargain,wait,rescue,lose,copy','only one try,it gets worse if you wait,half is controlled by someone else,all is borrowed,it works in one place only,two rules fight,the reward is also the cost,it must be silent','a deadline,a rival,a debt,weather,a changing rule,a promise,a rumor,running out of space')]"`
+3. Move away for a reason from **this** story, never just strange or the opposite of the obvious. It still follows every story rule and safety rule.
+4. Check: would it fit any other video? Would most people make it first? Can one sentence say why it fits here?
+5. Mix the three in random order and **do not say which is which until he has picked.** Then say it and count it (from this skill's folder):
+   `python3 tools/pitch.py pick "NAME" skill` (or `normal`, `both`)
+   After upload: `python3 tools/pitch.py result "NAME" "views, chose to watch, average watched"`
+6. `python3 tools/pitch.py` shows the count. Tell him the count with every pick. After 5 real videos, ask whether to keep this step.
+
 ## 6. Recommend one
 Say which, why, and what speaks against it. If the user is there, they pick. Their pick beats every score.
