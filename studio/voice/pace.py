@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""How fast does the narration FEEL, and what makes it slow?   (config/approved.json "voice": normal talk 2.5 words/s, target 1.25 x that = about 3.1)
+"""How fast does the narration FEEL, and what makes it slow?   (config/approved.json "voice": normal talk 2.5 words/s, target 1.42 x that = about 3.55)
 python pace.py --ep ../episodes/NAME                                   report. exit 1 only when the whole video is clearly too slow or too fast
 python pace.py --ep ../episodes/NAME --picks picks_X.json --out picks_fast.json   also write quicker picks: first shorter pauses, then a small speed-up, never above tempo_max
-A line with "hold": true in script.json keeps its pauses and speed (a dramatic beat). A number does not prove that it sounds good: LISTEN to the first 20 s against a reference video."""
+A line with "hold": true in script.json keeps its pauses and gets only half of the speed-up (a dramatic beat, but still the same voice). A number does not prove that it sounds good: LISTEN to the first 20 s against a reference video."""
 import argparse, json, os, re, numpy as np, soundfile as sf
 P = argparse.ArgumentParser(); P.add_argument('--ep', required=True); P.add_argument('--picks'); P.add_argument('--out'); P.add_argument('--json', action='store_true'); A = P.parse_args()
 C = json.load(open(os.environ.get('YT_CONFIG') or os.path.dirname(os.path.abspath(__file__)) + '/../../config/approved.json'))['voice']; N0 = C['normal_wps']; goal = N0 * C['pace_factor']
@@ -35,7 +35,7 @@ if A.picks and A.out:
     K = json.load(open(A.picks)); left = max(0, dur - W / goal - save_in - save_gap); t = min(C['tempo_max'], 1 / max(.5, 1 - left / max(1, sp)))
     for r in R:
         k = K.setdefault(r['id'], {'keep': True})
-        if r['hold']: continue
-        k['gap_max'] = C['gap_max_s']; k['pause_after_max'] = C['pause_max_s']; k['tempo'] = round(min(C['tempo_max'], k.get('tempo', 1.) * t), 3) if not k.get('sound') else 1.
+        if r['hold']: k['tempo'] = round(k.get('tempo', 1.) * (1 + (t - 1) / 2), 3); continue
+        k['gap_max'] = C['gap_max_s']; k['pause_after_max'] = C['pause_max_s']; k['tempo'] = round(min(C['tempo_max'], k.get('tempo', 1.) * (1 + (t - 1) / 2 if r['n'] < 3 else t)), 3) if not k.get('sound') else 1.      # one or two words: at full speed they get swallowed
     json.dump(K, open(A.out, 'w'), indent=1); print(f"-> {A.out}: pauses to {C['gap_max_s']} s, speed x{t:.2f} on top (cap {C['tempo_max']}). Build it with assemble.py --picks, then listen.")
 raise SystemExit(0 if ok else 1)

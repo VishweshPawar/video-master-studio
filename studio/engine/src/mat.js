@@ -7,7 +7,7 @@ export const G={ // shared uniforms
   uRim:{value:V()},uFogCol:{value:V()},uFogSun:{value:V()},uFogD:{value:0.004},uFogH:{value:0.02},uFogStart:{value:20},
   uSM0:{value:null},uSM1:{value:null},uSMR:{value:null},uSMat0:{value:new THREE.Matrix4()},uSMat1:{value:new THREE.Matrix4()},uSB:{value:new THREE.Vector2(.0006,.0012)},uSoft:{value:new THREE.Vector2(1,1)},
   uPL:{value:Array.from({length:MAXL},()=>new THREE.Vector4())},uPC:{value:Array.from({length:MAXL},()=>new THREE.Vector4())},uNL:{value:0},
-  uTime:{value:0},uLamp:{value:0},uWin:{value:0},uNoise:{value:null},uShadowAmt:{value:1},uIndoor:{value:0},uAct:{value:Array.from({length:4},()=>new THREE.Vector4())},
+  uTime:{value:0},uLamp:{value:0},uWin:{value:0},uNoise:{value:null},uShadowAmt:{value:1},uGLit:{value:0},uIndoor:{value:0},uAct:{value:Array.from({length:4},()=>new THREE.Vector4())},
 };
 const VERT=`
 attribute vec3 color; attribute vec4 aux; // aux: gloss, emissive, sway, kind(0 normal,1 lamp-emissive,2 window-emissive)
@@ -28,7 +28,7 @@ precision highp float; precision highp sampler2DShadow;
 varying vec3 vC; varying vec4 vA; varying vec2 vUv; varying vec3 vN; varying vec3 vW;
 uniform sampler2D map; uniform sampler2D uNoise; uniform float uRough; uniform float uChar; uniform vec3 uTint; uniform float uGlow; uniform float uOpacity;
 uniform vec3 uSunDir,uSunCol,uSky,uGnd,uFill,uFillDir,uRim,uFogCol,uFogSun; uniform float uFogD,uFogH,uFogStart,uLamp,uWin,uShadowAmt,uIndoor,uTime;
-uniform sampler2DShadow uSM0,uSM1; uniform mat4 uSMat0,uSMat1; uniform vec2 uSB,uSoft; uniform vec4 uPL[${MAXL}]; uniform vec4 uPC[${MAXL}]; uniform int uNL;
+uniform float uGLit; uniform sampler2DShadow uSM0,uSM1; uniform mat4 uSMat0,uSMat1; uniform vec2 uSB,uSoft; uniform vec4 uPL[${MAXL}]; uniform vec4 uPC[${MAXL}]; uniform int uNL;
 #ifdef V1
 float sh0(vec3 p,float b){return texture(uSM0,vec3(p.xy,p.z-b));}
 #elif defined(V2)
@@ -73,6 +73,9 @@ void main(){
     float lit=clamp(ndl*.55+.45,0.,1.); float back=pow(clamp(dot(-Vd,uSunDir),0.,1.),3.)*.9; vec3 alT=alb*vec3(1.15,1.2,.5);
   #else
     float lit=clamp(ndl,0.,1.);
+  #endif
+  #ifdef M_GROUND
+    lit=max(lit,uGLit*smoothstep(.55,.95,N.y)); // low sun: the ground keeps enough light for a clear long shadow
   #endif
   float sh=1.;
   if(uShadowAmt>0. && lit>0.){

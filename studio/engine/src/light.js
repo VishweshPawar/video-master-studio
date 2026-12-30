@@ -17,3 +17,5 @@ import {NPRESETS} from './nine.js';
 Object.assign(PRESETS,NPRESETS);
 import {JPRESETS} from './jars.js';
 Object.assign(PRESETS,JPRESETS);
+import {NOONLIGHT} from './noon.js';
+Object.assign(PRESETS,NOONLIGHT);

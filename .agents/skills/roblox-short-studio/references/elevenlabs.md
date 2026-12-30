@@ -47,13 +47,13 @@ $V assemble.py --ep $EP --cast cast_NAME.json --direction dir_NAME.json --picks 
 $V pace.py --ep $EP --picks picks_NAME.json --out picks_fast.json                                # shorter pauses, little tempo, keeps "hold"
 $V assemble.py --ep $EP --cast cast_NAME.json --direction dir_NAME.json --picks picks_fast.json
 (cd ../sound && $V fix_words.py $EP)
-$V pace.py --ep $EP                                                                             # OK = 1.18 to 1.4 x normal
+$V pace.py --ep $EP                                                                             # OK = 1.3 to 1.65 x normal
 ```
 Cast entries are `"raw": true`: no effects, only low cut, little tempo, level. Save the final cut points (`--cuts`, like `cuts_adam.json`), so a rebuild is identical.
 
 ## 5. Too slow? In this order
-Fewer words -> shorter sentences -> new take with a quicker tag or a livelier voice -> `pace.py` picks (pauses) -> tempo up to 1.12.
-Measured on Nine: pauses and tempo alone gave 1.14 x normal, 102 s -> 90 s, all words still understood. The rest has to come from script and acting. **No number says whether it sounds good: he listens before pictures are built.**
+Fewer words -> shorter sentences -> new take with a quicker tag or a livelier voice -> `pace.py` picks (pauses) -> tempo up to 1.25.
+Measured on Nine: pauses and tempo (then 1.12 at most) alone gave 1.14 x normal, 102 s -> 90 s, all words still understood. The rest has to come from script and acting. **No number says whether it sounds good: he listens before pictures are built.**
 
 ## 6. Replace one line
 Record only that line with the same voice id and tags -> put the file into `takes_NAME/` -> run `cut_lines.py` with both files (it takes the best match) -> assemble -> rebuild sound -> render again: only the shots with changed words are drawn.

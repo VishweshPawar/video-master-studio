@@ -201,5 +201,6 @@ export function drain(){ const B=new Build(),g=new THREE.Group(),L=[]; const Zb=
 }
 import {alp,postcard,letterbox} from './nine.js';
 import * as J from './jars.js';
+import {valley} from './noon.js';
 const JS={house,windowAt,tree,pine,fence,grass,flowers,shaft,waterMat,waterQuad};
-export const SETS={square,kitchen,drain,alp,postcard,letterbox,lane:()=>J.lane(JS),tower:()=>J.hall(JS),bedroom:()=>J.bedroom(JS),bath:()=>J.bath(JS)};
+export const SETS={square,kitchen,drain,alp,postcard,letterbox,lane:()=>J.lane(JS),tower:()=>J.hall(JS),bedroom:()=>J.bedroom(JS),bath:()=>J.bath(JS),valley:()=>valley(JS)};

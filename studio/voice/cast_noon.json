@@ -1,0 +1,32 @@
+{
+ "narrator": {
+  "engine": "recording",
+  "raw": true,
+  "voice": "elevenlabs"
+ },
+ "king": {
+  "engine": "recording",
+  "raw": true,
+  "voice": "elevenlabs"
+ },
+ "folk": {
+  "engine": "recording",
+  "raw": true,
+  "voice": "elevenlabs"
+ },
+ "dobb": {
+  "engine": "recording",
+  "raw": true,
+  "voice": "elevenlabs"
+ },
+ "mina": {
+  "engine": "recording",
+  "raw": true,
+  "voice": "elevenlabs"
+ },
+ "miller": {
+  "engine": "recording",
+  "raw": true,
+  "voice": "elevenlabs"
+ }
+}

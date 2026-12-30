@@ -1,0 +1,3557 @@
+{
+ "dur": 142.652,
+ "lines": [
+  {
+   "id": "L01",
+   "speaker": "narrator",
+   "text": "In this valley, you're as strong as your shadow is long.",
+   "start": 0.0,
+   "end": 2.936
+  },
+  {
+   "id": "L02",
+   "speaker": "narrator",
+   "text": "At sunset, you can throw a house.",
+   "start": 3.016,
+   "end": 4.784
+  },
+  {
+   "id": "L03",
+   "speaker": "narrator",
+   "text": "At noon, you can't lift a spoon.",
+   "start": 4.944,
+   "end": 6.736
+  },
+  {
+   "id": "L04",
+   "speaker": "narrator",
+   "text": "And once the sun is gone, you can't even lift your blanket, so you'd better be in bed already.",
+   "start": 6.976,
+   "end": 10.764
+  },
+  {
+   "id": "L05",
+   "speaker": "narrator",
+   "text": "Beat the king in a duel, and you get his crown.",
+   "start": 10.844,
+   "end": 13.236
+  },
+  {
+   "id": "L06",
+   "speaker": "narrator",
+   "text": "But the king picks the time. He always picks sunset.",
+   "start": 13.396,
+   "end": 16.121
+  },
+  {
+   "id": "L07",
+   "speaker": "narrator",
+   "text": "He's nine feet tall, and he fights on top of a hill. His shadow touches the sea.",
+   "start": 16.241,
+   "end": 20.24
+  },
+  {
+   "id": "L08",
+   "speaker": "narrator",
+   "text": "Last summer, he got thirsty. So he picked up our river, and he took it home.",
+   "start": 20.48,
+   "end": 23.74
+  },
+  {
+   "id": "L09",
+   "speaker": "king",
+   "text": "\"Want it back?\"",
+   "start": 23.79,
+   "end": 24.471
+  },
+  {
+   "id": "L10",
+   "speaker": "narrator",
+   "text": "he said.",
+   "start": 24.571,
+   "end": 25.118
+  },
+  {
+   "id": "L11",
+   "speaker": "king",
+   "text": "\"Come and win it.\"",
+   "start": 25.168,
+   "end": 25.889
+  },
+  {
+   "id": "L12",
+   "speaker": "narrator",
+   "text": "My brother tried. He lasted four seconds.",
+   "start": 25.989,
+   "end": 28.893
+  },
+  {
+   "id": "L13",
+   "speaker": "narrator",
+   "text": "He landed in another country. He sends postcards.",
+   "start": 29.013,
+   "end": 31.365
+  },
+  {
+   "id": "L14",
+   "speaker": "narrator",
+   "text": "So it was my turn. And I'm the smallest girl in the valley.",
+   "start": 31.605,
+   "end": 34.541
+  },
+  {
+   "id": "L15",
+   "speaker": "narrator",
+   "text": "At sunset, my neighbors throw houses. I throw a chair.",
+   "start": 34.781,
+   "end": 37.733
+  },
+  {
+   "id": "L16",
+   "speaker": "folk",
+   "text": "\"Then train harder at sunset,\"",
+   "start": 37.783,
+   "end": 39.364
+  },
+  {
+   "id": "L17",
+   "speaker": "narrator",
+   "text": "they said.",
+   "start": 39.464,
+   "end": 40.055
+  },
+  {
+   "id": "L18",
+   "speaker": "narrator",
+   "text": "But at sunset, everybody's strong. So I trained at noon.",
+   "start": 40.295,
+   "end": 43.345
+  },
+  {
+   "id": "L19",
+   "speaker": "narrator",
+   "text": "Day one. I tried to lift a spoon.",
+   "start": 43.585,
+   "end": 45.401
+  },
+  {
+   "id": "L20",
+   "speaker": "narrator",
+   "text": "My best friend Dobb ate my soup while he waited.",
+   "start": 45.481,
+   "end": 47.655
+  },
+  {
+   "id": "L21",
+   "speaker": "narrator",
+   "text": "Day forty. The spoon moved.",
+   "start": 47.815,
+   "end": 49.583
+  },
+  {
+   "id": "L22",
+   "speaker": "narrator",
+   "text": "Dobb screamed.",
+   "start": 49.703,
+   "end": 50.742
+  },
+  {
+   "id": "L23",
+   "speaker": "narrator",
+   "text": "Day one hundred. I ate the soup. It was cold. It was the best soup of my life.",
+   "start": 50.822,
+   "end": 55.023
+  },
+  {
+   "id": "L24",
+   "speaker": "narrator",
+   "text": "Year one, a chair. Year two, a cow. Year three, I picked up Dobb's whole house, with Dobb in it.",
+   "start": 55.183,
+   "end": 61.079
+  },
+  {
+   "id": "L25",
+   "speaker": "dobb",
+   "text": "\"Is it sunset?\"",
+   "start": 61.129,
+   "end": 62.021
+  },
+  {
+   "id": "L26",
+   "speaker": "narrator",
+   "text": "he yelled.",
+   "start": 62.121,
+   "end": 62.757
+  },
+  {
+   "id": "L27",
+   "speaker": "mina",
+   "text": "\"No,\"",
+   "start": 62.807,
+   "end": 63.389
+  },
+  {
+   "id": "L28",
+   "speaker": "narrator",
+   "text": "I said.",
+   "start": 63.489,
+   "end": 64.097
+  },
+  {
+   "id": "L29",
+   "speaker": "mina",
+   "text": "\"It's lunch.\"",
+   "start": 64.147,
+   "end": 64.944
+  },
+  {
+   "id": "L30",
+   "speaker": "narrator",
+   "text": "So I climbed the king's hill. He looked down. Then he looked further down.",
+   "start": 65.044,
+   "end": 68.426
+  },
+  {
+   "id": "L31",
+   "speaker": "king",
+   "text": "\"Sunset,\"",
+   "start": 68.476,
+   "end": 69.183
+  },
+  {
+   "id": "L32",
+   "speaker": "narrator",
+   "text": "he said.",
+   "start": 69.283,
+   "end": 69.82
+  },
+  {
+   "id": "L33",
+   "speaker": "mina",
+   "text": "\"Fine,\"",
+   "start": 69.871,
+   "end": 70.378
+  },
+  {
+   "id": "L34",
+   "speaker": "narrator",
+   "text": "I said.",
+   "start": 70.478,
+   "end": 70.986
+  },
+  {
+   "id": "L35",
+   "speaker": "narrator",
+   "text": "Nobody had ever lasted one minute against him. And the sun takes ten minutes to go down.",
+   "start": 71.066,
+   "end": 75.316
+  },
+  {
+   "id": "L36",
+   "speaker": "narrator",
+   "text": "Minute one. He threw a forest at me. I climbed out of a tree.",
+   "start": 75.556,
+   "end": 78.638
+  },
+  {
+   "id": "L37",
+   "speaker": "narrator",
+   "text": "Minute three. He threw a windmill. The miller was still in it.",
+   "start": 78.758,
+   "end": 81.637
+  },
+  {
+   "id": "L38",
+   "speaker": "miller",
+   "text": "\"Evening,\"",
+   "start": 81.687,
+   "end": 82.385
+  },
+  {
+   "id": "L39",
+   "speaker": "narrator",
+   "text": "said the miller.",
+   "start": 82.485,
+   "end": 83.183
+  },
+  {
+   "id": "L40",
+   "speaker": "narrator",
+   "text": "Minute five. His shadow was still growing, and so was he.",
+   "start": 83.302,
+   "end": 86.409
+  },
+  {
+   "id": "L41",
+   "speaker": "narrator",
+   "text": "He swung our river at me like a whip. I ducked. It flew over three hills, and it landed right back where it belonged.",
+   "start": 86.489,
+   "end": 92.125
+  },
+  {
+   "id": "L42",
+   "speaker": "mina",
+   "text": "\"Thank you,\"",
+   "start": 92.175,
+   "end": 92.775
+  },
+  {
+   "id": "L43",
+   "speaker": "narrator",
+   "text": "I said.",
+   "start": 92.875,
+   "end": 93.457
+  },
+  {
+   "id": "L44",
+   "speaker": "narrator",
+   "text": "He did not like that.",
+   "start": 93.537,
+   "end": 94.518
+  },
+  {
+   "id": "L45",
+   "speaker": "narrator",
+   "text": "Minute nine. I could hardly stand. And the king picked up his own castle, and he held it over his head.",
+   "start": 94.678,
+   "end": 99.707
+  },
+  {
+   "id": "L46",
+   "speaker": "king",
+   "text": "\"Any last words?\"",
+   "start": 99.757,
+   "end": 100.827
+  },
+  {
+   "id": "L47",
+   "speaker": "narrator",
+   "text": "he said.",
+   "start": 100.927,
+   "end": 101.509
+  },
+  {
+   "id": "L48",
+   "speaker": "mina",
+   "text": "\"Just a question,\"",
+   "start": 101.559,
+   "end": 102.314
+  },
+  {
+   "id": "L49",
+   "speaker": "narrator",
+   "text": "I said.",
+   "start": 102.414,
+   "end": 102.96
+  },
+  {
+   "id": "L50",
+   "speaker": "mina",
+   "text": "\"What time is it?\"",
+   "start": 103.01,
+   "end": 103.86
+  },
+  {
+   "id": "L51",
+   "speaker": "narrator",
+   "text": "And the sun went down.",
+   "start": 103.96,
+   "end": 105.276
+  },
+  {
+   "id": "L52",
+   "speaker": "narrator",
+   "text": "No sun. No shadow. And you really don't want to be holding a castle when that happens.",
+   "start": 105.796,
+   "end": 109.981
+  },
+  {
+   "id": "L53",
+   "speaker": "narrator",
+   "text": "His arms shook. His knees shook.",
+   "start": 110.061,
+   "end": 112.048
+  },
+  {
+   "id": "L54",
+   "speaker": "narrator",
+   "text": "And right underneath it stood Dobb, with a bowl of soup. He'd come to cheer.",
+   "start": 112.208,
+   "end": 116.872
+  },
+  {
+   "id": "L55",
+   "speaker": "narrator",
+   "text": "The castle fell.",
+   "start": 117.112,
+   "end": 118.114
+  },
+  {
+   "id": "L56",
+   "speaker": "narrator",
+   "text": "And then it stopped.",
+   "start": 118.544,
+   "end": 119.986
+  },
+  {
+   "id": "L57",
+   "speaker": "narrator",
+   "text": "The king opened one eye. I was holding it up. In the dark.",
+   "start": 120.446,
+   "end": 123.839
+  },
+  {
+   "id": "L58",
+   "speaker": "king",
+   "text": "\"But there's no sun,\"",
+   "start": 123.889,
+   "end": 125.057
+  },
+  {
+   "id": "L59",
+   "speaker": "narrator",
+   "text": "he whispered.",
+   "start": 125.157,
+   "end": 125.819
+  },
+  {
+   "id": "L60",
+   "speaker": "mina",
+   "text": "\"I know,\"",
+   "start": 125.869,
+   "end": 126.514
+  },
+  {
+   "id": "L61",
+   "speaker": "narrator",
+   "text": "I said.",
+   "start": 126.614,
+   "end": 127.121
+  },
+  {
+   "id": "L62",
+   "speaker": "mina",
+   "text": "\"I trained at noon.\"",
+   "start": 127.171,
+   "end": 128.326
+  },
+  {
+   "id": "L63",
+   "speaker": "narrator",
+   "text": "He tried to hand me his crown. He couldn't lift it. So I helped.",
+   "start": 128.826,
+   "end": 131.811
+  },
+  {
+   "id": "L64",
+   "speaker": "narrator",
+   "text": "The next day, at lunch, somebody was lying outside my door. It was the king.",
+   "start": 131.931,
+   "end": 135.856
+  },
+  {
+   "id": "L65",
+   "speaker": "king",
+   "text": "\"Teach me,\"",
+   "start": 135.906,
+   "end": 136.587
+  },
+  {
+   "id": "L66",
+   "speaker": "narrator",
+   "text": "he said.",
+   "start": 136.687,
+   "end": 137.224
+  },
+  {
+   "id": "L67",
+   "speaker": "narrator",
+   "text": "So I gave him a spoon.",
+   "start": 137.344,
+   "end": 138.471
+  },
+  {
+   "id": "L68",
+   "speaker": "narrator",
+   "text": "Dobb ate his soup.",
+   "start": 138.551,
+   "end": 139.622
+  },
+  {
+   "id": "L69",
+   "speaker": "narrator",
+   "text": "Everybody's strong at sunset. Come and find me at noon.",
+   "start": 139.782,
+   "end": 142.612
+  }
+ ],
+ "words": [
+  {
+   "w": "In",
+   "start": 0.036,
+   "end": 0.16,
+   "line": "L01"
+  },
+  {
+   "w": "this",
+   "start": 0.16,
+   "end": 0.35,
+   "line": "L01"
+  },
+  {
+   "w": "valley,",
+   "start": 0.35,
+   "end": 0.889,
+   "line": "L01"
+  },
+  {
+   "w": "you're",
+   "start": 1.043,
+   "end": 1.2,
+   "line": "L01"
+  },
+  {
+   "w": "as",
+   "start": 1.2,
+   "end": 1.28,
+   "line": "L01"
+  },
+  {
+   "w": "strong",
+   "start": 1.28,
+   "end": 1.75,
+   "line": "L01"
+  },
+  {
+   "w": "as",
+   "start": 1.75,
+   "end": 1.84,
+   "line": "L01"
+  },
+  {
+   "w": "your",
+   "start": 1.84,
+   "end": 1.93,
+   "line": "L01"
+  },
+  {
+   "w": "shadow",
+   "start": 1.93,
+   "end": 2.34,
+   "line": "L01"
+  },
+  {
+   "w": "is",
+   "start": 2.34,
+   "end": 2.43,
+   "line": "L01"
+  },
+  {
+   "w": "long.",
+   "start": 2.43,
+   "end": 2.842,
+   "line": "L01"
+  },
+  {
+   "w": "At",
+   "start": 3.052,
+   "end": 3.166,
+   "line": "L02"
+  },
+  {
+   "w": "sunset,",
+   "start": 3.166,
+   "end": 3.634,
+   "line": "L02"
+  },
+  {
+   "w": "you",
+   "start": 3.82,
+   "end": 3.913,
+   "line": "L02"
+  },
+  {
+   "w": "can",
+   "start": 3.913,
+   "end": 4.078,
+   "line": "L02"
+  },
+  {
+   "w": "throw",
+   "start": 4.078,
+   "end": 4.236,
+   "line": "L02"
+  },
+  {
+   "w": "a",
+   "start": 4.236,
+   "end": 4.286,
+   "line": "L02"
+  },
+  {
+   "w": "house.",
+   "start": 4.286,
+   "end": 4.71,
+   "line": "L02"
+  },
+  {
+   "w": "At",
+   "start": 4.979,
+   "end": 5.094,
+   "line": "L03"
+  },
+  {
+   "w": "noon,",
+   "start": 5.094,
+   "end": 5.518,
+   "line": "L03"
+  },
+  {
+   "w": "you",
+   "start": 5.694,
+   "end": 5.796,
+   "line": "L03"
+  },
+  {
+   "w": "can't",
+   "start": 5.796,
+   "end": 5.944,
+   "line": "L03"
+  },
+  {
+   "w": "lift",
+   "start": 5.944,
+   "end": 6.124,
+   "line": "L03"
+  },
+  {
+   "w": "a",
+   "start": 6.124,
+   "end": 6.174,
+   "line": "L03"
+  },
+  {
+   "w": "spoon.",
+   "start": 6.174,
+   "end": 6.598,
+   "line": "L03"
+  },
+  {
+   "w": "And",
+   "start": 7.009,
+   "end": 7.096,
+   "line": "L04"
+  },
+  {
+   "w": "once",
+   "start": 7.096,
+   "end": 7.326,
+   "line": "L04"
+  },
+  {
+   "w": "the",
+   "start": 7.326,
+   "end": 7.376,
+   "line": "L04"
+  },
+  {
+   "w": "sun",
+   "start": 7.376,
+   "end": 7.596,
+   "line": "L04"
+  },
+  {
+   "w": "is",
+   "start": 7.596,
+   "end": 7.739,
+   "line": "L04"
+  },
+  {
+   "w": "gone,",
+   "start": 7.739,
+   "end": 8.001,
+   "line": "L04"
+  },
+  {
+   "w": "you",
+   "start": 8.117,
+   "end": 8.235,
+   "line": "L04"
+  },
+  {
+   "w": "can't",
+   "start": 8.235,
+   "end": 8.396,
+   "line": "L04"
+  },
+  {
+   "w": "even",
+   "start": 8.396,
+   "end": 8.516,
+   "line": "L04"
+  },
+  {
+   "w": "lift",
+   "start": 8.516,
+   "end": 8.696,
+   "line": "L04"
+  },
+  {
+   "w": "your",
+   "start": 8.696,
+   "end": 8.893,
+   "line": "L04"
+  },
+  {
+   "w": "blanket,",
+   "start": 8.893,
+   "end": 9.273,
+   "line": "L04"
+  },
+  {
+   "w": "so",
+   "start": 9.412,
+   "end": 9.496,
+   "line": "L04"
+  },
+  {
+   "w": "you'd",
+   "start": 9.496,
+   "end": 9.728,
+   "line": "L04"
+  },
+  {
+   "w": "better",
+   "start": 9.728,
+   "end": 9.929,
+   "line": "L04"
+  },
+  {
+   "w": "be",
+   "start": 9.929,
+   "end": 9.986,
+   "line": "L04"
+  },
+  {
+   "w": "in",
+   "start": 9.986,
+   "end": 10.168,
+   "line": "L04"
+  },
+  {
+   "w": "bed",
+   "start": 10.168,
+   "end": 10.286,
+   "line": "L04"
+  },
+  {
+   "w": "already.",
+   "start": 10.286,
+   "end": 10.646,
+   "line": "L04"
+  },
+  {
+   "w": "Beat",
+   "start": 10.89,
+   "end": 11.077,
+   "line": "L05"
+  },
+  {
+   "w": "the",
+   "start": 11.124,
+   "end": 11.239,
+   "line": "L05"
+  },
+  {
+   "w": "king",
+   "start": 11.239,
+   "end": 11.444,
+   "line": "L05"
+  },
+  {
+   "w": "in",
+   "start": 11.444,
+   "end": 11.514,
+   "line": "L05"
+  },
+  {
+   "w": "a",
+   "start": 11.514,
+   "end": 11.676,
+   "line": "L05"
+  },
+  {
+   "w": "duel,",
+   "start": 11.684,
+   "end": 12.013,
+   "line": "L05"
+  },
+  {
+   "w": "and",
+   "start": 12.199,
+   "end": 12.284,
+   "line": "L05"
+  },
+  {
+   "w": "you",
+   "start": 12.284,
+   "end": 12.431,
+   "line": "L05"
+  },
+  {
+   "w": "get",
+   "start": 12.431,
+   "end": 12.534,
+   "line": "L05"
+  },
+  {
+   "w": "his",
+   "start": 12.534,
+   "end": 12.723,
+   "line": "L05"
+  },
+  {
+   "w": "crown.",
+   "start": 12.724,
+   "end": 13.159,
+   "line": "L05"
+  },
+  {
+   "w": "But",
+   "start": 13.43,
+   "end": 13.516,
+   "line": "L06"
+  },
+  {
+   "w": "the",
+   "start": 13.516,
+   "end": 13.631,
+   "line": "L06"
+  },
+  {
+   "w": "king",
+   "start": 13.631,
+   "end": 13.941,
+   "line": "L06"
+  },
+  {
+   "w": "picks",
+   "start": 13.941,
+   "end": 14.162,
+   "line": "L06"
+  },
+  {
+   "w": "the",
+   "start": 14.162,
+   "end": 14.248,
+   "line": "L06"
+  },
+  {
+   "w": "time.",
+   "start": 14.248,
+   "end": 14.593,
+   "line": "L06"
+  },
+  {
+   "w": "He",
+   "start": 14.785,
+   "end": 14.886,
+   "line": "L06"
+  },
+  {
+   "w": "always",
+   "start": 14.956,
+   "end": 15.34,
+   "line": "L06"
+  },
+  {
+   "w": "picks",
+   "start": 15.385,
+   "end": 15.566,
+   "line": "L06"
+  },
+  {
+   "w": "sunset.",
+   "start": 15.566,
+   "end": 16.038,
+   "line": "L06"
+  },
+  {
+   "w": "He's",
+   "start": 16.282,
+   "end": 16.401,
+   "line": "L07"
+  },
+  {
+   "w": "nine",
+   "start": 16.401,
+   "end": 16.681,
+   "line": "L07"
+  },
+  {
+   "w": "feet",
+   "start": 16.681,
+   "end": 16.91,
+   "line": "L07"
+  },
+  {
+   "w": "tall,",
+   "start": 16.967,
+   "end": 17.321,
+   "line": "L07"
+  },
+  {
+   "w": "and",
+   "start": 17.321,
+   "end": 17.371,
+   "line": "L07"
+  },
+  {
+   "w": "he",
+   "start": 17.481,
+   "end": 17.601,
+   "line": "L07"
+  },
+  {
+   "w": "fights",
+   "start": 17.601,
+   "end": 17.931,
+   "line": "L07"
+  },
+  {
+   "w": "on",
+   "start": 17.931,
+   "end": 18.082,
+   "line": "L07"
+  },
+  {
+   "w": "top",
+   "start": 18.082,
+   "end": 18.241,
+   "line": "L07"
+  },
+  {
+   "w": "of",
+   "start": 18.241,
+   "end": 18.321,
+   "line": "L07"
+  },
+  {
+   "w": "a",
+   "start": 18.321,
+   "end": 18.361,
+   "line": "L07"
+  },
+  {
+   "w": "hill.",
+   "start": 18.361,
+   "end": 18.694,
+   "line": "L07"
+  },
+  {
+   "w": "His",
+   "start": 18.886,
+   "end": 18.981,
+   "line": "L07"
+  },
+  {
+   "w": "shadow",
+   "start": 19.001,
+   "end": 19.401,
+   "line": "L07"
+  },
+  {
+   "w": "touches",
+   "start": 19.401,
+   "end": 19.762,
+   "line": "L07"
+  },
+  {
+   "w": "the",
+   "start": 19.762,
+   "end": 19.812,
+   "line": "L07"
+  },
+  {
+   "w": "sea.",
+   "start": 19.812,
+   "end": 20.117,
+   "line": "L07"
+  },
+  {
+   "w": "Last",
+   "start": 20.518,
+   "end": 20.73,
+   "line": "L08"
+  },
+  {
+   "w": "summer,",
+   "start": 20.73,
+   "end": 21.0,
+   "line": "L08"
+  },
+  {
+   "w": "he",
+   "start": 21.0,
+   "end": 21.13,
+   "line": "L08"
+  },
+  {
+   "w": "got",
+   "start": 21.13,
+   "end": 21.234,
+   "line": "L08"
+  },
+  {
+   "w": "thirsty.",
+   "start": 21.32,
+   "end": 21.645,
+   "line": "L08"
+  },
+  {
+   "w": "So",
+   "start": 21.843,
+   "end": 21.96,
+   "line": "L08"
+  },
+  {
+   "w": "he",
+   "start": 21.96,
+   "end": 22.045,
+   "line": "L08"
+  },
+  {
+   "w": "picked",
+   "start": 22.094,
+   "end": 22.201,
+   "line": "L08"
+  },
+  {
+   "w": "up",
+   "start": 22.249,
+   "end": 22.38,
+   "line": "L08"
+  },
+  {
+   "w": "our",
+   "start": 22.38,
+   "end": 22.52,
+   "line": "L08"
+  },
+  {
+   "w": "river,",
+   "start": 22.52,
+   "end": 22.832,
+   "line": "L08"
+  },
+  {
+   "w": "and",
+   "start": 22.92,
+   "end": 23.01,
+   "line": "L08"
+  },
+  {
+   "w": "he",
+   "start": 23.01,
+   "end": 23.126,
+   "line": "L08"
+  },
+  {
+   "w": "took",
+   "start": 23.126,
+   "end": 23.27,
+   "line": "L08"
+  },
+  {
+   "w": "it",
+   "start": 23.27,
+   "end": 23.34,
+   "line": "L08"
+  },
+  {
+   "w": "home.",
+   "start": 23.34,
+   "end": 23.631,
+   "line": "L08"
+  },
+  {
+   "w": "\"Want",
+   "start": 23.83,
+   "end": 23.99,
+   "line": "L09"
+  },
+  {
+   "w": "it",
+   "start": 23.99,
+   "end": 24.084,
+   "line": "L09"
+  },
+  {
+   "w": "back?\"",
+   "start": 24.084,
+   "end": 24.368,
+   "line": "L09"
+  },
+  {
+   "w": "he",
+   "start": 24.611,
+   "end": 24.691,
+   "line": "L10"
+  },
+  {
+   "w": "said.",
+   "start": 24.691,
+   "end": 25.021,
+   "line": "L10"
+  },
+  {
+   "w": "\"Come",
+   "start": 25.21,
+   "end": 25.368,
+   "line": "L11"
+  },
+  {
+   "w": "and",
+   "start": 25.368,
+   "end": 25.458,
+   "line": "L11"
+  },
+  {
+   "w": "win",
+   "start": 25.458,
+   "end": 25.628,
+   "line": "L11"
+  },
+  {
+   "w": "it.\"",
+   "start": 25.628,
+   "end": 25.708,
+   "line": "L11"
+  },
+  {
+   "w": "My",
+   "start": 26.669,
+   "end": 26.883,
+   "line": "L12"
+  },
+  {
+   "w": "brother",
+   "start": 26.883,
+   "end": 27.118,
+   "line": "L12"
+  },
+  {
+   "w": "tried.",
+   "start": 27.118,
+   "end": 27.478,
+   "line": "L12"
+  },
+  {
+   "w": "He",
+   "start": 27.664,
+   "end": 27.729,
+   "line": "L12"
+  },
+  {
+   "w": "lasted",
+   "start": 27.729,
+   "end": 28.059,
+   "line": "L12"
+  },
+  {
+   "w": "four",
+   "start": 28.059,
+   "end": 28.096,
+   "line": "L12"
+  },
+  {
+   "w": "seconds.",
+   "start": 28.349,
+   "end": 28.812,
+   "line": "L12"
+  },
+  {
+   "w": "He",
+   "start": 29.053,
+   "end": 29.123,
+   "line": "L13"
+  },
+  {
+   "w": "landed",
+   "start": 29.133,
+   "end": 29.453,
+   "line": "L13"
+  },
+  {
+   "w": "in",
+   "start": 29.453,
+   "end": 29.593,
+   "line": "L13"
+  },
+  {
+   "w": "another",
+   "start": 29.613,
+   "end": 29.874,
+   "line": "L13"
+  },
+  {
+   "w": "country.",
+   "start": 29.874,
+   "end": 30.209,
+   "line": "L13"
+  },
+  {
+   "w": "He",
+   "start": 30.407,
+   "end": 30.463,
+   "line": "L13"
+  },
+  {
+   "w": "sends",
+   "start": 30.463,
+   "end": 30.735,
+   "line": "L13"
+  },
+  {
+   "w": "postcards.",
+   "start": 30.735,
+   "end": 31.278,
+   "line": "L13"
+  },
+  {
+   "w": "So",
+   "start": 31.645,
+   "end": 31.926,
+   "line": "L14"
+  },
+  {
+   "w": "it",
+   "start": 32.075,
+   "end": 32.145,
+   "line": "L14"
+  },
+  {
+   "w": "was",
+   "start": 32.145,
+   "end": 32.255,
+   "line": "L14"
+  },
+  {
+   "w": "my",
+   "start": 32.255,
+   "end": 32.474,
+   "line": "L14"
+  },
+  {
+   "w": "turn.",
+   "start": 32.474,
+   "end": 32.689,
+   "line": "L14"
+  },
+  {
+   "w": "And",
+   "start": 32.898,
+   "end": 32.985,
+   "line": "L14"
+  },
+  {
+   "w": "I'm",
+   "start": 32.985,
+   "end": 33.125,
+   "line": "L14"
+  },
+  {
+   "w": "the",
+   "start": 33.125,
+   "end": 33.195,
+   "line": "L14"
+  },
+  {
+   "w": "smallest",
+   "start": 33.195,
+   "end": 33.761,
+   "line": "L14"
+  },
+  {
+   "w": "girl",
+   "start": 33.761,
+   "end": 33.975,
+   "line": "L14"
+  },
+  {
+   "w": "in",
+   "start": 33.975,
+   "end": 34.045,
+   "line": "L14"
+  },
+  {
+   "w": "the",
+   "start": 34.045,
+   "end": 34.105,
+   "line": "L14"
+  },
+  {
+   "w": "valley.",
+   "start": 34.105,
+   "end": 34.442,
+   "line": "L14"
+  },
+  {
+   "w": "At",
+   "start": 34.824,
+   "end": 34.931,
+   "line": "L15"
+  },
+  {
+   "w": "sunset,",
+   "start": 34.931,
+   "end": 35.377,
+   "line": "L15"
+  },
+  {
+   "w": "my",
+   "start": 35.553,
+   "end": 35.651,
+   "line": "L15"
+  },
+  {
+   "w": "neighbors",
+   "start": 35.651,
+   "end": 36.085,
+   "line": "L15"
+  },
+  {
+   "w": "throw",
+   "start": 36.101,
+   "end": 36.241,
+   "line": "L15"
+  },
+  {
+   "w": "houses.",
+   "start": 36.241,
+   "end": 36.71,
+   "line": "L15"
+  },
+  {
+   "w": "I",
+   "start": 36.901,
+   "end": 37.097,
+   "line": "L15"
+  },
+  {
+   "w": "throw",
+   "start": 37.097,
+   "end": 37.211,
+   "line": "L15"
+  },
+  {
+   "w": "a",
+   "start": 37.211,
+   "end": 37.291,
+   "line": "L15"
+  },
+  {
+   "w": "chair.",
+   "start": 37.291,
+   "end": 37.64,
+   "line": "L15"
+  },
+  {
+   "w": "\"Then",
+   "start": 37.825,
+   "end": 38.066,
+   "line": "L16"
+  },
+  {
+   "w": "train",
+   "start": 38.066,
+   "end": 38.263,
+   "line": "L16"
+  },
+  {
+   "w": "harder",
+   "start": 38.263,
+   "end": 38.613,
+   "line": "L16"
+  },
+  {
+   "w": "at",
+   "start": 38.623,
+   "end": 38.703,
+   "line": "L16"
+  },
+  {
+   "w": "sunset,\"",
+   "start": 38.703,
+   "end": 39.197,
+   "line": "L16"
+  },
+  {
+   "w": "they",
+   "start": 39.504,
+   "end": 39.604,
+   "line": "L17"
+  },
+  {
+   "w": "said.",
+   "start": 39.604,
+   "end": 39.961,
+   "line": "L17"
+  },
+  {
+   "w": "But",
+   "start": 40.337,
+   "end": 40.415,
+   "line": "L18"
+  },
+  {
+   "w": "at",
+   "start": 40.415,
+   "end": 40.495,
+   "line": "L18"
+  },
+  {
+   "w": "sunset,",
+   "start": 40.495,
+   "end": 41.018,
+   "line": "L18"
+  },
+  {
+   "w": "everybody's",
+   "start": 41.147,
+   "end": 41.635,
+   "line": "L18"
+  },
+  {
+   "w": "strong.",
+   "start": 41.635,
+   "end": 42.009,
+   "line": "L18"
+  },
+  {
+   "w": "So",
+   "start": 42.246,
+   "end": 42.395,
+   "line": "L18"
+  },
+  {
+   "w": "I",
+   "start": 42.395,
+   "end": 42.535,
+   "line": "L18"
+  },
+  {
+   "w": "trained",
+   "start": 42.535,
+   "end": 42.795,
+   "line": "L18"
+  },
+  {
+   "w": "at",
+   "start": 42.815,
+   "end": 42.875,
+   "line": "L18"
+  },
+  {
+   "w": "noon.",
+   "start": 42.875,
+   "end": 43.227,
+   "line": "L18"
+  },
+  {
+   "w": "Day",
+   "start": 43.622,
+   "end": 43.745,
+   "line": "L19"
+  },
+  {
+   "w": "one.",
+   "start": 43.745,
+   "end": 44.044,
+   "line": "L19"
+  },
+  {
+   "w": "I",
+   "start": 44.257,
+   "end": 44.375,
+   "line": "L19"
+  },
+  {
+   "w": "tried",
+   "start": 44.375,
+   "end": 44.594,
+   "line": "L19"
+  },
+  {
+   "w": "to",
+   "start": 44.594,
+   "end": 44.644,
+   "line": "L19"
+  },
+  {
+   "w": "lift",
+   "start": 44.644,
+   "end": 44.825,
+   "line": "L19"
+  },
+  {
+   "w": "a",
+   "start": 44.825,
+   "end": 44.875,
+   "line": "L19"
+  },
+  {
+   "w": "spoon.",
+   "start": 44.875,
+   "end": 45.318,
+   "line": "L19"
+  },
+  {
+   "w": "My",
+   "start": 45.52,
+   "end": 45.659,
+   "line": "L20"
+  },
+  {
+   "w": "best",
+   "start": 45.659,
+   "end": 45.811,
+   "line": "L20"
+  },
+  {
+   "w": "friend",
+   "start": 45.811,
+   "end": 46.091,
+   "line": "L20"
+  },
+  {
+   "w": "Dobb",
+   "start": 46.091,
+   "end": 46.381,
+   "line": "L20"
+  },
+  {
+   "w": "ate",
+   "start": 46.381,
+   "end": 46.531,
+   "line": "L20"
+  },
+  {
+   "w": "my",
+   "start": 46.531,
+   "end": 46.671,
+   "line": "L20"
+  },
+  {
+   "w": "soup",
+   "start": 46.671,
+   "end": 46.947,
+   "line": "L20"
+  },
+  {
+   "w": "while",
+   "start": 46.997,
+   "end": 47.131,
+   "line": "L20"
+  },
+  {
+   "w": "he",
+   "start": 47.131,
+   "end": 47.211,
+   "line": "L20"
+  },
+  {
+   "w": "waited.",
+   "start": 47.211,
+   "end": 47.573,
+   "line": "L20"
+  },
+  {
+   "w": "Day",
+   "start": 47.853,
+   "end": 47.975,
+   "line": "L21"
+  },
+  {
+   "w": "forty.",
+   "start": 47.975,
+   "end": 48.316,
+   "line": "L21"
+  },
+  {
+   "w": "The",
+   "start": 48.651,
+   "end": 48.701,
+   "line": "L21"
+  },
+  {
+   "w": "spoon",
+   "start": 48.701,
+   "end": 49.035,
+   "line": "L21"
+  },
+  {
+   "w": "moved.",
+   "start": 49.035,
+   "end": 49.496,
+   "line": "L21"
+  },
+  {
+   "w": "Dobb",
+   "start": 49.744,
+   "end": 50.013,
+   "line": "L22"
+  },
+  {
+   "w": "screamed.",
+   "start": 50.013,
+   "end": 50.639,
+   "line": "L22"
+  },
+  {
+   "w": "Day",
+   "start": 50.864,
+   "end": 51.002,
+   "line": "L23"
+  },
+  {
+   "w": "one",
+   "start": 51.002,
+   "end": 51.212,
+   "line": "L23"
+  },
+  {
+   "w": "hundred.",
+   "start": 51.212,
+   "end": 51.579,
+   "line": "L23"
+  },
+  {
+   "w": "I",
+   "start": 51.742,
+   "end": 51.882,
+   "line": "L23"
+  },
+  {
+   "w": "ate",
+   "start": 51.882,
+   "end": 52.039,
+   "line": "L23"
+  },
+  {
+   "w": "the",
+   "start": 52.094,
+   "end": 52.142,
+   "line": "L23"
+  },
+  {
+   "w": "soup.",
+   "start": 52.142,
+   "end": 52.373,
+   "line": "L23"
+  },
+  {
+   "w": "It",
+   "start": 52.622,
+   "end": 52.692,
+   "line": "L23"
+  },
+  {
+   "w": "was",
+   "start": 52.692,
+   "end": 52.853,
+   "line": "L23"
+  },
+  {
+   "w": "cold.",
+   "start": 52.862,
+   "end": 53.232,
+   "line": "L23"
+  },
+  {
+   "w": "It",
+   "start": 53.417,
+   "end": 53.472,
+   "line": "L23"
+  },
+  {
+   "w": "was",
+   "start": 53.472,
+   "end": 53.621,
+   "line": "L23"
+  },
+  {
+   "w": "the",
+   "start": 53.621,
+   "end": 53.714,
+   "line": "L23"
+  },
+  {
+   "w": "best",
+   "start": 53.775,
+   "end": 54.012,
+   "line": "L23"
+  },
+  {
+   "w": "soup",
+   "start": 54.012,
+   "end": 54.302,
+   "line": "L23"
+  },
+  {
+   "w": "of",
+   "start": 54.302,
+   "end": 54.372,
+   "line": "L23"
+  },
+  {
+   "w": "my",
+   "start": 54.372,
+   "end": 54.532,
+   "line": "L23"
+  },
+  {
+   "w": "life.",
+   "start": 54.532,
+   "end": 54.933,
+   "line": "L23"
+  },
+  {
+   "w": "Year",
+   "start": 55.223,
+   "end": 55.403,
+   "line": "L24"
+  },
+  {
+   "w": "one,",
+   "start": 55.403,
+   "end": 55.724,
+   "line": "L24"
+  },
+  {
+   "w": "a",
+   "start": 55.943,
+   "end": 56.049,
+   "line": "L24"
+  },
+  {
+   "w": "chair.",
+   "start": 56.049,
+   "end": 56.403,
+   "line": "L24"
+  },
+  {
+   "w": "Year",
+   "start": 56.583,
+   "end": 56.83,
+   "line": "L24"
+  },
+  {
+   "w": "two,",
+   "start": 56.83,
+   "end": 57.113,
+   "line": "L24"
+  },
+  {
+   "w": "a",
+   "start": 57.303,
+   "end": 57.411,
+   "line": "L24"
+  },
+  {
+   "w": "cow.",
+   "start": 57.411,
+   "end": 57.756,
+   "line": "L24"
+  },
+  {
+   "w": "Year",
+   "start": 57.943,
+   "end": 58.183,
+   "line": "L24"
+  },
+  {
+   "w": "three,",
+   "start": 58.183,
+   "end": 58.491,
+   "line": "L24"
+  },
+  {
+   "w": "I",
+   "start": 58.659,
+   "end": 58.818,
+   "line": "L24"
+  },
+  {
+   "w": "picked",
+   "start": 58.818,
+   "end": 58.909,
+   "line": "L24"
+  },
+  {
+   "w": "up",
+   "start": 58.955,
+   "end": 59.143,
+   "line": "L24"
+  },
+  {
+   "w": "Dobb's",
+   "start": 59.143,
+   "end": 59.413,
+   "line": "L24"
+  },
+  {
+   "w": "whole",
+   "start": 59.413,
+   "end": 59.713,
+   "line": "L24"
+  },
+  {
+   "w": "house,",
+   "start": 59.713,
+   "end": 60.115,
+   "line": "L24"
+  },
+  {
+   "w": "with",
+   "start": 60.246,
+   "end": 60.363,
+   "line": "L24"
+  },
+  {
+   "w": "Dobb",
+   "start": 60.409,
+   "end": 60.733,
+   "line": "L24"
+  },
+  {
+   "w": "in",
+   "start": 60.743,
+   "end": 60.833,
+   "line": "L24"
+  },
+  {
+   "w": "it.",
+   "start": 60.833,
+   "end": 60.915,
+   "line": "L24"
+  },
+  {
+   "w": "\"Is",
+   "start": 61.167,
+   "end": 61.249,
+   "line": "L25"
+  },
+  {
+   "w": "it",
+   "start": 61.249,
+   "end": 61.369,
+   "line": "L25"
+  },
+  {
+   "w": "sunset?\"",
+   "start": 61.369,
+   "end": 61.937,
+   "line": "L25"
+  },
+  {
+   "w": "he",
+   "start": 62.171,
+   "end": 62.251,
+   "line": "L26"
+  },
+  {
+   "w": "yelled.",
+   "start": 62.251,
+   "end": 62.645,
+   "line": "L26"
+  },
+  {
+   "w": "\"No,\"",
+   "start": 62.854,
+   "end": 63.291,
+   "line": "L27"
+  },
+  {
+   "w": "I",
+   "start": 63.522,
+   "end": 63.639,
+   "line": "L28"
+  },
+  {
+   "w": "said.",
+   "start": 63.639,
+   "end": 64.007,
+   "line": "L28"
+  },
+  {
+   "w": "\"It's",
+   "start": 64.196,
+   "end": 64.347,
+   "line": "L29"
+  },
+  {
+   "w": "lunch.\"",
+   "start": 64.347,
+   "end": 64.852,
+   "line": "L29"
+  },
+  {
+   "w": "So",
+   "start": 65.093,
+   "end": 65.234,
+   "line": "L30"
+  },
+  {
+   "w": "I",
+   "start": 65.234,
+   "end": 65.37,
+   "line": "L30"
+  },
+  {
+   "w": "climbed",
+   "start": 65.37,
+   "end": 65.792,
+   "line": "L30"
+  },
+  {
+   "w": "the",
+   "start": 65.792,
+   "end": 65.89,
+   "line": "L30"
+  },
+  {
+   "w": "king's",
+   "start": 65.89,
+   "end": 66.164,
+   "line": "L30"
+  },
+  {
+   "w": "hill.",
+   "start": 66.164,
+   "end": 66.439,
+   "line": "L30"
+  },
+  {
+   "w": "He",
+   "start": 66.629,
+   "end": 66.704,
+   "line": "L30"
+  },
+  {
+   "w": "looked",
+   "start": 66.704,
+   "end": 66.829,
+   "line": "L30"
+  },
+  {
+   "w": "down.",
+   "start": 66.905,
+   "end": 67.226,
+   "line": "L30"
+  },
+  {
+   "w": "Then",
+   "start": 67.409,
+   "end": 67.484,
+   "line": "L30"
+  },
+  {
+   "w": "he",
+   "start": 67.484,
+   "end": 67.564,
+   "line": "L30"
+  },
+  {
+   "w": "looked",
+   "start": 67.564,
+   "end": 67.754,
+   "line": "L30"
+  },
+  {
+   "w": "further",
+   "start": 67.754,
+   "end": 68.092,
+   "line": "L30"
+  },
+  {
+   "w": "down.",
+   "start": 68.092,
+   "end": 68.315,
+   "line": "L30"
+  },
+  {
+   "w": "\"Sunset,\"",
+   "start": 68.476,
+   "end": 69.079,
+   "line": "L31"
+  },
+  {
+   "w": "he",
+   "start": 69.323,
+   "end": 69.413,
+   "line": "L32"
+  },
+  {
+   "w": "said.",
+   "start": 69.413,
+   "end": 69.709,
+   "line": "L32"
+  },
+  {
+   "w": "\"Fine,\"",
+   "start": 69.871,
+   "end": 70.338,
+   "line": "L33"
+  },
+  {
+   "w": "I",
+   "start": 70.518,
+   "end": 70.618,
+   "line": "L34"
+  },
+  {
+   "w": "said.",
+   "start": 70.618,
+   "end": 70.953,
+   "line": "L34"
+  },
+  {
+   "w": "Nobody",
+   "start": 71.103,
+   "end": 71.436,
+   "line": "L35"
+  },
+  {
+   "w": "had",
+   "start": 71.436,
+   "end": 71.586,
+   "line": "L35"
+  },
+  {
+   "w": "ever",
+   "start": 71.586,
+   "end": 71.806,
+   "line": "L35"
+  },
+  {
+   "w": "lasted",
+   "start": 71.826,
+   "end": 72.156,
+   "line": "L35"
+  },
+  {
+   "w": "one",
+   "start": 72.156,
+   "end": 72.456,
+   "line": "L35"
+  },
+  {
+   "w": "minute",
+   "start": 72.466,
+   "end": 72.706,
+   "line": "L35"
+  },
+  {
+   "w": "against",
+   "start": 72.706,
+   "end": 73.066,
+   "line": "L35"
+  },
+  {
+   "w": "him.",
+   "start": 73.066,
+   "end": 73.207,
+   "line": "L35"
+  },
+  {
+   "w": "And",
+   "start": 73.381,
+   "end": 73.466,
+   "line": "L35"
+  },
+  {
+   "w": "the",
+   "start": 73.466,
+   "end": 73.506,
+   "line": "L35"
+  },
+  {
+   "w": "sun",
+   "start": 73.506,
+   "end": 73.862,
+   "line": "L35"
+  },
+  {
+   "w": "takes",
+   "start": 73.862,
+   "end": 74.118,
+   "line": "L35"
+  },
+  {
+   "w": "ten",
+   "start": 74.118,
+   "end": 74.346,
+   "line": "L35"
+  },
+  {
+   "w": "minutes",
+   "start": 74.346,
+   "end": 74.664,
+   "line": "L35"
+  },
+  {
+   "w": "to",
+   "start": 74.664,
+   "end": 74.76,
+   "line": "L35"
+  },
+  {
+   "w": "go",
+   "start": 74.76,
+   "end": 74.902,
+   "line": "L35"
+  },
+  {
+   "w": "down.",
+   "start": 74.902,
+   "end": 75.157,
+   "line": "L35"
+  },
+  {
+   "w": "Minute",
+   "start": 75.6,
+   "end": 75.816,
+   "line": "L36"
+  },
+  {
+   "w": "one.",
+   "start": 75.816,
+   "end": 76.126,
+   "line": "L36"
+  },
+  {
+   "w": "He",
+   "start": 76.347,
+   "end": 76.492,
+   "line": "L36"
+  },
+  {
+   "w": "threw",
+   "start": 76.492,
+   "end": 76.606,
+   "line": "L36"
+  },
+  {
+   "w": "a",
+   "start": 76.606,
+   "end": 76.656,
+   "line": "L36"
+  },
+  {
+   "w": "forest",
+   "start": 76.656,
+   "end": 77.106,
+   "line": "L36"
+  },
+  {
+   "w": "at",
+   "start": 77.116,
+   "end": 77.236,
+   "line": "L36"
+  },
+  {
+   "w": "me.",
+   "start": 77.236,
+   "end": 77.356,
+   "line": "L36"
+  },
+  {
+   "w": "I",
+   "start": 77.558,
+   "end": 77.691,
+   "line": "L36"
+  },
+  {
+   "w": "climbed",
+   "start": 77.691,
+   "end": 77.986,
+   "line": "L36"
+  },
+  {
+   "w": "out",
+   "start": 77.996,
+   "end": 78.076,
+   "line": "L36"
+  },
+  {
+   "w": "of",
+   "start": 78.076,
+   "end": 78.136,
+   "line": "L36"
+  },
+  {
+   "w": "a",
+   "start": 78.136,
+   "end": 78.22,
+   "line": "L36"
+  },
+  {
+   "w": "tree.",
+   "start": 78.22,
+   "end": 78.499,
+   "line": "L36"
+  },
+  {
+   "w": "Minute",
+   "start": 78.793,
+   "end": 78.985,
+   "line": "L37"
+  },
+  {
+   "w": "three.",
+   "start": 79.026,
+   "end": 79.314,
+   "line": "L37"
+  },
+  {
+   "w": "He",
+   "start": 79.526,
+   "end": 79.656,
+   "line": "L37"
+  },
+  {
+   "w": "threw",
+   "start": 79.656,
+   "end": 79.808,
+   "line": "L37"
+  },
+  {
+   "w": "a",
+   "start": 79.808,
+   "end": 79.858,
+   "line": "L37"
+  },
+  {
+   "w": "windmill.",
+   "start": 79.858,
+   "end": 80.422,
+   "line": "L37"
+  },
+  {
+   "w": "The",
+   "start": 80.614,
+   "end": 80.668,
+   "line": "L37"
+  },
+  {
+   "w": "miller",
+   "start": 80.668,
+   "end": 80.948,
+   "line": "L37"
+  },
+  {
+   "w": "was",
+   "start": 80.948,
+   "end": 81.088,
+   "line": "L37"
+  },
+  {
+   "w": "still",
+   "start": 81.088,
+   "end": 81.328,
+   "line": "L37"
+  },
+  {
+   "w": "in",
+   "start": 81.328,
+   "end": 81.418,
+   "line": "L37"
+  },
+  {
+   "w": "it.",
+   "start": 81.438,
+   "end": 81.55,
+   "line": "L37"
+  },
+  {
+   "w": "\"Evening,\"",
+   "start": 81.734,
+   "end": 82.291,
+   "line": "L38"
+  },
+  {
+   "w": "said",
+   "start": 82.535,
+   "end": 82.727,
+   "line": "L39"
+  },
+  {
+   "w": "the",
+   "start": 82.727,
+   "end": 82.765,
+   "line": "L39"
+  },
+  {
+   "w": "miller.",
+   "start": 82.765,
+   "end": 83.099,
+   "line": "L39"
+  },
+  {
+   "w": "Minute",
+   "start": 83.337,
+   "end": 83.542,
+   "line": "L40"
+  },
+  {
+   "w": "five.",
+   "start": 83.542,
+   "end": 83.989,
+   "line": "L40"
+  },
+  {
+   "w": "His",
+   "start": 84.176,
+   "end": 84.282,
+   "line": "L40"
+  },
+  {
+   "w": "shadow",
+   "start": 84.282,
+   "end": 84.632,
+   "line": "L40"
+  },
+  {
+   "w": "was",
+   "start": 84.632,
+   "end": 84.762,
+   "line": "L40"
+  },
+  {
+   "w": "still",
+   "start": 84.762,
+   "end": 85.098,
+   "line": "L40"
+  },
+  {
+   "w": "growing,",
+   "start": 85.102,
+   "end": 85.412,
+   "line": "L40"
+  },
+  {
+   "w": "and",
+   "start": 85.412,
+   "end": 85.586,
+   "line": "L40"
+  },
+  {
+   "w": "so",
+   "start": 85.586,
+   "end": 85.892,
+   "line": "L40"
+  },
+  {
+   "w": "was",
+   "start": 85.902,
+   "end": 86.052,
+   "line": "L40"
+  },
+  {
+   "w": "he.",
+   "start": 86.052,
+   "end": 86.307,
+   "line": "L40"
+  },
+  {
+   "w": "He",
+   "start": 86.535,
+   "end": 86.609,
+   "line": "L41"
+  },
+  {
+   "w": "swung",
+   "start": 86.609,
+   "end": 86.929,
+   "line": "L41"
+  },
+  {
+   "w": "our",
+   "start": 86.929,
+   "end": 87.089,
+   "line": "L41"
+  },
+  {
+   "w": "river",
+   "start": 87.089,
+   "end": 87.379,
+   "line": "L41"
+  },
+  {
+   "w": "at",
+   "start": 87.379,
+   "end": 87.489,
+   "line": "L41"
+  },
+  {
+   "w": "me",
+   "start": 87.489,
+   "end": 87.589,
+   "line": "L41"
+  },
+  {
+   "w": "like",
+   "start": 87.589,
+   "end": 87.739,
+   "line": "L41"
+  },
+  {
+   "w": "a",
+   "start": 87.739,
+   "end": 87.789,
+   "line": "L41"
+  },
+  {
+   "w": "whip.",
+   "start": 87.789,
+   "end": 88.021,
+   "line": "L41"
+  },
+  {
+   "w": "I",
+   "start": 88.307,
+   "end": 88.493,
+   "line": "L41"
+  },
+  {
+   "w": "ducked.",
+   "start": 88.493,
+   "end": 88.79,
+   "line": "L41"
+  },
+  {
+   "w": "It",
+   "start": 88.965,
+   "end": 89.059,
+   "line": "L41"
+  },
+  {
+   "w": "flew",
+   "start": 89.059,
+   "end": 89.329,
+   "line": "L41"
+  },
+  {
+   "w": "over",
+   "start": 89.329,
+   "end": 89.489,
+   "line": "L41"
+  },
+  {
+   "w": "three",
+   "start": 89.489,
+   "end": 89.528,
+   "line": "L41"
+  },
+  {
+   "w": "hills,",
+   "start": 89.809,
+   "end": 90.208,
+   "line": "L41"
+  },
+  {
+   "w": "and",
+   "start": 90.356,
+   "end": 90.449,
+   "line": "L41"
+  },
+  {
+   "w": "it",
+   "start": 90.449,
+   "end": 90.509,
+   "line": "L41"
+  },
+  {
+   "w": "landed",
+   "start": 90.529,
+   "end": 90.799,
+   "line": "L41"
+  },
+  {
+   "w": "right",
+   "start": 90.799,
+   "end": 91.064,
+   "line": "L41"
+  },
+  {
+   "w": "back",
+   "start": 91.151,
+   "end": 91.339,
+   "line": "L41"
+  },
+  {
+   "w": "where",
+   "start": 91.339,
+   "end": 91.541,
+   "line": "L41"
+  },
+  {
+   "w": "it",
+   "start": 91.592,
+   "end": 91.642,
+   "line": "L41"
+  },
+  {
+   "w": "belonged.",
+   "start": 91.649,
+   "end": 92.036,
+   "line": "L41"
+  },
+  {
+   "w": "\"Thank",
+   "start": 92.175,
+   "end": 92.465,
+   "line": "L42"
+  },
+  {
+   "w": "you,\"",
+   "start": 92.465,
+   "end": 92.663,
+   "line": "L42"
+  },
+  {
+   "w": "I",
+   "start": 92.915,
+   "end": 93.015,
+   "line": "L43"
+  },
+  {
+   "w": "said.",
+   "start": 93.015,
+   "end": 93.37,
+   "line": "L43"
+  },
+  {
+   "w": "He",
+   "start": 93.58,
+   "end": 93.678,
+   "line": "L44"
+  },
+  {
+   "w": "did",
+   "start": 93.678,
+   "end": 93.757,
+   "line": "L44"
+  },
+  {
+   "w": "not",
+   "start": 93.757,
+   "end": 93.957,
+   "line": "L44"
+  },
+  {
+   "w": "like",
+   "start": 93.957,
+   "end": 94.207,
+   "line": "L44"
+  },
+  {
+   "w": "that.",
+   "start": 94.207,
+   "end": 94.427,
+   "line": "L44"
+  },
+  {
+   "w": "Minute",
+   "start": 94.716,
+   "end": 94.928,
+   "line": "L45"
+  },
+  {
+   "w": "nine.",
+   "start": 94.928,
+   "end": 95.313,
+   "line": "L45"
+  },
+  {
+   "w": "I",
+   "start": 95.512,
+   "end": 95.599,
+   "line": "L45"
+  },
+  {
+   "w": "could",
+   "start": 95.599,
+   "end": 95.698,
+   "line": "L45"
+  },
+  {
+   "w": "hardly",
+   "start": 95.698,
+   "end": 96.058,
+   "line": "L45"
+  },
+  {
+   "w": "stand.",
+   "start": 96.058,
+   "end": 96.604,
+   "line": "L45"
+  },
+  {
+   "w": "And",
+   "start": 96.783,
+   "end": 96.878,
+   "line": "L45"
+  },
+  {
+   "w": "the",
+   "start": 96.878,
+   "end": 96.991,
+   "line": "L45"
+  },
+  {
+   "w": "king",
+   "start": 96.991,
+   "end": 97.282,
+   "line": "L45"
+  },
+  {
+   "w": "picked",
+   "start": 97.282,
+   "end": 97.428,
+   "line": "L45"
+  },
+  {
+   "w": "up",
+   "start": 97.439,
+   "end": 97.518,
+   "line": "L45"
+  },
+  {
+   "w": "his",
+   "start": 97.518,
+   "end": 97.658,
+   "line": "L45"
+  },
+  {
+   "w": "own",
+   "start": 97.658,
+   "end": 97.964,
+   "line": "L45"
+  },
+  {
+   "w": "castle,",
+   "start": 97.964,
+   "end": 98.369,
+   "line": "L45"
+  },
+  {
+   "w": "and",
+   "start": 98.535,
+   "end": 98.628,
+   "line": "L45"
+  },
+  {
+   "w": "he",
+   "start": 98.628,
+   "end": 98.708,
+   "line": "L45"
+  },
+  {
+   "w": "held",
+   "start": 98.719,
+   "end": 98.948,
+   "line": "L45"
+  },
+  {
+   "w": "it",
+   "start": 98.959,
+   "end": 99.018,
+   "line": "L45"
+  },
+  {
+   "w": "over",
+   "start": 99.018,
+   "end": 99.198,
+   "line": "L45"
+  },
+  {
+   "w": "his",
+   "start": 99.198,
+   "end": 99.328,
+   "line": "L45"
+  },
+  {
+   "w": "head.",
+   "start": 99.328,
+   "end": 99.614,
+   "line": "L45"
+  },
+  {
+   "w": "\"Any",
+   "start": 99.795,
+   "end": 99.977,
+   "line": "L46"
+  },
+  {
+   "w": "last",
+   "start": 99.977,
+   "end": 100.257,
+   "line": "L46"
+  },
+  {
+   "w": "words?\"",
+   "start": 100.257,
+   "end": 100.738,
+   "line": "L46"
+  },
+  {
+   "w": "he",
+   "start": 100.967,
+   "end": 101.057,
+   "line": "L47"
+  },
+  {
+   "w": "said.",
+   "start": 101.057,
+   "end": 101.42,
+   "line": "L47"
+  },
+  {
+   "w": "\"Just",
+   "start": 101.6,
+   "end": 101.749,
+   "line": "L48"
+  },
+  {
+   "w": "a",
+   "start": 101.759,
+   "end": 101.799,
+   "line": "L48"
+  },
+  {
+   "w": "question,\"",
+   "start": 101.799,
+   "end": 102.219,
+   "line": "L48"
+  },
+  {
+   "w": "I",
+   "start": 102.454,
+   "end": 102.554,
+   "line": "L49"
+  },
+  {
+   "w": "said.",
+   "start": 102.554,
+   "end": 102.867,
+   "line": "L49"
+  },
+  {
+   "w": "\"What",
+   "start": 103.056,
+   "end": 103.161,
+   "line": "L50"
+  },
+  {
+   "w": "time",
+   "start": 103.21,
+   "end": 103.48,
+   "line": "L50"
+  },
+  {
+   "w": "is",
+   "start": 103.48,
+   "end": 103.61,
+   "line": "L50"
+  },
+  {
+   "w": "it?\"",
+   "start": 103.61,
+   "end": 103.67,
+   "line": "L50"
+  },
+  {
+   "w": "And",
+   "start": 104.01,
+   "end": 104.154,
+   "line": "L51"
+  },
+  {
+   "w": "the",
+   "start": 104.16,
+   "end": 104.204,
+   "line": "L51"
+  },
+  {
+   "w": "sun",
+   "start": 104.204,
+   "end": 104.53,
+   "line": "L51"
+  },
+  {
+   "w": "went",
+   "start": 104.53,
+   "end": 104.777,
+   "line": "L51"
+  },
+  {
+   "w": "down.",
+   "start": 104.822,
+   "end": 105.15,
+   "line": "L51"
+  },
+  {
+   "w": "No",
+   "start": 105.836,
+   "end": 106.006,
+   "line": "L52"
+  },
+  {
+   "w": "sun.",
+   "start": 106.006,
+   "end": 106.375,
+   "line": "L52"
+  },
+  {
+   "w": "No",
+   "start": 106.579,
+   "end": 106.746,
+   "line": "L52"
+  },
+  {
+   "w": "shadow.",
+   "start": 106.746,
+   "end": 107.168,
+   "line": "L52"
+  },
+  {
+   "w": "And",
+   "start": 107.352,
+   "end": 107.436,
+   "line": "L52"
+  },
+  {
+   "w": "you",
+   "start": 107.436,
+   "end": 107.566,
+   "line": "L52"
+  },
+  {
+   "w": "really",
+   "start": 107.566,
+   "end": 107.989,
+   "line": "L52"
+  },
+  {
+   "w": "don't",
+   "start": 107.989,
+   "end": 108.146,
+   "line": "L52"
+  },
+  {
+   "w": "want",
+   "start": 108.146,
+   "end": 108.355,
+   "line": "L52"
+  },
+  {
+   "w": "to",
+   "start": 108.355,
+   "end": 108.405,
+   "line": "L52"
+  },
+  {
+   "w": "be",
+   "start": 108.405,
+   "end": 108.455,
+   "line": "L52"
+  },
+  {
+   "w": "holding",
+   "start": 108.455,
+   "end": 108.766,
+   "line": "L52"
+  },
+  {
+   "w": "a",
+   "start": 108.812,
+   "end": 108.862,
+   "line": "L52"
+  },
+  {
+   "w": "castle",
+   "start": 108.876,
+   "end": 109.166,
+   "line": "L52"
+  },
+  {
+   "w": "when",
+   "start": 109.166,
+   "end": 109.306,
+   "line": "L52"
+  },
+  {
+   "w": "that",
+   "start": 109.306,
+   "end": 109.476,
+   "line": "L52"
+  },
+  {
+   "w": "happens.",
+   "start": 109.476,
+   "end": 109.899,
+   "line": "L52"
+  },
+  {
+   "w": "His",
+   "start": 110.109,
+   "end": 110.251,
+   "line": "L53"
+  },
+  {
+   "w": "arms",
+   "start": 110.261,
+   "end": 110.571,
+   "line": "L53"
+  },
+  {
+   "w": "shook.",
+   "start": 110.571,
+   "end": 110.838,
+   "line": "L53"
+  },
+  {
+   "w": "His",
+   "start": 111.199,
+   "end": 111.34,
+   "line": "L53"
+  },
+  {
+   "w": "knees",
+   "start": 111.34,
+   "end": 111.651,
+   "line": "L53"
+  },
+  {
+   "w": "shook.",
+   "start": 111.651,
+   "end": 111.874,
+   "line": "L53"
+  },
+  {
+   "w": "And",
+   "start": 112.247,
+   "end": 112.358,
+   "line": "L54"
+  },
+  {
+   "w": "right",
+   "start": 112.358,
+   "end": 112.608,
+   "line": "L54"
+  },
+  {
+   "w": "underneath",
+   "start": 112.608,
+   "end": 112.968,
+   "line": "L54"
+  },
+  {
+   "w": "it",
+   "start": 112.968,
+   "end": 113.088,
+   "line": "L54"
+  },
+  {
+   "w": "stood",
+   "start": 113.088,
+   "end": 113.448,
+   "line": "L54"
+  },
+  {
+   "w": "Dobb,",
+   "start": 113.448,
+   "end": 113.833,
+   "line": "L54"
+  },
+  {
+   "w": "with",
+   "start": 114.009,
+   "end": 114.088,
+   "line": "L54"
+  },
+  {
+   "w": "a",
+   "start": 114.088,
+   "end": 114.217,
+   "line": "L54"
+  },
+  {
+   "w": "bowl",
+   "start": 114.262,
+   "end": 114.488,
+   "line": "L54"
+  },
+  {
+   "w": "of",
+   "start": 114.488,
+   "end": 114.558,
+   "line": "L54"
+  },
+  {
+   "w": "soup.",
+   "start": 114.568,
+   "end": 114.823,
+   "line": "L54"
+  },
+  {
+   "w": "He'd",
+   "start": 115.087,
+   "end": 115.226,
+   "line": "L54"
+  },
+  {
+   "w": "come",
+   "start": 115.226,
+   "end": 115.419,
+   "line": "L54"
+  },
+  {
+   "w": "to",
+   "start": 115.419,
+   "end": 115.515,
+   "line": "L54"
+  },
+  {
+   "w": "cheer.",
+   "start": 115.515,
+   "end": 116.709,
+   "line": "L54"
+  },
+  {
+   "w": "The",
+   "start": 117.144,
+   "end": 117.232,
+   "line": "L55"
+  },
+  {
+   "w": "castle",
+   "start": 117.232,
+   "end": 117.612,
+   "line": "L55"
+  },
+  {
+   "w": "fell.",
+   "start": 117.612,
+   "end": 118.0,
+   "line": "L55"
+  },
+  {
+   "w": "And",
+   "start": 118.584,
+   "end": 118.78,
+   "line": "L56"
+  },
+  {
+   "w": "then",
+   "start": 118.78,
+   "end": 119.079,
+   "line": "L56"
+  },
+  {
+   "w": "it",
+   "start": 119.238,
+   "end": 119.354,
+   "line": "L56"
+  },
+  {
+   "w": "stopped.",
+   "start": 119.354,
+   "end": 119.886,
+   "line": "L56"
+  },
+  {
+   "w": "The",
+   "start": 120.486,
+   "end": 120.606,
+   "line": "L57"
+  },
+  {
+   "w": "king",
+   "start": 120.606,
+   "end": 120.826,
+   "line": "L57"
+  },
+  {
+   "w": "opened",
+   "start": 120.826,
+   "end": 121.176,
+   "line": "L57"
+  },
+  {
+   "w": "one",
+   "start": 121.176,
+   "end": 121.416,
+   "line": "L57"
+  },
+  {
+   "w": "eye.",
+   "start": 121.416,
+   "end": 121.739,
+   "line": "L57"
+  },
+  {
+   "w": "I",
+   "start": 122.061,
+   "end": 122.126,
+   "line": "L57"
+  },
+  {
+   "w": "was",
+   "start": 122.126,
+   "end": 122.276,
+   "line": "L57"
+  },
+  {
+   "w": "holding",
+   "start": 122.276,
+   "end": 122.566,
+   "line": "L57"
+  },
+  {
+   "w": "it",
+   "start": 122.566,
+   "end": 122.646,
+   "line": "L57"
+  },
+  {
+   "w": "up.",
+   "start": 122.646,
+   "end": 122.779,
+   "line": "L57"
+  },
+  {
+   "w": "In",
+   "start": 123.155,
+   "end": 123.246,
+   "line": "L57"
+  },
+  {
+   "w": "the",
+   "start": 123.246,
+   "end": 123.407,
+   "line": "L57"
+  },
+  {
+   "w": "dark.",
+   "start": 123.407,
+   "end": 123.646,
+   "line": "L57"
+  },
+  {
+   "w": "\"But",
+   "start": 123.939,
+   "end": 124.056,
+   "line": "L58"
+  },
+  {
+   "w": "there's",
+   "start": 124.056,
+   "end": 124.259,
+   "line": "L58"
+  },
+  {
+   "w": "no",
+   "start": 124.259,
+   "end": 124.439,
+   "line": "L58"
+  },
+  {
+   "w": "sun,\"",
+   "start": 124.439,
+   "end": 124.966,
+   "line": "L58"
+  },
+  {
+   "w": "he",
+   "start": 125.202,
+   "end": 125.267,
+   "line": "L59"
+  },
+  {
+   "w": "whispered.",
+   "start": 125.277,
+   "end": 125.721,
+   "line": "L59"
+  },
+  {
+   "w": "\"I",
+   "start": 125.903,
+   "end": 126.019,
+   "line": "L60"
+  },
+  {
+   "w": "know,\"",
+   "start": 126.019,
+   "end": 126.399,
+   "line": "L60"
+  },
+  {
+   "w": "I",
+   "start": 126.654,
+   "end": 126.754,
+   "line": "L61"
+  },
+  {
+   "w": "said.",
+   "start": 126.754,
+   "end": 127.101,
+   "line": "L61"
+  },
+  {
+   "w": "\"I",
+   "start": 127.204,
+   "end": 127.362,
+   "line": "L62"
+  },
+  {
+   "w": "trained",
+   "start": 127.362,
+   "end": 127.671,
+   "line": "L62"
+  },
+  {
+   "w": "at",
+   "start": 127.691,
+   "end": 127.761,
+   "line": "L62"
+  },
+  {
+   "w": "noon.\"",
+   "start": 127.761,
+   "end": 128.223,
+   "line": "L62"
+  },
+  {
+   "w": "He",
+   "start": 128.868,
+   "end": 128.969,
+   "line": "L63"
+  },
+  {
+   "w": "tried",
+   "start": 128.969,
+   "end": 129.186,
+   "line": "L63"
+  },
+  {
+   "w": "to",
+   "start": 129.186,
+   "end": 129.239,
+   "line": "L63"
+  },
+  {
+   "w": "hand",
+   "start": 129.239,
+   "end": 129.446,
+   "line": "L63"
+  },
+  {
+   "w": "me",
+   "start": 129.446,
+   "end": 129.546,
+   "line": "L63"
+  },
+  {
+   "w": "his",
+   "start": 129.546,
+   "end": 129.735,
+   "line": "L63"
+  },
+  {
+   "w": "crown.",
+   "start": 129.746,
+   "end": 130.079,
+   "line": "L63"
+  },
+  {
+   "w": "He",
+   "start": 130.276,
+   "end": 130.377,
+   "line": "L63"
+  },
+  {
+   "w": "couldn't",
+   "start": 130.377,
+   "end": 130.556,
+   "line": "L63"
+  },
+  {
+   "w": "lift",
+   "start": 130.556,
+   "end": 130.816,
+   "line": "L63"
+  },
+  {
+   "w": "it.",
+   "start": 130.816,
+   "end": 130.922,
+   "line": "L63"
+  },
+  {
+   "w": "So",
+   "start": 131.106,
+   "end": 131.266,
+   "line": "L63"
+  },
+  {
+   "w": "I",
+   "start": 131.266,
+   "end": 131.376,
+   "line": "L63"
+  },
+  {
+   "w": "helped.",
+   "start": 131.376,
+   "end": 131.728,
+   "line": "L63"
+  },
+  {
+   "w": "The",
+   "start": 131.971,
+   "end": 132.051,
+   "line": "L64"
+  },
+  {
+   "w": "next",
+   "start": 132.051,
+   "end": 132.311,
+   "line": "L64"
+  },
+  {
+   "w": "day,",
+   "start": 132.311,
+   "end": 132.661,
+   "line": "L64"
+  },
+  {
+   "w": "at",
+   "start": 132.661,
+   "end": 132.771,
+   "line": "L64"
+  },
+  {
+   "w": "lunch,",
+   "start": 132.771,
+   "end": 133.143,
+   "line": "L64"
+  },
+  {
+   "w": "somebody",
+   "start": 133.321,
+   "end": 133.611,
+   "line": "L64"
+  },
+  {
+   "w": "was",
+   "start": 133.611,
+   "end": 133.751,
+   "line": "L64"
+  },
+  {
+   "w": "lying",
+   "start": 133.751,
+   "end": 134.081,
+   "line": "L64"
+  },
+  {
+   "w": "outside",
+   "start": 134.081,
+   "end": 134.401,
+   "line": "L64"
+  },
+  {
+   "w": "my",
+   "start": 134.401,
+   "end": 134.612,
+   "line": "L64"
+  },
+  {
+   "w": "door.",
+   "start": 134.612,
+   "end": 134.89,
+   "line": "L64"
+  },
+  {
+   "w": "It",
+   "start": 135.091,
+   "end": 135.151,
+   "line": "L64"
+  },
+  {
+   "w": "was",
+   "start": 135.171,
+   "end": 135.311,
+   "line": "L64"
+  },
+  {
+   "w": "the",
+   "start": 135.331,
+   "end": 135.401,
+   "line": "L64"
+  },
+  {
+   "w": "king.",
+   "start": 135.401,
+   "end": 135.763,
+   "line": "L64"
+  },
+  {
+   "w": "\"Teach",
+   "start": 135.946,
+   "end": 136.266,
+   "line": "L65"
+  },
+  {
+   "w": "me,\"",
+   "start": 136.266,
+   "end": 136.475,
+   "line": "L65"
+  },
+  {
+   "w": "he",
+   "start": 136.727,
+   "end": 136.817,
+   "line": "L66"
+  },
+  {
+   "w": "said.",
+   "start": 136.817,
+   "end": 137.115,
+   "line": "L66"
+  },
+  {
+   "w": "So",
+   "start": 137.393,
+   "end": 137.554,
+   "line": "L67"
+  },
+  {
+   "w": "I",
+   "start": 137.554,
+   "end": 137.7,
+   "line": "L67"
+  },
+  {
+   "w": "gave",
+   "start": 137.7,
+   "end": 137.824,
+   "line": "L67"
+  },
+  {
+   "w": "him",
+   "start": 137.824,
+   "end": 137.914,
+   "line": "L67"
+  },
+  {
+   "w": "a",
+   "start": 137.914,
+   "end": 137.964,
+   "line": "L67"
+  },
+  {
+   "w": "spoon.",
+   "start": 137.964,
+   "end": 138.356,
+   "line": "L67"
+  },
+  {
+   "w": "Dobb",
+   "start": 138.597,
+   "end": 138.911,
+   "line": "L68"
+  },
+  {
+   "w": "ate",
+   "start": 138.911,
+   "end": 139.091,
+   "line": "L68"
+  },
+  {
+   "w": "his",
+   "start": 139.091,
+   "end": 139.221,
+   "line": "L68"
+  },
+  {
+   "w": "soup.",
+   "start": 139.231,
+   "end": 139.437,
+   "line": "L68"
+  },
+  {
+   "w": "Everybody's",
+   "start": 139.825,
+   "end": 140.302,
+   "line": "L69"
+  },
+  {
+   "w": "strong",
+   "start": 140.302,
+   "end": 140.652,
+   "line": "L69"
+  },
+  {
+   "w": "at",
+   "start": 140.652,
+   "end": 140.732,
+   "line": "L69"
+  },
+  {
+   "w": "sunset.",
+   "start": 140.732,
+   "end": 141.224,
+   "line": "L69"
+  },
+  {
+   "w": "Come",
+   "start": 141.504,
+   "end": 141.632,
+   "line": "L69"
+  },
+  {
+   "w": "and",
+   "start": 141.632,
+   "end": 141.732,
+   "line": "L69"
+  },
+  {
+   "w": "find",
+   "start": 141.732,
+   "end": 141.962,
+   "line": "L69"
+  },
+  {
+   "w": "me",
+   "start": 141.962,
+   "end": 142.072,
+   "line": "L69"
+  },
+  {
+   "w": "at",
+   "start": 142.072,
+   "end": 142.142,
+   "line": "L69"
+  },
+  {
+   "w": "noon.",
+   "start": 142.142,
+   "end": 142.531,
+   "line": "L69"
+  }
+ ],
+ "words_fixed": "87f39cf8c10c"
+}

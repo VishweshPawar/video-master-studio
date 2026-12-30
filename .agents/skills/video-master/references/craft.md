@@ -2,17 +2,17 @@
 
 Numbers live in `config/approved.json` when a repo is present; the ones here are the same.
 
-## Pace: 1.25 x normal, as the viewer feels it
+## Pace: 1.42 x normal, as the viewer feels it
 **For story Shorts, Roblox included.** Other kinds start from the table in `knowledge/retention.md` section 5, at the quick end of its span because the owner likes it lively; he hears 30 seconds before the rest is made. The order below holds for every kind.
 
-Normal talking over a whole video, pauses included, is about 2.5 words a second. Default is **about 3.1 (fine: 2.95 to 3.5)**. Fast comedy may go higher (hits: 3.3 to 4.6).
+Normal talking over a whole video, pauses included, is about 2.5 words a second. Default is **about 3.55 (fine: 3.25 to 4.1)**: the owner wants it lively, never slow (hits: 3.3 to 4.6).
 
 Get there in this order. Speeding up the file is the **last** step:
 1. **Words:** cut filler, repeated information, everything the picture shows.
 2. **Sentences:** short, one thought, strong word at the end.
 3. **Delivery:** ask the voice for "quick, lively, talking to a friend"; take it again if it drags.
 4. **Pauses:** inside a line at most 0.35 s, between lines at most 0.45 s; the next line may start under the old picture.
-5. **Tempo:** at most x1.12, pitch unchanged.
+5. **Tempo:** at most x1.25, pitch unchanged. Listen, or let the speech model read it back: every word must still be clear.
 
 **Keep** the pauses that work: before the punchline, at the shock, before the last line. Two to five per video, marked as wanted.
 Pace that is only counted while somebody talks hides the pauses. Both first videos talked at 3.3 but felt slow: 1.0 x normal with everything included.

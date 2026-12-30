@@ -1,0 +1,816 @@
+{
+ "title": "I Trained at Noon",
+ "premise": "In a valley where your strength is as long as your shadow, the smallest girl trains at noon, when nobody has any, to beat a king who only fights at sunset.",
+ "target_s": 163,
+ "tone": "absurd",
+ "rule": "You're as strong as your shadow is long.",
+ "world": "a green valley with a sundial for a village square, a king on a hill and the sea at the end",
+ "world_type": "fantasy kingdom",
+ "why_only_here": "The duel has a clock: his shadow. When the sun is gone, the strongest man of the valley is the weakest, and only somebody who trained without a shadow can hold his castle.",
+ "hero": {
+  "name": "Mina, 10 (she is never named)",
+  "want": "the river back for the village",
+  "flaw": "none: she is right from the start and nobody believes her",
+  "fear": "that she is too small to matter",
+  "can_lose": "Dobb, her best friend, under the castle"
+ },
+ "twist": "Without sun nobody has strength, except the one who never used it.",
+ "new_meaning": "Before: training at noon is silly, she cannot even lift a spoon. After: at noon she learned to be strong without a shadow, so the dark cannot take it away.",
+ "hook_type": "rule of the town",
+ "shape": "the trick",
+ "twist_type": "the weak thing was holding it all",
+ "ending_type": "places swapped",
+ "hero_type": "child",
+ "questions": [
+  {
+   "q": "Who can beat the king?",
+   "opens": "L05",
+   "closes": "L63"
+  },
+  {
+   "q": "Will the river come back?",
+   "opens": "L08",
+   "closes": "L41"
+  },
+  {
+   "q": "Why train at noon?",
+   "opens": "L18",
+   "closes": "L62"
+  },
+  {
+   "q": "What will the lying king do?",
+   "opens": "L64",
+   "closes": "L69"
+  },
+  {
+   "q": "What is it like in this valley?",
+   "opens": "L01",
+   "closes": "L69"
+  }
+ ],
+ "plants": [
+  {
+   "what": "without sun you cannot lift a blanket",
+   "line": "L04",
+   "payoff": "L51"
+  },
+  {
+   "what": "she trains at noon",
+   "line": "L18",
+   "payoff": "L62"
+  },
+  {
+   "what": "Dobb and the soup",
+   "line": "L20",
+   "payoff": "L54"
+  },
+  {
+   "what": "the spoon",
+   "line": "L19",
+   "payoff": "L67"
+  },
+  {
+   "what": "the shadow is the clock",
+   "line": "L35",
+   "payoff": "L51"
+  }
+ ],
+ "weaknesses": [
+  "Very short spoken answers with \"he said\" in between: the face of the speaker must be on screen for his words.",
+  "Longer than our last videos: the training and the duel need a new picture every 1.5 s.",
+  "Rule must be understood without words in second 1: the long shadow must be the biggest thing in the picture."
+ ],
+ "cast": {
+  "narrator": {
+   "name": "Mina telling it",
+   "age": 10,
+   "voice": "ElevenLabs, his own recording",
+   "same_voice_as": "mina"
+  },
+  "mina": {
+   "name": "Mina",
+   "age": 10,
+   "look": "Smallest of all, dark hair in a high knot like the pointer of a sundial, red band, sun-yellow dungarees, white shirt",
+   "voice": "ElevenLabs, his own recording",
+   "trait": "polite when she wins"
+  },
+  "king": {
+   "name": "The king",
+   "age": 50,
+   "look": "Nine feet tall, big rust-red beard, crimson coat with white fur, gold crown",
+   "voice": "ElevenLabs, his own recording",
+   "trait": "always picks sunset"
+  },
+  "dobb": {
+   "name": "Dobb",
+   "age": 10,
+   "look": "Round, ginger curls, freckles, green striped sweater, always a bowl of soup",
+   "voice": "ElevenLabs, his own recording",
+   "trait": "always hungry, always there"
+  },
+  "miller": {
+   "name": "The miller",
+   "age": 60,
+   "look": "White cap, white apron, grey moustache",
+   "voice": "ElevenLabs, his own recording",
+   "trait": "polite in every position"
+  },
+  "folk": {
+   "name": "A neighbour",
+   "age": 45,
+   "look": "Farmer with a house on one hand",
+   "voice": "ElevenLabs, his own recording",
+   "trait": "knows everything better"
+  }
+ },
+ "places": [
+  {
+   "id": "valley",
+   "desc": "village square = sundial, houses round it, river bed, windmill, the king's hill with the castle at -z, the sea at +z",
+   "light": "noonsun"
+  }
+ ],
+ "lines": [
+  {
+   "id": "L01",
+   "speaker": "narrator",
+   "beat": "hook",
+   "emotion": "matter of fact",
+   "text": "In this valley, you're as strong as your shadow is long.",
+   "see": "From above: the village square is a sundial. An old lady with an endless shadow throws a house.",
+   "wps": 3.69,
+   "new": "strong as your shadow"
+  },
+  {
+   "id": "L02",
+   "speaker": "narrator",
+   "beat": "hook",
+   "emotion": "proud",
+   "text": "At sunset, you can throw a house.",
+   "see": "The house flies past the low sun. The neighbour throws it back.",
+   "wps": 3.6,
+   "new": "neighbours throw a house"
+  },
+  {
+   "id": "L03",
+   "speaker": "narrator",
+   "beat": "hook",
+   "emotion": "dry",
+   "text": "At noon, you can't lift a spoon.",
+   "see": "The same lady at noon, no shadow at all, bent over a spoon that does not move.",
+   "wps": 3.51,
+   "new": "a spoon too heavy to lift"
+  },
+  {
+   "id": "L04",
+   "speaker": "narrator",
+   "beat": "world",
+   "emotion": "matter of fact, warning",
+   "text": "And once the sun is gone, you can't even lift your blanket, so you'd better be in bed already.",
+   "see": "Everybody races home, their shadows in front of them. The sun goes, the shadows snap off, everybody drops where he stands. Dobb lies one step from his bed.",
+   "wps": 3.96,
+   "new": "everybody drops at once"
+  },
+  {
+   "id": "L05",
+   "speaker": "narrator",
+   "beat": "world",
+   "emotion": "telling a secret",
+   "text": "Beat the king in a duel, and you get his crown.",
+   "see": "A crown on a head so high that it does not fit in the picture.",
+   "wps": 3.6,
+   "new": "a crown to win"
+  },
+  {
+   "id": "L06",
+   "speaker": "narrator",
+   "beat": "world",
+   "emotion": "dry",
+   "text": "But the king picks the time. He always picks sunset.",
+   "see": "The king flicks the pointer of a sundial to the last mark.",
+   "wps": 3.51,
+   "new": "the king chooses the hour"
+  },
+  {
+   "id": "L07",
+   "speaker": "narrator",
+   "beat": "world",
+   "emotion": "awed",
+   "text": "He's nine feet tall, and he fights on top of a hill. His shadow touches the sea.",
+   "see": "His shadow runs over the hill, over the village and into the water.",
+   "wps": 3.6,
+   "new": "a shadow that reaches the sea"
+  },
+  {
+   "id": "L08",
+   "speaker": "narrator",
+   "beat": "complication",
+   "emotion": "flat",
+   "text": "Last summer, he got thirsty. So he picked up our river, and he took it home.",
+   "see": "He rolls the river up like a carpet and walks off with it under his arm. A fish looks out of the end.",
+   "wps": 3.69,
+   "new": "a river rolled up like a carpet"
+  },
+  {
+   "id": "L09",
+   "speaker": "king",
+   "beat": "complication",
+   "emotion": "smug",
+   "text": "\"Want it back?\"",
+   "see": "He looks down over the roll.",
+   "wps": 3.06,
+   "new": "the king mocks them"
+  },
+  {
+   "id": "L10",
+   "speaker": "narrator",
+   "beat": "complication",
+   "emotion": "flat",
+   "text": "he said.",
+   "see": "The village in the dry river bed.",
+   "wps": 3.78
+  },
+  {
+   "id": "L11",
+   "speaker": "king",
+   "beat": "complication",
+   "emotion": "smug",
+   "text": "\"Come and win it.\"",
+   "see": "His shadow covers all of them.",
+   "wps": 3.15,
+   "new": "the challenge"
+  },
+  {
+   "id": "L12",
+   "speaker": "narrator",
+   "beat": "complication",
+   "emotion": "dry",
+   "text": "My brother tried. He lasted four seconds.",
+   "see": "The brother poses, the king flicks one finger.",
+   "wps": 3.6,
+   "new": "one flick of a finger"
+  },
+  {
+   "id": "L13",
+   "speaker": "narrator",
+   "beat": "complication",
+   "emotion": "dry",
+   "text": "He landed in another country. He sends postcards.",
+   "see": "Postcards land on a table, each from farther away.",
+   "wps": 3.42,
+   "new": "postcards from far away"
+  },
+  {
+   "id": "L14",
+   "speaker": "narrator",
+   "beat": "want",
+   "emotion": "brave",
+   "text": "So it was my turn. And I'm the smallest girl in the valley.",
+   "see": "A line of villagers takes one step back. One small girl does not.",
+   "wps": 3.6,
+   "new": "the smallest girl in the line"
+  },
+  {
+   "id": "L15",
+   "speaker": "narrator",
+   "beat": "hero",
+   "emotion": "dry",
+   "text": "At sunset, my neighbors throw houses. I throw a chair.",
+   "see": "Shadow play on a wall: houses fly, then a very small shadow throws a chair.",
+   "wps": 3.51,
+   "new": "one chair among the houses"
+  },
+  {
+   "id": "L16",
+   "speaker": "folk",
+   "beat": "complication",
+   "emotion": "bossy",
+   "text": "\"Then train harder at sunset,\"",
+   "see": "Neighbours with houses on one hand talk down to her.",
+   "wps": 3.6,
+   "new": "advice from everybody"
+  },
+  {
+   "id": "L17",
+   "speaker": "narrator",
+   "beat": "complication",
+   "emotion": "dry",
+   "text": "they said.",
+   "see": "She looks at her own short shadow.",
+   "wps": 3.78
+  },
+  {
+   "id": "L18",
+   "speaker": "narrator",
+   "beat": "choice",
+   "emotion": "thinking, then sure",
+   "text": "But at sunset, everybody's strong. So I trained at noon.",
+   "see": "She looks up. The sun climbs, her shadow shrinks into her shoes.",
+   "wps": 3.33,
+   "new": "she trains without a shadow"
+  },
+  {
+   "id": "L19",
+   "speaker": "narrator",
+   "beat": "training",
+   "emotion": "effort",
+   "text": "Day one. I tried to lift a spoon.",
+   "see": "One table, one spoon, no shadow. She pulls with both hands and both feet.",
+   "wps": 3.33,
+   "new": "day one, one spoon"
+  },
+  {
+   "id": "L20",
+   "speaker": "narrator",
+   "beat": "training",
+   "emotion": "dry",
+   "text": "My best friend Dobb ate my soup while he waited.",
+   "see": "Dobb next to her, eating her soup.",
+   "wps": 3.69,
+   "new": "Dobb eats her soup"
+  },
+  {
+   "id": "L21",
+   "speaker": "narrator",
+   "beat": "training",
+   "emotion": "hushed",
+   "text": "Day forty. The spoon moved.",
+   "see": "The same picture. The spoon turns a finger wide.",
+   "wps": 2.97,
+   "new": "the spoon moves"
+  },
+  {
+   "id": "L22",
+   "speaker": "narrator",
+   "beat": "training",
+   "emotion": "amused",
+   "text": "Dobb screamed.",
+   "see": "Dobb screams, soup everywhere.",
+   "wps": 2.7,
+   "new": "Dobb screams"
+  },
+  {
+   "id": "L23",
+   "speaker": "narrator",
+   "beat": "training",
+   "emotion": "deeply happy",
+   "text": "Day one hundred. I ate the soup. It was cold. It was the best soup of my life.",
+   "see": "She lifts the spoon to her mouth, and cries a little.",
+   "wps": 3.15,
+   "new": "the first spoon of soup"
+  },
+  {
+   "id": "L24",
+   "speaker": "narrator",
+   "beat": "training",
+   "emotion": "rising",
+   "text": "Year one, a chair. Year two, a cow. Year three, I picked up Dobb's whole house, with Dobb in it.",
+   "see": "The same picture again and again: chair, cow, house.",
+   "wps": 3.6,
+   "new": "a cow, then a house"
+  },
+  {
+   "id": "L25",
+   "speaker": "dobb",
+   "beat": "training",
+   "emotion": "excited",
+   "text": "\"Is it sunset?\"",
+   "see": "Dobb looks out of the window of the flying house.",
+   "wps": 3.24,
+   "new": "Dobb in the window"
+  },
+  {
+   "id": "L26",
+   "speaker": "narrator",
+   "beat": "training",
+   "emotion": "dry",
+   "text": "he yelled.",
+   "see": "The whole house in the air.",
+   "wps": 3.78
+  },
+  {
+   "id": "L27",
+   "speaker": "mina",
+   "beat": "training",
+   "emotion": "calm",
+   "text": "\"No,\"",
+   "see": "Her face under the house, quite relaxed.",
+   "wps": 2.7
+  },
+  {
+   "id": "L28",
+   "speaker": "narrator",
+   "beat": "training",
+   "emotion": "calm",
+   "text": "I said.",
+   "see": "Her shoes: no shadow.",
+   "wps": 3.6
+  },
+  {
+   "id": "L29",
+   "speaker": "mina",
+   "beat": "training",
+   "emotion": "calm, dry",
+   "text": "\"It's lunch.\"",
+   "see": "She sets the house down on her other hand.",
+   "wps": 2.7,
+   "new": "it is only lunch"
+  },
+  {
+   "id": "L30",
+   "speaker": "narrator",
+   "beat": "crisis",
+   "emotion": "determined",
+   "text": "So I climbed the king's hill. He looked down. Then he looked further down.",
+   "see": "The king searches the horizon, then his chin, then his shoes.",
+   "wps": 3.51,
+   "new": "he cannot find her"
+  },
+  {
+   "id": "L31",
+   "speaker": "king",
+   "beat": "crisis",
+   "emotion": "smug",
+   "text": "\"Sunset,\"",
+   "see": "He points at the low sun.",
+   "wps": 2.7
+  },
+  {
+   "id": "L32",
+   "speaker": "narrator",
+   "beat": "crisis",
+   "emotion": "flat",
+   "text": "he said.",
+   "see": "She shrugs.",
+   "wps": 3.78
+  },
+  {
+   "id": "L33",
+   "speaker": "mina",
+   "beat": "crisis",
+   "emotion": "flat",
+   "text": "\"Fine,\"",
+   "see": "She steps on the first mark.",
+   "wps": 2.7
+  },
+  {
+   "id": "L34",
+   "speaker": "narrator",
+   "beat": "crisis",
+   "emotion": "flat",
+   "text": "I said.",
+   "see": "Both on the giant clock.",
+   "wps": 3.78
+  },
+  {
+   "id": "L35",
+   "speaker": "narrator",
+   "beat": "crisis",
+   "emotion": "tense",
+   "text": "Nobody had ever lasted one minute against him. And the sun takes ten minutes to go down.",
+   "see": "Ten marks on the hill. His shadow is the hand of the clock.",
+   "wps": 3.69,
+   "new": "ten minutes to survive"
+  },
+  {
+   "id": "L36",
+   "speaker": "narrator",
+   "beat": "duel",
+   "emotion": "dry",
+   "text": "Minute one. He threw a forest at me. I climbed out of a tree.",
+   "see": "Trees rain from the sky. Her head comes out of a treetop.",
+   "wps": 3.51,
+   "new": "a forest from the sky"
+  },
+  {
+   "id": "L37",
+   "speaker": "narrator",
+   "beat": "duel",
+   "emotion": "dry",
+   "text": "Minute three. He threw a windmill. The miller was still in it.",
+   "see": "A windmill stands on its roof. The miller sits in the door.",
+   "wps": 3.51,
+   "new": "a windmill with the miller"
+  },
+  {
+   "id": "L38",
+   "speaker": "miller",
+   "beat": "duel",
+   "emotion": "polite",
+   "text": "\"Evening,\"",
+   "see": "The miller, upside down, lifts his cap.",
+   "wps": 2.7,
+   "new": "a polite miller"
+  },
+  {
+   "id": "L39",
+   "speaker": "narrator",
+   "beat": "duel",
+   "emotion": "dry",
+   "text": "said the miller.",
+   "see": "She nods back.",
+   "wps": 3.78
+  },
+  {
+   "id": "L40",
+   "speaker": "narrator",
+   "beat": "duel",
+   "emotion": "awed",
+   "text": "Minute five. His shadow was still growing, and so was he.",
+   "see": "He grows out of the picture.",
+   "wps": 3.42,
+   "new": "he grows"
+  },
+  {
+   "id": "L41",
+   "speaker": "narrator",
+   "beat": "duel",
+   "emotion": "fast",
+   "text": "He swung our river at me like a whip. I ducked. It flew over three hills, and it landed right back where it belonged.",
+   "see": "The river cracks through the air, over the hills and down into its bed.",
+   "wps": 3.78,
+   "new": "the river flies home"
+  },
+  {
+   "id": "L42",
+   "speaker": "mina",
+   "beat": "duel",
+   "emotion": "polite",
+   "text": "\"Thank you,\"",
+   "see": "She waves at him.",
+   "wps": 2.88,
+   "new": "she thanks him"
+  },
+  {
+   "id": "L43",
+   "speaker": "narrator",
+   "beat": "duel",
+   "emotion": "dry",
+   "text": "I said.",
+   "see": "The village dances in the water.",
+   "wps": 3.78
+  },
+  {
+   "id": "L44",
+   "speaker": "narrator",
+   "beat": "duel",
+   "emotion": "dry",
+   "text": "He did not like that.",
+   "see": "His face goes red.",
+   "wps": 3.06,
+   "new": "he is furious"
+  },
+  {
+   "id": "L45",
+   "speaker": "narrator",
+   "beat": "duel",
+   "emotion": "exhausted",
+   "text": "Minute nine. I could hardly stand. And the king picked up his own castle, and he held it over his head.",
+   "see": "His shadow is one mark from the end. The castle leaves the ground.",
+   "wps": 3.33,
+   "new": "a castle over his head"
+  },
+  {
+   "id": "L46",
+   "speaker": "king",
+   "beat": "duel",
+   "emotion": "triumphant",
+   "text": "\"Any last words?\"",
+   "see": "The king under his castle.",
+   "wps": 2.97,
+   "new": "last words"
+  },
+  {
+   "id": "L47",
+   "speaker": "narrator",
+   "beat": "duel",
+   "emotion": "flat",
+   "text": "he said.",
+   "see": "She, tiny, below.",
+   "wps": 3.78
+  },
+  {
+   "id": "L48",
+   "speaker": "mina",
+   "beat": "reversal",
+   "emotion": "calm",
+   "text": "\"Just a question,\"",
+   "see": "She looks past him at the sun.",
+   "wps": 2.97
+  },
+  {
+   "id": "L49",
+   "speaker": "narrator",
+   "beat": "reversal",
+   "emotion": "calm",
+   "text": "I said.",
+   "see": "The last slice of sun.",
+   "wps": 3.78
+  },
+  {
+   "id": "L50",
+   "speaker": "mina",
+   "beat": "reversal",
+   "emotion": "calm",
+   "text": "\"What time is it?\"",
+   "see": "He looks over his shoulder.",
+   "wps": 2.88,
+   "hold": true,
+   "new": "she asks for the time"
+  },
+  {
+   "id": "L51",
+   "speaker": "narrator",
+   "beat": "reversal",
+   "emotion": "quiet",
+   "text": "And the sun went down.",
+   "see": "The light goes out. All the shadows go in one blink.",
+   "wps": 2.7,
+   "hold": true,
+   "action_s": 0.4,
+   "new": "the light goes out"
+  },
+  {
+   "id": "L52",
+   "speaker": "narrator",
+   "beat": "reversal",
+   "emotion": "quiet, dry",
+   "text": "No sun. No shadow. And you really don't want to be holding a castle when that happens.",
+   "see": "The king with the castle, in blue dark, no shadow.",
+   "wps": 3.33,
+   "new": "the wrong moment for a castle"
+  },
+  {
+   "id": "L53",
+   "speaker": "narrator",
+   "beat": "reversal",
+   "emotion": "tense",
+   "text": "His arms shook. His knees shook.",
+   "see": "His arms, his knees.",
+   "wps": 2.97,
+   "new": "the king shakes"
+  },
+  {
+   "id": "L54",
+   "speaker": "narrator",
+   "beat": "reversal",
+   "emotion": "cold realisation",
+   "text": "And right underneath it stood Dobb, with a bowl of soup. He'd come to cheer.",
+   "see": "Dobb with a bowl and a small flag under the castle.",
+   "wps": 3.42,
+   "new": "Dobb stands underneath"
+  },
+  {
+   "id": "L55",
+   "speaker": "narrator",
+   "beat": "payoff",
+   "emotion": "whisper",
+   "text": "The castle fell.",
+   "see": "It falls. Black.",
+   "wps": 2.43,
+   "hold": true,
+   "action_s": 0.35,
+   "new": "the castle falls"
+  },
+  {
+   "id": "L56",
+   "speaker": "narrator",
+   "beat": "payoff",
+   "emotion": "whisper",
+   "text": "And then it stopped.",
+   "see": "One hand span above the soup.",
+   "wps": 2.43,
+   "hold": true,
+   "action_s": 0.3,
+   "new": "it stops"
+  },
+  {
+   "id": "L57",
+   "speaker": "narrator",
+   "beat": "payoff",
+   "emotion": "quiet",
+   "text": "The king opened one eye. I was holding it up. In the dark.",
+   "see": "He looks. The smallest girl holds up the castle.",
+   "wps": 2.88,
+   "hold": true,
+   "new": "she holds it in the dark"
+  },
+  {
+   "id": "L58",
+   "speaker": "king",
+   "beat": "payoff",
+   "emotion": "whisper, shaken",
+   "text": "\"But there's no sun,\"",
+   "see": "He whispers.",
+   "wps": 2.88
+  },
+  {
+   "id": "L59",
+   "speaker": "narrator",
+   "beat": "payoff",
+   "emotion": "quiet",
+   "text": "he whispered.",
+   "see": "The stars above them.",
+   "wps": 3.6
+  },
+  {
+   "id": "L60",
+   "speaker": "mina",
+   "beat": "payoff",
+   "emotion": "warm",
+   "text": "\"I know,\"",
+   "see": "She smiles.",
+   "wps": 2.52
+  },
+  {
+   "id": "L61",
+   "speaker": "narrator",
+   "beat": "payoff",
+   "emotion": "warm",
+   "text": "I said.",
+   "see": "Dobb looks up.",
+   "wps": 3.6
+  },
+  {
+   "id": "L62",
+   "speaker": "mina",
+   "beat": "payoff",
+   "emotion": "warm, proud",
+   "text": "\"I trained at noon.\"",
+   "see": "Her face under the castle.",
+   "wps": 2.52,
+   "hold": true,
+   "action_s": 0.4,
+   "new": "the reason"
+  },
+  {
+   "id": "L63",
+   "speaker": "narrator",
+   "beat": "button",
+   "emotion": "amused",
+   "text": "He tried to hand me his crown. He couldn't lift it. So I helped.",
+   "see": "The crown lies on the ground, the king pulls with both hands. She picks it up with one finger.",
+   "wps": 3.33,
+   "new": "the crown is too heavy"
+  },
+  {
+   "id": "L64",
+   "speaker": "narrator",
+   "beat": "button",
+   "emotion": "light",
+   "text": "The next day, at lunch, somebody was lying outside my door. It was the king.",
+   "see": "Noon. The door opens on two huge feet.",
+   "wps": 3.51,
+   "new": "the king on the doorstep"
+  },
+  {
+   "id": "L65",
+   "speaker": "king",
+   "beat": "button",
+   "emotion": "humble",
+   "text": "\"Teach me,\"",
+   "see": "He lies flat, without a shadow.",
+   "wps": 2.52,
+   "new": "he wants to learn"
+  },
+  {
+   "id": "L66",
+   "speaker": "narrator",
+   "beat": "button",
+   "emotion": "soft",
+   "text": "he said.",
+   "see": "She thinks.",
+   "wps": 3.6
+  },
+  {
+   "id": "L67",
+   "speaker": "narrator",
+   "beat": "button",
+   "emotion": "warm",
+   "text": "So I gave him a spoon.",
+   "see": "The same table, the same spoon, now with the king.",
+   "wps": 2.88,
+   "new": "the spoon again"
+  },
+  {
+   "id": "L68",
+   "speaker": "narrator",
+   "beat": "button",
+   "emotion": "dry",
+   "text": "Dobb ate his soup.",
+   "see": "Dobb eats the king's soup.",
+   "wps": 2.88,
+   "new": "Dobb eats the king's soup"
+  },
+  {
+   "id": "L69",
+   "speaker": "narrator",
+   "beat": "button",
+   "emotion": "proud, into the camera",
+   "text": "Everybody's strong at sunset. Come and find me at noon.",
+   "see": "From above: the sundial at noon. She stands in the middle without a shadow, a house on one hand.",
+   "wps": 2.97,
+   "new": "she calls the viewer"
+  }
+ ]
+}

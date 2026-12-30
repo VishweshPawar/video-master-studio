@@ -1,0 +1,1106 @@
+{
+ "L01": [
+  {
+   "src": "takes_noon/L01_x1.wav",
+   "wer": 0.0,
+   "dur": 3.62,
+   "wps": 3.0386740331491713,
+   "f0": 113.82716948276507,
+   "sd": 3.3911738444090087,
+   "range": 10.719999999999999,
+   "at": [
+    0.0,
+    4.11
+   ],
+   "heard": "in this valley you're as strong as your shadow is long"
+  }
+ ],
+ "L02": [
+  {
+   "src": "takes_noon/L02_x1.wav",
+   "wer": 0.0,
+   "dur": 2.21,
+   "wps": 3.167420814479638,
+   "f0": 194.2254751944741,
+   "sd": 3.8727864645497814,
+   "range": 9.025000000000002,
+   "at": [
+    4.09,
+    6.59
+   ],
+   "heard": "at sunset you can throw a house"
+  }
+ ],
+ "L03": [
+  {
+   "src": "takes_noon/L03_x1.wav",
+   "wer": 0.0,
+   "dur": 2.21,
+   "wps": 3.167420814479638,
+   "f0": 118.52392351256819,
+   "sd": 4.434085894184231,
+   "range": 15.595000000000002,
+   "at": [
+    6.57,
+    9.07
+   ],
+   "heard": "at noon you can't lift a spoon"
+  }
+ ],
+ "L04": [
+  {
+   "src": "takes_noon/L04_x1.wav",
+   "wer": 0.0,
+   "dur": 4.8,
+   "wps": 3.9583333333333335,
+   "f0": 124.84848285663055,
+   "sd": 5.286131954355989,
+   "range": 15.200000000000003,
+   "at": [
+    9.03,
+    14.28
+   ],
+   "heard": "and once the sun is gone you can't even lift your blanket so you'd better be in bed already"
+  }
+ ],
+ "L05": [
+  {
+   "src": "takes_noon/L05_x1.wav",
+   "wer": 0.0,
+   "dur": 2.99,
+   "wps": 3.6789297658862874,
+   "f0": 109.31653398298289,
+   "sd": 5.085289239820943,
+   "range": 14.760000000000002,
+   "at": [
+    14.26,
+    17.55
+   ],
+   "heard": "beat the king in a duel and you get his crown"
+  }
+ ],
+ "L06": [
+  {
+   "src": "takes_noon/L06_x1.wav",
+   "wer": 0.0,
+   "dur": 3.49,
+   "wps": 2.8653295128939824,
+   "f0": 129.25125509628114,
+   "sd": 4.535312876799384,
+   "range": 14.959999999999997,
+   "at": [
+    17.5,
+    21.47
+   ],
+   "heard": "but the king picks the time he always picks sunset"
+  }
+ ],
+ "L07": [
+  {
+   "src": "takes_noon/L07_x1.wav",
+   "wer": 0.0,
+   "dur": 5.22,
+   "wps": 3.256704980842912,
+   "f0": 133.80929076365396,
+   "sd": 2.404732956439024,
+   "range": 7.549999999999997,
+   "at": [
+    21.45,
+    27.15
+   ],
+   "heard": "he's nine feet tall and he fights on top of a hill his shadow touches the sea"
+  }
+ ],
+ "L08": [
+  {
+   "src": "takes_noon/L08_x1.wav",
+   "wer": 0.0,
+   "dur": 4.14,
+   "wps": 3.8647342995169085,
+   "f0": 120.59568520237023,
+   "sd": 3.8883360358888317,
+   "range": 15.199999999999996,
+   "at": [
+    27.11,
+    31.72
+   ],
+   "heard": "last summer he got thirsty so he picked up our river and he took it home"
+  }
+ ],
+ "L09": [
+  {
+   "src": "takes_noon/L09_x1.wav",
+   "wer": 0.0,
+   "dur": 0.84,
+   "wps": 3.5714285714285716,
+   "f0": 0.0,
+   "sd": 0.0,
+   "range": 0.0,
+   "at": [
+    31.7,
+    32.71
+   ],
+   "heard": "want it back"
+  }
+ ],
+ "L10": [
+  {
+   "src": "takes_noon/L10_x1.wav",
+   "wer": 0.0,
+   "dur": 0.61,
+   "wps": 3.278688524590164,
+   "f0": 87.26721268071711,
+   "sd": 1.959410610573598,
+   "range": 5.0799999999999965,
+   "at": [
+    32.69,
+    33.49
+   ],
+   "heard": "he said"
+  }
+ ],
+ "L11": [
+  {
+   "src": "takes_noon/L11_x1.wav",
+   "wer": 0.0,
+   "dur": 0.89,
+   "wps": 4.49438202247191,
+   "f0": 206.95985860429747,
+   "sd": 1.8124757541481762,
+   "range": 4.990000000000002,
+   "at": [
+    33.47,
+    34.89
+   ],
+   "heard": "come and win it"
+  }
+ ],
+ "L12": [
+  {
+   "src": "takes_noon/L12_x1.wav",
+   "wer": 0.0,
+   "dur": 3.84,
+   "wps": 1.8229166666666667,
+   "f0": 128.5068226458765,
+   "sd": 3.4397366655045722,
+   "range": 9.299999999999997,
+   "at": [
+    34.87,
+    38.99
+   ],
+   "heard": "my brother tried he lasted four seconds"
+  }
+ ],
+ "L13": [
+  {
+   "src": "takes_noon/L13_x1.wav",
+   "wer": 0.0,
+   "dur": 3.23,
+   "wps": 2.476780185758514,
+   "f0": 122.70366064862014,
+   "sd": 2.028759694893185,
+   "range": 5.299999999999997,
+   "at": [
+    38.97,
+    42.64
+   ],
+   "heard": "he landed in another country he sends postcards"
+  }
+ ],
+ "L14": [
+  {
+   "src": "takes_noon/L14_x1.wav",
+   "wer": 0.0,
+   "dur": 3.82,
+   "wps": 3.4031413612565444,
+   "f0": 123.41447572356749,
+   "sd": 4.189697138573,
+   "range": 14.174999999999999,
+   "at": [
+    42.62,
+    46.85
+   ],
+   "heard": "so it was my turn and i'm the smallest girl in the valley"
+  }
+ ],
+ "L15": [
+  {
+   "src": "takes_noon/L15_x1.wav",
+   "wer": 0.1,
+   "dur": 3.84,
+   "wps": 2.604166666666667,
+   "f0": 128.87903887107882,
+   "sd": 3.9546660529266897,
+   "range": 14.329999999999998,
+   "at": [
+    46.83,
+    51.09
+   ],
+   "heard": "at sunset my neighbourors throw houses i throw a chair"
+  }
+ ],
+ "L16": [
+  {
+   "src": "takes_noon/L16_x1.wav",
+   "wer": 0.0,
+   "dur": 1.95,
+   "wps": 2.5641025641025643,
+   "f0": 211.18562305262122,
+   "sd": 2.776408249752151,
+   "range": 10.350000000000001,
+   "at": [
+    51.07,
+    53.24
+   ],
+   "heard": "then train harder at sunset"
+  }
+ ],
+ "L17": [
+  {
+   "src": "takes_noon/L17_x1.wav",
+   "wer": 0.0,
+   "dur": 0.66,
+   "wps": 3.0303030303030303,
+   "f0": 113.53724218608252,
+   "sd": 2.0198623096637056,
+   "range": 5.229999999999997,
+   "at": [
+    53.22,
+    54.11
+   ],
+   "heard": "they said"
+  }
+ ],
+ "L18": [
+  {
+   "src": "takes_noon/L18_x1.wav",
+   "wer": 0.0,
+   "dur": 4.04,
+   "wps": 2.4752475247524752,
+   "f0": 117.16256013940793,
+   "sd": 5.280835172885253,
+   "range": 17.339999999999996,
+   "at": [
+    54.07,
+    58.8
+   ],
+   "heard": "but at sunset everybody's strong so i trained at noon"
+  }
+ ],
+ "L19": [
+  {
+   "src": "takes_noon/L19_x1.wav",
+   "wer": 0.0,
+   "dur": 2.54,
+   "wps": 3.149606299212598,
+   "f0": 136.14823596668148,
+   "sd": 4.570339923387112,
+   "range": 15.449999999999996,
+   "at": [
+    58.79,
+    61.57
+   ],
+   "heard": "day one i tried to lift a spoon"
+  }
+ ],
+ "L20": [
+  {
+   "src": "takes_noon/L20_x1.wav",
+   "wer": 0.1,
+   "dur": 2.68,
+   "wps": 3.731343283582089,
+   "f0": 115.81683335824411,
+   "sd": 3.436753293523297,
+   "range": 10.985,
+   "at": [
+    61.55,
+    64.77
+   ],
+   "heard": "my best friend dob ate my soup while he waited"
+  }
+ ],
+ "L21": [
+  {
+   "src": "takes_noon/L21_x1.wav",
+   "wer": 0.0,
+   "dur": 2.3,
+   "wps": 2.173913043478261,
+   "f0": 126.29915234996876,
+   "sd": 4.154036545277448,
+   "range": 14.105,
+   "at": [
+    64.75,
+    67.25
+   ],
+   "heard": "day forty the spoon moved"
+  }
+ ],
+ "L22": [
+  {
+   "src": "takes_noon/L22_x1.wav",
+   "wer": 0.5,
+   "dur": 1.16,
+   "wps": 1.7241379310344829,
+   "f0": 120.59568520237023,
+   "sd": 5.054957229551263,
+   "range": 13.099999999999994,
+   "at": [
+    67.23,
+    68.83
+   ],
+   "heard": "dob screamed"
+  }
+ ],
+ "L23": [
+  {
+   "src": "takes_noon/L23_x1.wav",
+   "wer": 0.0,
+   "dur": 5.71,
+   "wps": 3.1523642732049035,
+   "f0": 121.29428889978496,
+   "sd": 3.142743362096244,
+   "range": 9.68,
+   "at": [
+    68.81,
+    75.06
+   ],
+   "heard": "day one hundred i ate the soup it was cold it was the best soup of my life"
+  }
+ ],
+ "L24": [
+  {
+   "src": "takes_noon/L24_x1.wav",
+   "wer": 0.1,
+   "dur": 7.83,
+   "wps": 2.554278416347382,
+   "f0": 133.80929076365396,
+   "sd": 3.85513986916124,
+   "range": 11.029999999999998,
+   "at": [
+    75.04,
+    83.23
+   ],
+   "heard": "year one a chair year two a cow year three i picked up dob's whole house with dob in it"
+  }
+ ],
+ "L25": [
+  {
+   "src": "takes_noon/L25_x1.wav",
+   "wer": 0.0,
+   "dur": 1.1,
+   "wps": 2.727272727272727,
+   "f0": 290.159257083858,
+   "sd": 1.275596157745841,
+   "range": 4.039999999999992,
+   "at": [
+    83.21,
+    84.47
+   ],
+   "heard": "is it sunset"
+  }
+ ],
+ "L26": [
+  {
+   "src": "takes_noon/L26_x1.wav",
+   "wer": 0.0,
+   "dur": 0.71,
+   "wps": 2.8169014084507045,
+   "f0": 101.70559933660809,
+   "sd": 1.6945173026230471,
+   "range": 5.624999999999998,
+   "at": [
+    84.45,
+    85.43
+   ],
+   "heard": "he yelled"
+  }
+ ],
+ "L27": [
+  {
+   "src": "takes_noon/L27_x1.wav",
+   "wer": 0.0,
+   "dur": 0.65,
+   "wps": 1.5384615384615383,
+   "f0": 0.0,
+   "sd": 0.0,
+   "range": 0.0,
+   "at": [
+    85.41,
+    86.14
+   ],
+   "heard": "no"
+  }
+ ],
+ "L28": [
+  {
+   "src": "takes_noon/L28_x1.wav",
+   "wer": 0.0,
+   "dur": 0.68,
+   "wps": 2.941176470588235,
+   "f0": 0.0,
+   "sd": 0.0,
+   "range": 0.0,
+   "at": [
+    86.12,
+    86.91
+   ],
+   "heard": "i said"
+  }
+ ],
+ "L29": [
+  {
+   "src": "takes_noon/L29_x1.wav",
+   "wer": 0.0,
+   "dur": 0.89,
+   "wps": 2.247191011235955,
+   "f0": 255.5333556217653,
+   "sd": 8.89460582914336,
+   "range": 21.879999999999995,
+   "at": [
+    86.89,
+    88.19
+   ],
+   "heard": "it's lunch"
+  }
+ ],
+ "L30": [
+  {
+   "src": "takes_noon/L30_x1.wav",
+   "wer": 0.0,
+   "dur": 4.59,
+   "wps": 3.0501089324618738,
+   "f0": 130.75308233882095,
+   "sd": 4.57444193658001,
+   "range": 16.05,
+   "at": [
+    88.17,
+    93.13
+   ],
+   "heard": "so i climbed the king's hill he looked down then he looked further down"
+  }
+ ],
+ "L31": [
+  {
+   "src": "takes_noon/L31_x1.wav",
+   "wer": 0.0,
+   "dur": 0.79,
+   "wps": 1.2658227848101264,
+   "f0": 209.3716017526751,
+   "sd": 1.7331256416647682,
+   "range": 4.404999999999994,
+   "at": [
+    93.11,
+    94.11
+   ],
+   "heard": "sunset"
+  }
+ ],
+ "L32": [
+  {
+   "src": "takes_noon/L32_x1.wav",
+   "wer": 0.0,
+   "dur": 0.6,
+   "wps": 3.3333333333333335,
+   "f0": 0.0,
+   "sd": 0.0,
+   "range": 0.0,
+   "at": [
+    94.09,
+    94.89
+   ],
+   "heard": "he said"
+  }
+ ],
+ "L33": [
+  {
+   "src": "takes_noon/L33_x1.wav",
+   "wer": 0.0,
+   "dur": 0.64,
+   "wps": 1.5625,
+   "f0": 223.74337368352585,
+   "sd": 0.6651912047246088,
+   "range": 1.8500000000000014,
+   "at": [
+    94.87,
+    95.67
+   ],
+   "heard": "fine"
+  }
+ ],
+ "L34": [
+  {
+   "src": "takes_noon/L34_x1.wav",
+   "wer": 0.0,
+   "dur": 0.64,
+   "wps": 3.125,
+   "f0": 0.0,
+   "sd": 0.0,
+   "range": 0.0,
+   "at": [
+    95.65,
+    96.61
+   ],
+   "heard": "i said"
+  }
+ ],
+ "L35": [
+  {
+   "src": "takes_noon/L35_x1.wav",
+   "wer": 0.0,
+   "dur": 5.37,
+   "wps": 3.165735567970205,
+   "f0": 128.87903887107882,
+   "sd": 3.6530918899078535,
+   "range": 11.299999999999997,
+   "at": [
+    96.59,
+    102.43
+   ],
+   "heard": "nobody had ever lasted one minute against him and the sun takes ten minutes to go down"
+  }
+ ],
+ "L36": [
+  {
+   "src": "takes_noon/L36_x1.wav",
+   "wer": 0.0,
+   "dur": 4.12,
+   "wps": 3.3980582524271843,
+   "f0": 123.41447572356749,
+   "sd": 1.650683568273572,
+   "range": 4.5450000000000035,
+   "at": [
+    102.41,
+    106.99
+   ],
+   "heard": "minute one he threw a forest at me i climbed out of a tree"
+  }
+ ],
+ "L37": [
+  {
+   "src": "takes_noon/L37_x1.wav",
+   "wer": 0.0,
+   "dur": 3.84,
+   "wps": 3.125,
+   "f0": 140.9494931391844,
+   "sd": 3.5248840679244604,
+   "range": 11.04,
+   "at": [
+    106.97,
+    111.14
+   ],
+   "heard": "minute three he threw a windmill the miller was still in it"
+  }
+ ],
+ "L38": [
+  {
+   "src": "takes_noon/L38_x1.wav",
+   "wer": 0.0,
+   "dur": 0.78,
+   "wps": 1.282051282051282,
+   "f0": 221.81408426234952,
+   "sd": 1.633327742852283,
+   "range": 4.914999999999999,
+   "at": [
+    111.12,
+    111.98
+   ],
+   "heard": "evening"
+  }
+ ],
+ "L39": [
+  {
+   "src": "takes_noon/L39_x1.wav",
+   "wer": 0.0,
+   "dur": 0.86,
+   "wps": 3.488372093023256,
+   "f0": 90.60636500569409,
+   "sd": 2.1066791131572806,
+   "range": 7.009999999999999,
+   "at": [
+    111.98,
+    113.22
+   ],
+   "heard": "said the miller"
+  }
+ ],
+ "L40": [
+  {
+   "src": "takes_noon/L40_x1.wav",
+   "wer": 0.0,
+   "dur": 3.94,
+   "wps": 2.7918781725888326,
+   "f0": 124.12940850835416,
+   "sd": 4.001367367750533,
+   "range": 12.550000000000004,
+   "at": [
+    113.2,
+    117.34
+   ],
+   "heard": "minute five his shadow was still growing and so was he"
+  }
+ ],
+ "L41": [
+  {
+   "src": "takes_noon/L41_x1.wav",
+   "wer": 0.0,
+   "dur": 7.18,
+   "wps": 3.3426183844011144,
+   "f0": 137.73020226670837,
+   "sd": 4.2976945187831035,
+   "range": 13.74,
+   "at": [
+    117.31,
+    124.86
+   ],
+   "heard": "he swung our river at me like a whip i ducked it flew over three hills and it landed right back where it belonged"
+  }
+ ],
+ "L42": [
+  {
+   "src": "takes_noon/L42_x1.wav",
+   "wer": 0.0,
+   "dur": 0.67,
+   "wps": 2.9850746268656714,
+   "f0": 235.68255189130872,
+   "sd": 0.7590090082180944,
+   "range": 2.0199999999999996,
+   "at": [
+    124.84,
+    125.67
+   ],
+   "heard": "thank you"
+  }
+ ],
+ "L43": [
+  {
+   "src": "takes_noon/L43_x1.wav",
+   "wer": 0.0,
+   "dur": 0.65,
+   "wps": 3.0769230769230766,
+   "f0": 85.76801420023813,
+   "sd": 1.8769861275664554,
+   "range": 4.879999999999998,
+   "at": [
+    125.65,
+    126.54
+   ],
+   "heard": "i said"
+  }
+ ],
+ "L44": [
+  {
+   "src": "takes_noon/L44_x1.wav",
+   "wer": 0.0,
+   "dur": 1.21,
+   "wps": 4.132231404958678,
+   "f0": 0.0,
+   "sd": 0.0,
+   "range": 0.0,
+   "at": [
+    126.51,
+    128.18
+   ],
+   "heard": "he did not like that"
+  }
+ ],
+ "L45": [
+  {
+   "src": "takes_noon/L45_x1.wav",
+   "wer": 0.0,
+   "dur": 6.46,
+   "wps": 3.2507739938080498,
+   "f0": 135.36407982952485,
+   "sd": 4.430660729674312,
+   "range": 15.770000000000003,
+   "at": [
+    128.16,
+    134.94
+   ],
+   "heard": "minute nine i could hardly stand and the king picked up his own castle and he held it over his head"
+  }
+ ],
+ "L46": [
+  {
+   "src": "takes_noon/L46_x1.wav",
+   "wer": 0.0,
+   "dur": 1.32,
+   "wps": 2.2727272727272725,
+   "f0": 192.54268179725335,
+   "sd": 2.605399606563255,
+   "range": 9.48,
+   "at": [
+    134.92,
+    136.38
+   ],
+   "heard": "any last words"
+  }
+ ],
+ "L47": [
+  {
+   "src": "takes_noon/L47_x1.wav",
+   "wer": 0.0,
+   "dur": 0.65,
+   "wps": 3.0769230769230766,
+   "f0": 119.21251433937014,
+   "sd": 1.5412981541544786,
+   "range": 3.6850000000000023,
+   "at": [
+    136.36,
+    137.27
+   ],
+   "heard": "he said"
+  }
+ ],
+ "L48": [
+  {
+   "src": "takes_noon/L48_x1.wav",
+   "wer": 0.0,
+   "dur": 0.93,
+   "wps": 3.225806451612903,
+   "f0": 0.0,
+   "sd": 0.0,
+   "range": 0.0,
+   "at": [
+    137.25,
+    138.43
+   ],
+   "heard": "just a question"
+  }
+ ],
+ "L49": [
+  {
+   "src": "takes_noon/L49_x1.wav",
+   "wer": 0.0,
+   "dur": 0.61,
+   "wps": 3.278688524590164,
+   "f0": 92.19013636853724,
+   "sd": 1.743300668910048,
+   "range": 4.59,
+   "at": [
+    138.42,
+    139.21
+   ],
+   "heard": "i said"
+  }
+ ],
+ "L50": [
+  {
+   "src": "takes_noon/L50_x1.wav",
+   "wer": 0.0,
+   "dur": 0.95,
+   "wps": 4.2105263157894735,
+   "f0": 217.3774604815453,
+   "sd": 5.848926468028331,
+   "range": 18.450000000000003,
+   "at": [
+    139.19,
+    140.79
+   ],
+   "heard": "what time is it"
+  }
+ ],
+ "L51": [
+  {
+   "src": "takes_noon/L51_x1.wav",
+   "wer": 0.0,
+   "dur": 1.47,
+   "wps": 3.4013605442176873,
+   "f0": 105.30980486899023,
+   "sd": 3.927861801930873,
+   "range": 12.669999999999998,
+   "at": [
+    140.75,
+    142.67
+   ],
+   "heard": "and the sun went down"
+  }
+ ],
+ "L52": [
+  {
+   "src": "takes_noon/L52_x1.wav",
+   "wer": 0.0,
+   "dur": 5.48,
+   "wps": 3.1021897810218975,
+   "f0": 114.4865635674993,
+   "sd": 3.5501470424890247,
+   "range": 11.899999999999988,
+   "at": [
+    142.66,
+    148.53
+   ],
+   "heard": "no sun no shadow and you really don't want to be holding a castle when that happens"
+  }
+ ],
+ "L53": [
+  {
+   "src": "takes_noon/L53_x1.wav",
+   "wer": 0.0,
+   "dur": 2.45,
+   "wps": 2.4489795918367343,
+   "f0": 130.37654116941047,
+   "sd": 2.9585841571339064,
+   "range": 10.194999999999999,
+   "at": [
+    148.51,
+    151.22
+   ],
+   "heard": "his arms shook his knees shook"
+  }
+ ],
+ "L54": [
+  {
+   "src": "takes_noon/L54_x1.wav",
+   "wer": 0.06666666666666667,
+   "dur": 6.29,
+   "wps": 2.384737678855326,
+   "f0": 128.87903887107882,
+   "sd": 4.795276367809558,
+   "range": 17.784999999999997,
+   "at": [
+    151.2,
+    157.6
+   ],
+   "heard": "and right underneath it stood dob with a bowl of soup he'd come to cheer"
+  }
+ ],
+ "L55": [
+  {
+   "src": "takes_noon/L55_x1.wav",
+   "wer": 0.0,
+   "dur": 1.12,
+   "wps": 2.6785714285714284,
+   "f0": 0.0,
+   "sd": 0.0,
+   "range": 0.0,
+   "at": [
+    157.59,
+    158.89
+   ],
+   "heard": "the castle fell"
+  }
+ ],
+ "L56": [
+  {
+   "src": "takes_noon/L56_x1.wav",
+   "wer": 0.0,
+   "dur": 1.61,
+   "wps": 2.484472049689441,
+   "f0": 131.51052723924994,
+   "sd": 2.1668104679713753,
+   "range": 6.349999999999998,
+   "at": [
+    158.88,
+    160.84
+   ],
+   "heard": "and then it stopped"
+  }
+ ],
+ "L57": [
+  {
+   "src": "takes_noon/L57_x1.wav",
+   "wer": 0.0,
+   "dur": 3.79,
+   "wps": 3.430079155672823,
+   "f0": 130.75308233882095,
+   "sd": 3.5808233337599122,
+   "range": 12.45,
+   "at": [
+    160.82,
+    165.08
+   ],
+   "heard": "the king opened one eye i was holding it up in the dark"
+  }
+ ],
+ "L58": [
+  {
+   "src": "takes_noon/L58_x1.wav",
+   "wer": 0.0,
+   "dur": 1.44,
+   "wps": 2.7777777777777777,
+   "f0": 169.56576906952336,
+   "sd": 4.870424063216215,
+   "range": 16.284999999999997,
+   "at": [
+    165.06,
+    166.66
+   ],
+   "heard": "but there's no sun"
+  }
+ ],
+ "L59": [
+  {
+   "src": "takes_noon/L59_x1.wav",
+   "wer": 0.0,
+   "dur": 0.74,
+   "wps": 2.7027027027027026,
+   "f0": 86.51472688652957,
+   "sd": 2.3721907361948973,
+   "range": 7.6599999999999975,
+   "at": [
+    166.64,
+    167.76
+   ],
+   "heard": "he whispered"
+  }
+ ],
+ "L60": [
+  {
+   "src": "takes_noon/L60_x1.wav",
+   "wer": 0.0,
+   "dur": 0.72,
+   "wps": 2.7777777777777777,
+   "f0": 155.49249582586248,
+   "sd": 4.466504252628799,
+   "range": 14.219999999999995,
+   "at": [
+    167.74,
+    168.62
+   ],
+   "heard": "i know"
+  }
+ ],
+ "L61": [
+  {
+   "src": "takes_noon/L61_x1.wav",
+   "wer": 0.0,
+   "dur": 0.64,
+   "wps": 3.125,
+   "f0": 90.86804572163626,
+   "sd": 1.7715703594442804,
+   "range": 4.919999999999997,
+   "at": [
+    168.6,
+    169.39
+   ],
+   "heard": "i said"
+  }
+ ],
+ "L62": [
+  {
+   "src": "takes_noon/L62_x1.wav",
+   "wer": 0.0,
+   "dur": 1.29,
+   "wps": 3.1007751937984493,
+   "f0": 145.08930975304202,
+   "sd": 4.972969993430038,
+   "range": 16.435000000000002,
+   "at": [
+    169.37,
+    171.18
+   ],
+   "heard": "i trained at noon"
+  }
+ ],
+ "L63": [
+  {
+   "src": "takes_noon/L63_x1.wav",
+   "wer": 0.0,
+   "dur": 3.98,
+   "wps": 3.5175879396984926,
+   "f0": 127.76667781088264,
+   "sd": 3.9786243667694805,
+   "range": 15.559999999999999,
+   "at": [
+    171.15,
+    175.27
+   ],
+   "heard": "he tried to hand me his crown he couldn't lift it so i helped"
+  }
+ ],
+ "L64": [
+  {
+   "src": "takes_noon/L64_x1.wav",
+   "wer": 0.0,
+   "dur": 5.17,
+   "wps": 2.9013539651837523,
+   "f0": 135.36407982952485,
+   "sd": 4.396530993746041,
+   "range": 13.109999999999994,
+   "at": [
+    175.26,
+    180.78
+   ],
+   "heard": "the next day at lunch somebody was lying outside my door it was the king"
+  }
+ ],
+ "L65": [
+  {
+   "src": "takes_noon/L65_x1.wav",
+   "wer": 0.0,
+   "dur": 0.76,
+   "wps": 2.6315789473684212,
+   "f0": 0.0,
+   "sd": 0.0,
+   "range": 0.0,
+   "at": [
+    180.76,
+    181.8
+   ],
+   "heard": "teach me"
+  }
+ ],
+ "L66": [
+  {
+   "src": "takes_noon/L66_x1.wav",
+   "wer": 0.0,
+   "dur": 0.6,
+   "wps": 3.3333333333333335,
+   "f0": 0.0,
+   "sd": 0.0,
+   "range": 0.0,
+   "at": [
+    181.78,
+    182.63
+   ],
+   "heard": "he said"
+  }
+ ],
+ "L67": [
+  {
+   "src": "takes_noon/L67_x1.wav",
+   "wer": 0.0,
+   "dur": 1.39,
+   "wps": 4.316546762589929,
+   "f0": 126.29915234996876,
+   "sd": 5.058030635069777,
+   "range": 17.56,
+   "at": [
+    182.61,
+    184.39
+   ],
+   "heard": "so i gave him a spoon"
+  }
+ ],
+ "L68": [
+  {
+   "src": "takes_noon/L68_x1.wav",
+   "wer": 0.25,
+   "dur": 1.32,
+   "wps": 3.0303030303030303,
+   "f0": 120.59568520237023,
+   "sd": 1.4762299721270682,
+   "range": 4.5000000000000036,
+   "at": [
+    184.35,
+    186.02
+   ],
+   "heard": "dob ate his soup"
+  }
+ ],
+ "L69": [
+  {
+   "src": "takes_noon/L69_x1.wav",
+   "wer": 0.0,
+   "dur": 3.49,
+   "wps": 2.8653295128939824,
+   "f0": 211.18562305262122,
+   "sd": 4.553843045556579,
+   "range": 14.650000000000002,
+   "at": [
+    186.0,
+    189.65
+   ],
+   "heard": "everybody's strong at sunset come and find me at noon"
+  }
+ ]
+}

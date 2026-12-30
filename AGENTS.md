@@ -27,6 +27,7 @@ Cloud or not: `echo $CLAUDE_CODE_REMOTE` says `true` in the Claude cloud. Only t
 - Fix only major faults a normal viewer notices (P0, P1). One review, one round of fixes, one final render. Deliver one video file, in the best quality.
 - **A test video is never longer than 30 seconds.** Long renders: tell him the expected time first.
 - His audio: fit the pictures to it. Qwen3-TTS: keep trying until it is done.
+- He asks for a similar script: give the script **and its number of characters** (letters, not actors), counted with a tool, every time.
 - With every finished video: a short, catchy title, a description and tags, researched from what works in the niche now, saved in `videos/NAME/youtube.md`. No voice credit in them.
 - No paid generation, new tool or download from GitHub without his yes.
 - Never change `config/approved.json`, `tests/baseline` or an asset by hand: `quality_lock.py`, `tests/regress.py --accept`, `tools/assets.py --accept`.

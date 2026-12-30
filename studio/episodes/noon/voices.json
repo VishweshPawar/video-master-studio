@@ -1,0 +1,62 @@
+{
+ "narrator": {
+  "voice": "",
+  "voice_id": "",
+  "model": "eleven_v4",
+  "type": "ElevenLabs, his own recording",
+  "tags": "[quick, lively]",
+  "say": {},
+  "plan": "",
+  "date": ""
+ },
+ "king": {
+  "voice": "",
+  "voice_id": "",
+  "model": "eleven_v4",
+  "type": "ElevenLabs, his own recording",
+  "tags": "[quick, lively]",
+  "say": {},
+  "plan": "",
+  "date": ""
+ },
+ "folk": {
+  "voice": "",
+  "voice_id": "",
+  "model": "eleven_v4",
+  "type": "ElevenLabs, his own recording",
+  "tags": "[quick, lively]",
+  "say": {},
+  "plan": "",
+  "date": ""
+ },
+ "dobb": {
+  "voice": "",
+  "voice_id": "",
+  "model": "eleven_v4",
+  "type": "ElevenLabs, his own recording",
+  "tags": "[quick, lively]",
+  "say": {},
+  "plan": "",
+  "date": ""
+ },
+ "mina": {
+  "voice": "",
+  "voice_id": "",
+  "model": "eleven_v4",
+  "type": "ElevenLabs, his own recording",
+  "tags": "[quick, lively]",
+  "say": {},
+  "plan": "",
+  "date": ""
+ },
+ "miller": {
+  "voice": "",
+  "voice_id": "",
+  "model": "eleven_v4",
+  "type": "ElevenLabs, his own recording",
+  "tags": "[quick, lively]",
+  "say": {},
+  "plan": "",
+  "date": ""
+ }
+}
