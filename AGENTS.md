@@ -31,6 +31,8 @@ Cloud or not: `echo $CLAUDE_CODE_REMOTE` says `true` in the Claude cloud. Only t
 - With every finished video: a short, catchy title, a description and tags, researched from what works in the niche now, saved in `videos/NAME/youtube.md`. No voice credit in them.
 - No paid generation, new tool or download from GitHub without his yes.
 - Never change `config/approved.json`, `tests/baseline` or an asset by hand: `quality_lock.py`, `tests/regress.py --accept`, `tools/assets.py --accept`.
+- **Work must end up in `main`,** or new chats never see it. `learn.py start` lists what is not there. When a video, lesson or rule is done, ask him once whether to put it into `main`.
+- Never put a video file in Git. For reference: `python3 tools/snapshots.py NAME` (one picture sheet in `docs/snapshots/`), with every finished video.
 - Every lesson goes into `db/` with `python3 .agents/skills/video-master/tools/learn.py`, then commit. Nothing important stays only in the chat or in one app's memory.
 - Save tokens: open only the files the step needs, look things up instead of reading whole folders, one agent plus one reviewer.
 - He asks what is left to do, or a video is finished: remind him of `PENDING.md` in one line.

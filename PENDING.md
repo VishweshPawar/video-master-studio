@@ -40,4 +40,5 @@ Then a blind test: the same five lines from Qwen3-TTS, Chatterbox, VoxCPM2 and E
 - [ ] Try one Short with Antigravity, OpenCode or Hermes and compare the quality
 
 ## 7. Rights before a paid upload
+- [ ] Which ElevenLabs plan made the voice of "I Trained at Noon"? On a free plan: no earning money, and a credit is required (this goes against the rule of no voice credit, so he decides)
 - [ ] The voices of "Nine Mountains" and "Forty Jars" were probably made on a free ElevenLabs plan: record them again on a paid plan, or do not earn money with them

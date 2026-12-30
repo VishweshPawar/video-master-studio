@@ -1,5 +1,13 @@
 # Changelog
 
+## 4.3.0 (30 Dec 2026): nothing gets left behind
+- "I Trained at Noon" is in `main`: the livelier speed (approved settings 3.1.0), its lessons and the character count rule.
+- The story pitch test (one of three, counted) is in `main`.
+- `learn.py start` lists work on GitHub that is not in `main`.
+- Picture sheets of each video in `docs/snapshots/` (`tools/snapshots.py`). Video files stay out of Git.
+- Tests now also check Forty Jars and Noon (shots, mouths, bodies).
+- `docs/HANDOFF-ROBLOX.md`: every past mistake and what guards against it.
+
 ## 4.2.0 (29 Dec 2026): fast mode is the standard in the cloud
 - The engine uses fast mode by itself in the Claude cloud. On the owner's computer Claude asks: fast or normal. The audio question stays everywhere.
 

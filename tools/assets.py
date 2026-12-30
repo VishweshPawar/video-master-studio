@@ -14,6 +14,6 @@ if '--accept' in sys.argv:
 for a in D['assets']:
     k = a.get('sha256', {}); here = files(a)
     bad += [f"MISSING  {f}   ({a['name']}; restore: {a['restore']})" for f in k if not os.path.exists(f)] + [f"CHANGED  {f}   ({a['name']}; restore: {a['restore']})" for f in here if f in k and sha(f) != k[f]] + [f"NEW      {f}   (not registered: add it with licence, then --accept)" for f in here if f not in k]
-known = {f for a in D['assets'] for f in a.get('sha256', {})} | {f for a in D['assets'] for f in files(a)}; SKIP = re.compile(r'(^|/)(venv|node_modules|models|out|dist|stills\w*|sheets|\w+_run)/|^research/|^report/|^studio/episodes/[^/]+/(voice|mix)|/takes_\w+/L\d+_x\d+\.')
+known = {f for a in D['assets'] for f in a.get('sha256', {})} | {f for a in D['assets'] for f in files(a)}; SKIP = re.compile(r'^docs/snapshots/|(^|/)(venv|node_modules|models|out|dist|stills\w*|sheets|\w+_run)/|^research/|^report/|^studio/episodes/[^/]+/(voice|mix)|/takes_\w+/L\d+_x\d+\.')
 bad += [f"UNKNOWN  {f}   (which voice, plan, licence? add a group to config/assets.json, then --accept)" for x in 'mp3 wav flac ogg m4a ttf otf woff2 png jpg jpeg glb'.split() for f in glob.glob(f'**/*.{x}', recursive=True) if f not in known and not SKIP.search(f)]
 print('\n'.join(bad) or f"assets: {sum(len(a.get('sha256', {})) for a in D['assets'])} files in {len(D['assets'])} groups, all present and unchanged"); w = [a['name'] for a in D['assets'] if a.get('warning')]; w and print('rights to clear before a paid upload:', '; '.join(w)); sys.exit(1 if bad else 0)

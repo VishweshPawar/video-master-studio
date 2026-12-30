@@ -7,7 +7,7 @@
   learn.py recur ID "what happened"      the mistake came back: counts up and asks for a check
   learn.py check                         are all rows complete and consistent? (part of the tests)
 A row is added when it can change what we do next time. A reviewer's taste or one viewer's comment is not a rule."""
-import datetime, json, os, re, signal, sys; hasattr(signal, "SIGPIPE") and signal.signal(signal.SIGPIPE, signal.SIG_DFL)
+import datetime, json, os, re, signal, subprocess, sys; hasattr(signal, "SIGPIPE") and signal.signal(signal.SIGPIPE, signal.SIG_DFL)
 HERE = os.path.dirname(os.path.abspath(__file__)); UNI = os.path.join(os.path.dirname(HERE), 'db')
 ROB = os.path.join(HERE, '..', '..', 'roblox-short-studio', 'db')
 DB = {'universal': UNI, **({'roblox': os.path.normpath(ROB)} if os.path.isdir(ROB) else {})}
@@ -23,6 +23,13 @@ def pairs(a):
     bad = [x for x in a if '=' not in x]
     if bad: sys.exit(f'write key=value, not: {bad[0]}')
     return {k: (v.split(',') if k == 'see' else v) for k, v in (x.split('=', 1) for x in a)}
+def side_branches(root=HERE):
+    """Branches on GitHub with work that main does not have: lessons there are invisible to a new chat. No git or no network: say nothing or use what is known."""
+    git = lambda *a: subprocess.run(['git', '-C', root, *a], capture_output=True, text=True, timeout=60).stdout
+    try:
+        git('fetch', '-q', '--prune', 'origin')
+        return [b.strip() for b in git('branch', '-r', '--no-merged', 'origin/main').splitlines() if b.strip() and '->' not in b]
+    except (OSError, subprocess.TimeoutExpired): return []
 def problems(t, r):
     for k in NEED[t].split():
         if r.get(k) in (None, ''): yield f'"{k}" is missing'
@@ -45,6 +52,7 @@ def main(a):
     c, a = a[0], a[1:]; today = datetime.date.today().isoformat()
     if c == 'check': sys.exit(1 if check() else 0)
     if c == 'start':
+        for b in side_branches(): print(f'NOT IN MAIN: {b} has work that new chats do not see. Tell him and ask whether to put it into main.')
         print('MISTAKES not proven fixed (worst first)'); [print(f"  {r['severity']} {r['id']} [{r['status']}] {r['what'][:110]}\n       -> {r['rule'][:150]}  | check: {r['check'][:70]}") for r in sorted((r for _, t, r in ALL() if t == 'mistakes' and r['status'] != 'fixed' and r['severity'] in ('P0', 'P1')), key=lambda r: (not r['status'].startswith('recurring'), r['severity']))]
         print('DECISIONS in force'); [print(f"  {r['id']} {r['what']}") for _, t, r in ALL() if t == 'decisions' and r['status'] == 'active']
         print('OPEN EXPERIMENTS'); [print(f"  {r['id']} {r['question']} -> {r.get('next', '')}") for _, t, r in ALL() if t == 'experiments' and r['verdict'] in ('inconclusive', 'running')]; return

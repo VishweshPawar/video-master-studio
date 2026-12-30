@@ -1,16 +1,16 @@
 # Handoff: Roblox videos and Shorts, our mistakes and what we do about them
 
-Written 30 Dec 2026 from the mistake logs (`db/`), the Git branches and recent chat records. No video was re-watched and no test was re-run for this document.
+Written 30 Dec 2026 from the mistake logs (`db/`), the Git branches and recent chat records. The automatic tests passed on 30 Dec; no video was re-watched.
 
-**69 mistakes recorded:** 24 fixed and proven, 39 have a rule but are not proven yet, 2 still open, 4 came back after a fix.
+**70 mistakes recorded:** 25 fixed and proven, 39 have a rule but are not proven yet, 2 still open, 4 came back after a fix.
 
 ## 1. Read this first: problems that are still live
-1. **The newest video's work is not in `main`.** "I Trained at Noon" (29 Dec) sits on the branch `claude/sleepy-ramanujan-uocd60`. New chats read `main`, so they do not get: the livelier speed you asked for, lessons L31 and M38, the rule to give a character count with scripts, the video files and its review.
-2. **So `main` still has the old speed.** `main`: 1.25 x normal talk (about 3.1 words a second, voice sped up 1.12x at most). Your approved newer setting (on that branch): 1.42 x (about 3.55 words a second, 1.25x at most).
-3. **The story-pitch test is also not in `main`** (branch `claude/amazing-mccarthy-ycwdrc`): one of every three pitches made a different way, hidden until you pick, and counted.
-4. **Voice rights.** The voices of Nine Mountains and Forty Jars were probably made on a free ElevenLabs plan. For Noon the plan is not known. On a free plan you may not earn money with the video and ElevenLabs must be credited.
-5. **Story is still the weakest point.** A reviewer's good score has been wrong once (L01). No viewer numbers are recorded for any video, and no opinion from you on Forty Jars or Noon.
-6. **The target of 8.0 was not reached** by the last reviews: Nine 7.7, Forty Jars 7.9, Noon 7.7. The last fixes were not scored again.
+1. **Voice rights.** The voices of Nine Mountains and Forty Jars were probably made on a free ElevenLabs plan. For Noon the plan is not known. On a free plan you may not earn money with the video and ElevenLabs must be credited.
+2. **Story is still the weakest point.** A reviewer's good score has been wrong once (L01). No viewer numbers are recorded for any video, and no opinion from you on Forty Jars or Noon.
+3. **The target of 8.0 was not reached** by the last reviews: Nine 7.7, Forty Jars 7.9, Noon 7.7. The last fixes were not scored again.
+4. **Many rules are not proven yet** (see the State column). The ones marked 👀 or 📏 depend on someone remembering.
+
+Fixed on 30 Dec: the Noon work, your faster speed (1.42 x normal talk, about 3.55 words a second) and the story-pitch test are now in `main`.
 
 ## 2. The mistakes that hurt most
 
@@ -18,11 +18,11 @@ Written 30 Dec 2026 from the mistake logs (`db/`), the Git branches and recent c
 |---|---|---|
 | Story and hook were weak, twice | Stopped trusting our own judgement | Three pitches, you pick, then build |
 | Voices sounded robotic | Switched to ElevenLabs recordings | Ask before every video who makes the audio |
-| Videos felt slow (came back) | Measure speed over the whole video | Speed checked by a program; newest setting still needs to reach `main` |
+| Videos felt slow (came back) | Measure speed over the whole video | Speed checked by a program: 1.42 x normal talk |
 | Sync and mouths off, while checks said PASS (came back) | Fixed the checks and tested them with planted faults | Check the finished picture, not only the data |
 | Things hidden, floating or going through each other | Program checks for bodies and walking | Full-size stills of every touch and held object |
 | Time and tokens spent on tiny details | Ranked faults P0 to P3 | Fix only P0 and P1: one review, one fix round, one final render |
-| Lessons left outside the main copy | Logs in `db/`, committed after each job | **Not solved**, see section 1 |
+| Lessons left outside the main copy | Logs in `db/`, committed after each job | Every job starts by listing work that is not in `main` |
 
 Your words that changed how we work:
 - "I can see substantial improvement in the video quality, but the story and storytelling and the hook is literally shit." (Nine Mountains)
@@ -37,7 +37,7 @@ Your words that changed how we work:
 6. Before the long render: shot check, continuity check, mouth check. No P0 or P1 left.
 7. After the render: sync check, then at least ten full-size frames. Say what was tested and what was not.
 8. One video file, at most one review and one fix round. Test videos 30 seconds or less.
-9. Title, description and tags, with no voice credit in them (but see the free-plan problem in section 1).
+9. Title, description and tags, with no voice credit in them (but see the free-plan problem in section 1). Save a picture sheet with `tools/snapshots.py`; never put the video in Git.
 10. Save every new lesson with `learn.py`, run `bash tests/run_all.sh` if code changed, commit, and **make sure it reaches `main`**.
 
 ## 4. Every mistake, one by one
@@ -151,12 +151,13 @@ Your words that changed how we work:
 | M35 | Setup failed on an empty computer although we said it installs everything. | Fixed the script. | Test on an empty system before saying it works. | 👀 look | Fixed |
 | M37 | Fast and normal mode could have been mixed in one video. | The mode is part of each saved piece. | Identical-file test. | 👀 look | Fixed |
 
-### Found in "I Trained at Noon" (not yet in main, see section 1)
+### Found in "I Trained at Noon"
 
 | ID | Mistake | What we did | What stops it now | Guard | State |
 |---|---|---|---|---|---|
 | L31 | People "try to lift" a spoon or crown but never touch it. | New lifting poses. | Still of every shot with a lifting word. | 👀 look | Fixed |
 | M38 | A castle stopped 1.4 s before the voice said "stopped". | Tied the stop to the right word. | Still just before and on the word. | 👀 look | Fixed |
+| M39 | Finished work stayed on side branches, so new chats did not get your faster speed or the newest lessons. | Put it all into main. | learn.py start lists work that is not in main (tests/test_branches.py). | 🤖 program | Fixed |
 
 ## 5. Where things are
 | What | Where |
@@ -167,6 +168,17 @@ Your words that changed how we work:
 | Mistake logs (the source of section 4) | the two `db/mistakes.json` files in those skills |
 | Your decisions, experiments, reviews, videos | the other files in the same `db/` folders |
 | Open tasks | `PENDING.md` |
+| Reference pictures of each video | `docs/snapshots/` |
 | Older history (versions 2.0.0 to 3.1.0) | repository `roblox-video-master-production-skill` |
 
 This document is a snapshot. The `db/` files are the living record: if they differ, they are right.
+
+## 6. How the videos look (8 shots each)
+**I Trained at Noon**
+![Noon](snapshots/noon.jpg)
+**Forty Jars**
+![Forty Jars](snapshots/jars.jpg)
+**Nine Mountains**
+![Nine Mountains](snapshots/nine.jpg)
+**Every Lie Makes You Shorter**
+![Shorter](snapshots/shorter.jpg)
