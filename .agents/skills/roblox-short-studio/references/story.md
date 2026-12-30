@@ -48,6 +48,7 @@ Before any script, voice or picture, send **three pitches** and stop. Each is at
 - what goes wrong within 10 seconds
 - how it ends
 
+One of the three is made the anti-average way, hidden until he picks, then counted: `video-master` `workflows/ideation.md` section 5b.
 Make them really different (other hero, other danger, other tone). Say which you would pick and why, in one line. Only his choice starts production. No good one: three new ones, not a polish.
 A hook that sounds like a small oddity (a miscount, a quaint habit) with nobody in danger is too weak for him. That is our reading of one verdict, so keep testing it against what he picks and record it with `learn.py`.
 
