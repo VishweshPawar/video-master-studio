@@ -1,1 +1,3 @@
-[]
+[
+ {"id": "AM01", "date": "2026-12-31", "status": "open", "severity": "P1", "what": "Earlier voice samples all sounded AI/robotic to Vishwesh", "cause": "Local preset TTS prosody limits", "rule": "Channel voice must meet Claude-default human bar", "check": "Vishwesh verdict on V1-V5 before locking voice"}
+]

@@ -1,1 +1,5 @@
-[]
+[
+ {"id": "AX01", "date": "2026-12-31", "question": "Voice test V1 Kokoro vs V3 OmniVoice same Hinglish line", "baseline": "Kokoro hm_omega/hf_alpha samples", "change": "OmniVoice male young adult indian accent sample", "result": "Both generated; awaiting Vishwesh listening verdict", "verdict": "pending"},
+ {"id": "AX02", "date": "2026-12-31", "question": "Which voice sounds human like Claude default?", "baseline": "Kokoro/Voicebox/OmniVoice samples judged robotic by Vishwesh", "change": "Same Hinglish script in V1 Kokoro V2 Voicebox V3 OmniVoice V4 Friday V5 Friday-warm", "result": "5 labelled MP4s delivered 2026-12-31", "verdict": "V4 Friday won and locked"},
+ {"id": "AX03", "date": "2026-12-31", "question": "Does 60s retention structure + loop-callback ending beat a 35s cut on watch time/comments?", "baseline": "JSW Combat script v2 ~35s, no loop ending", "change": "v3 ~60s: scenario, open loop, power interrupt, catch re-hook, callback ending", "result": "pending - video not published yet", "verdict": "open"}
+]
