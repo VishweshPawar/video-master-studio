@@ -1,0 +1,5 @@
+name: "automotive_fact_qc"
+title: "Automotive Fact + QC"
+description: "Verify Indian car facts (price, variants, specs, mileage, safety, ownership) and QC rendered car videos before release. Use for every car comparison script/render: source hierarchy, variant matching, ex-showroom vs on-road, claimed vs real mileage, crash protocol, no-defamation check, caption/sync/loudness QC."
+category: "Work and knowledge"
+include_in_prompt: false
