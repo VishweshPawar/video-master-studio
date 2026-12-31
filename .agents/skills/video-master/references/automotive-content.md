@@ -1,0 +1,3 @@
+# Automotive Content Intelligence — domain jewel
+Part of Video Master Studio (universal end-to-end video system). For Indian car videos, load the `automotive_content` skill: Hinglish, research-first modes, fact rules, >=10 hooks. It has its own self-learning db (predictions/mistakes/experiments/decisions via its tools/learn.py), same mechanism as Video Master, cross-referenced by topic. Run all three learn.py start outputs before a car job: video_master, automotive_content, outlier_engine.
+Reviewer: one independent reviewer agent per video (Roblox workflow) inspects scene snapshots BEFORE final render for misalignment/flaws, P0/P1 fixed + re-snapshotted, then checks rendered MP4 frames.
