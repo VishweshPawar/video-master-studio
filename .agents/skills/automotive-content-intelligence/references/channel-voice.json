@@ -1,0 +1,22 @@
+{
+  "channel_voice": {
+    "status": "locked",
+    "locked_by": "Vishwesh",
+    "locked_date": "2026-12-31",
+    "test_label": "V4 - Friday (female version)",
+    "voice_name": "Pointed Quill",
+    "voice_id": "avocado_v2:vd2_crisp_reed",
+    "engine": "Muse built-in speech synthesis (Friday generated voice)",
+    "language": "hi",
+    "speed": 100,
+    "command": "/opt/hatch/bin/tts speak --language hi --voice default --speed 100 --output voiceover.mp3 --text-stdin < script.txt",
+    "verify_returned_voice_equals": "avocado_v2:vd2_crisp_reed",
+    "script_style": "Natural Hinglish: Hindi in Devanagari, common English automotive terms in Latin script, numbers as spoken",
+    "loudness_lufs": -16,
+    "true_peak_db": -1.5,
+    "reference_audio_b64": "channel-voice-reference.mp3.b64",
+    "reference_script": "रुको! Showroom वाला mileage और असली mileage, दोनों एक नहीं होते। Company जो number बताती है, वो test conditions में आता है। लेकिन traffic, AC और आपकी driving style, सब कुछ बदल देते हैं। इसलिए car लेते समय सिर्फ brochure मत देखो। Real-world mileage, service cost और resale, ये तीनों check करो। तभी पता चलेगा, car सच में value for money है या नहीं।",
+    "portability": "Muse built-in voice, not a downloadable model. Exact reproduction needs Muse with Friday speaking voice = Pointed Quill. Local fallback: clone from reference audio+script (OmniVoice/Voicebox/Chatterbox), Vishwesh approval required, check licences.",
+    "rejected": ["V1 Kokoro hm_omega (robotic)", "V2 Voicebox Kokoro engine (robotic)", "V3 OmniVoice voice-design", "V5 Friday warm Hindi alternate"]
+  }
+}
