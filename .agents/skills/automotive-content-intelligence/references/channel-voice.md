@@ -106,3 +106,6 @@ Use only if Muse is unavailable. Inputs in this folder: `channel-voice-reference
 - Chatterbox Multilingual: audio prompt = reference MP3, language Hindi.
 - Clone QC gate (all must pass, then Vishwesh listens): median F0 230–265 Hz; F0 std ≥55 Hz; pace 135–155 wpm; sentence pauses 0.4–0.6s; Hindi/English term pronunciation natural; no robotic flatness, artifacts, or accent drift; loudness −16 LUFS. Measure with librosa pYIN as done here. A clone that fails is not the channel voice — regenerate or return to Muse route.
 - Consent/licence: reference is an AI voice generated for Vishwesh's channel; cloning it for this channel is Vishwesh's instruction. Check each cloning tool's licence before monetised use.
+
+## Approved sample video
+`channel-voice-sample.mp4.b64` in this folder = base64 of the labelled V4 test video Vishwesh approved (540×960 compressed copy; original 1080×1920 `V4-friday-v3.mp4`). Decode: `base64 -d channel-voice-sample.mp4.b64 > channel-voice-sample.mp4`. Audio-only reference: `channel-voice-reference.mp3.b64`.
