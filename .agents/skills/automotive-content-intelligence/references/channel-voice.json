@@ -17,6 +17,42 @@
     "reference_audio_b64": "channel-voice-reference.mp3.b64",
     "reference_script": "रुको! Showroom वाला mileage और असली mileage, दोनों एक नहीं होते। Company जो number बताती है, वो test conditions में आता है। लेकिन traffic, AC और आपकी driving style, सब कुछ बदल देते हैं। इसलिए car लेते समय सिर्फ brochure मत देखो। Real-world mileage, service cost और resale, ये तीनों check करो। तभी पता चलेगा, car सच में value for money है या नहीं।",
     "portability": "Muse built-in voice, not a downloadable model. Exact reproduction needs Muse with Friday speaking voice = Pointed Quill. Local fallback: clone from reference audio+script (OmniVoice/Voicebox/Chatterbox), Vishwesh approval required, check licences.",
-    "rejected": ["V1 Kokoro hm_omega (robotic)", "V2 Voicebox Kokoro engine (robotic)", "V3 OmniVoice voice-design", "V5 Friday warm Hindi alternate"]
+    "rejected": [
+      "V1 Kokoro hm_omega (robotic)",
+      "V2 Voicebox Kokoro engine (robotic)",
+      "V3 OmniVoice voice-design",
+      "V5 Friday warm Hindi alternate"
+    ],
+    "measured_profile": {
+      "source": "V4-friday.mp3 approved reference, librosa pYIN",
+      "duration_s": 26.28,
+      "words": 64,
+      "words_per_min": 146,
+      "words_per_sec": 2.44,
+      "f0_median_hz": 247,
+      "f0_mean_hz": 265,
+      "f0_std_hz": 78,
+      "f0_p10_hz": 181,
+      "f0_p90_hz": 381,
+      "f0_extremes_hz": [
+        131,
+        539
+      ],
+      "spectral_centroid_median_hz": 1893,
+      "raw_rms_dbfs": -22.4,
+      "raw_peak_dbfs": -4.2,
+      "pauses": {
+        "hook_and_major_full_stop_s": "0.45-0.60",
+        "comma_list_s": "0.28-0.45",
+        "micro_s": 0.17
+      },
+      "character": "female young-to-mid adult, friendly confident crisp Indian Hinglish creator, medium-high energy, bright clear timbre, no reverb",
+      "clone_qc": {
+        "f0_median_hz": "230-265",
+        "f0_std_min_hz": 55,
+        "pace_wpm": "135-155",
+        "loudness_lufs": -16
+      }
+    }
   }
 }
