@@ -1,0 +1,5 @@
+name: "outlier_engine"
+title: "Outlier Engine (self-improving)"
+description: "Standalone self-improving outlier research engine for any niche/platform: rank videos/posts by multiple over channel median, velocity, breakout and engagement; track competitor baselines over time; log predictions, mistakes and experiments and calibrate scoring from outcomes. Use for viral/outlier research, competitor analysis, topic validation — cars or any topic, YouTube Shorts/Reels/long-form."
+category: "Work and knowledge"
+include_in_prompt: false
