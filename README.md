@@ -42,3 +42,6 @@ Open the folder in Claude Code and just say what you want:
 | `config/`, `tests/`, `tools/` | approved settings, checks that nothing got worse, small helpers |
 | `docs/` | [other apps and accounts](docs/PORTABILITY.md) · [problems and rebuilding](docs/REBUILD.md) · [sounds, fonts, rights](docs/ASSETS.md) · [versions, going back](docs/RELEASE.md) |
 | `licenses/` | licences of other people's work used here |
+
+## Universal Viral Storytelling prompt
+There is a standing prompt every topic, hook and script here follows: the **Universal Viral Storytelling, Hook & Scriptwriting Engine** (added 2027-01-02). Complete original prompt: `.agents/skills/universal-viral-storytelling/PROMPT.md`; raw source transcript: `.agents/skills/universal-viral-storytelling/RAW-PROMPT.md`; the skill: `.agents/skills/universal-viral-storytelling/SKILL.md`; the working gates: `.agents/skills/universal-viral-storytelling/ENGINE.md`. Any AI working in this repository must read and follow it before writing hooks or scripts.

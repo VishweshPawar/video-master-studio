@@ -1,5 +1,10 @@
 # Changelog
 
+## 4.4.0 (2 Jan 2027): Universal Viral Storytelling Engine
+- Standing prompt added: Universal Viral Storytelling, Hook & Scriptwriting Engine (Vishwesh, 2027-01-02). Complete original prompt at `.agents/skills/universal-viral-storytelling/PROMPT.md`, skill at `.agents/skills/universal-viral-storytelling/SKILL.md`, operational gates at `.agents/skills/universal-viral-storytelling/ENGINE.md` and `video-master/references/universal-viral-storytelling-engine.md`.
+- `video-master`, `automotive-content-intelligence` and `outlier-engine` skills updated with the engine gates (audience brief, format intelligence, 10-hook engineering, dopamine chain + loop ledger, BORE, visual-first beats, 15-category script gate).
+- `AGENTS.md` and `README.md` instruct every AI in this repository that the prompt exists and must be followed before scripting.
+
 ## 4.3.0 (30 Dec 2026): nothing gets left behind
 - "I Trained at Noon" is in `main`: the livelier speed (approved settings 3.1.0), its lessons and the character count rule.
 - The story pitch test (one of three, counted) is in `main`.

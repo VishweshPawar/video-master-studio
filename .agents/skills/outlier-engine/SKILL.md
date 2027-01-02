@@ -32,3 +32,6 @@ Databases in `db/`: `predictions` (what we forecast + outcome), `mistakes` (what
 - Correlation ≠ causation: title-formula matches are hypotheses.
 - Respect platform terms/rate limits; stop on blocks, don't rotate around them.
 - Publishing stays approval-controlled; this engine only researches and predicts.
+
+## Format intelligence (Universal Viral Storytelling Engine, Vishwesh 2027-01-02)
+Standing prompt: `.agents/skills/universal-viral-storytelling/PROMPT.md`; engine: `video-master/references/universal-viral-storytelling-engine.md`. Content discovery is supply vs demand; the market is often the FORMAT, not the niche. Every research job also reports formats attracting disproportionate attention, small creators beating their baseline, demand with thin quality competition, cross-niche patterns worth transferring, improvable formats, and emerging opportunities. Each recommendation declares its route — BEST VERSION / FORMAT TRANSFER / SCALE. Evidence and hypothesis stay labelled; never invent views, statistics or market gaps. Prediction logged before posting, judged on the metric named in advance.
