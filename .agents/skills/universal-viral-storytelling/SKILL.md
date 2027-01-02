@@ -28,3 +28,9 @@ Verify original sources; separate findings from interpretation; never invent stu
 
 ## Final quality gate
 Hook curiosity · reason to care · one dominant narrative · clear central question · meaningful stakes · progressive revelation · logical surprises · re-hooks · visuals support narration · middle not boring · promises fulfilled · strong payoff · opening/ending connect · factually responsible · language fits audience/platform. Any failure = revise before presenting.
+
+## Explain-the-context rule (Vishwesh 2027-01-02, v imp, standing, every niche/format)
+Whenever a video mentions an event, expo, launch, technology or industry-specific term the average viewer may not know, explain it briefly in simple language — what it is, when and where it happens, and why it matters to buyers. Never assume viewers already know the context. Entertaining, informative, conversational; avoid information overload, jargon and unnecessary complexity; explain one idea at a time, prioritising only the most useful information so viewers understand everything effortlessly while staying engaged. Part of the script gate: an unexplained event/term a first-time viewer would not know = rewrite before voice/production. Worked example (Jan-hike-vs-Expo, posted 2027-01-02): Bharat Mobility Expo explained as India's big auto show where companies show new cars, Bharat Mandapam, New Delhi, 4–9 Feb 2027, why waiting matters; plain glosses for ex-showroom, variant, invoice/billing, resale, EV.
+
+## Background music rule (Vishwesh 2027-01-02, standing, all videos)
+Background music/bed/SFX very low so the narrator is clearly audible and dominant at all times; no chime/Christmas-bell-like bright tones (pure sine ticks/pops/risers banned). Bed roughly −26 to −30 dB below active-voice RMS, ducked under voice, sparse soft SFX only. Never raise bed brightness/level to chase HF/stereo QC proxy numbers — HF WARN acceptable, buried narrator is not.

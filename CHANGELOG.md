@@ -1,5 +1,10 @@
 # Changelog
 
+## 4.5.0 (2 Jan 2027): Explain-the-context + background music rules
+- **Explain-the-context rule (Vishwesh, 2027-01-02, standing, all videos):** any event/expo/launch/technology/industry term the average viewer may not know is explained briefly in simple language — what it is, when and where, why it matters to buyers; never assume context; one idea at a time, no overload/jargon. Worked example: Bharat Mobility Expo (Bharat Mandapam, New Delhi, 4–9 Feb 2027) + ex-showroom/variant/invoice/resale/EV glosses in the Jan-hike-vs-Expo video (posted 2027-01-02, reviewer 8.2/10).
+- **Background music rule (Vishwesh, 2027-01-02, standing, all videos):** bed/SFX very low, narrator dominant; no chime/Christmas-bell tones (pure sine ticks/pops/risers banned; measured root cause ~1900 Hz sine tick ~26× + music-box bed + ~50 SFX); bed −26 to −30 dB below active-voice RMS, ducked, sparse soft SFX (verified −28.6 dB); HF/stereo proxies never chased.
+- Added to `video-master`, `automotive-content-intelligence` and `universal-viral-storytelling` skills (SKILL.md + ENGINE.md + engine reference), `AGENTS.md` and `README.md`.
+
 ## 4.4.0 (2 Jan 2027): Universal Viral Storytelling Engine
 - Standing prompt added: Universal Viral Storytelling, Hook & Scriptwriting Engine (Vishwesh, 2027-01-02). Complete original prompt at `.agents/skills/universal-viral-storytelling/PROMPT.md`, skill at `.agents/skills/universal-viral-storytelling/SKILL.md`, operational gates at `.agents/skills/universal-viral-storytelling/ENGINE.md` and `video-master/references/universal-viral-storytelling-engine.md`.
 - `video-master`, `automotive-content-intelligence` and `outlier-engine` skills updated with the engine gates (audience brief, format intelligence, 10-hook engineering, dopamine chain + loop ledger, BORE, visual-first beats, 15-category script gate).

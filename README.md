@@ -45,3 +45,8 @@ Open the folder in Claude Code and just say what you want:
 
 ## Universal Viral Storytelling prompt
 There is a standing prompt every topic, hook and script here follows: the **Universal Viral Storytelling, Hook & Scriptwriting Engine** (added 2027-01-02). Complete original prompt: `.agents/skills/universal-viral-storytelling/PROMPT.md`; raw source transcript: `.agents/skills/universal-viral-storytelling/RAW-PROMPT.md`; the skill: `.agents/skills/universal-viral-storytelling/SKILL.md`; the working gates: `.agents/skills/universal-viral-storytelling/ENGINE.md`. Any AI working in this repository must read and follow it before writing hooks or scripts.
+
+## Standing rules (Vishwesh, 2027-01-02)
+- **Explain the context, always:** any event, expo, launch, technology or industry term the average viewer may not know is explained briefly in simple language — what it is, when and where, why it matters to buyers. Never assume context; one idea at a time, no jargon or overload. (Example: Bharat Mobility Expo, Bharat Mandapam, New Delhi, 4–9 Feb 2027, explained in the Jan-hike-vs-Expo video.)
+- **Background music very low:** bed/SFX stay far under the narrator (roughly −26 to −30 dB below voice), no chime/Christmas-bell-like tones, sparse soft SFX only; never chase audio proxy numbers at the narrator's expense.
+Full text lives in the `video-master`, `automotive-content-intelligence` and `universal-viral-storytelling` skills.
